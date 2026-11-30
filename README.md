@@ -22,4 +22,3 @@ anyways there are lots more to come for this
 1. i need to add a pipeline for the instructions so that all the instructions are run efficiently under less clock cycles.
 2. this is a long term idea but since doom is a 32 bit written C game i might need to change the entire thing but that is something future crypticwrath77 should think about
 
-anyways thats it bye bye imma sleep now
