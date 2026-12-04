@@ -15,9 +15,18 @@ HALT  1011    halt=1
 */
 module cpu(
            input wire clk,
-           input wire reset
+           input wire reset,
+            output wire [15:0] debug_pc,
+            output wire [15:0] debug_instruction,
+            output wire [15:0] debug_alu_result,
+            output wire [15:0] debug_register_data
            );
    reg [15:0] pc; // 16 bit program counter
+
+   assign debug_pc = pc;
+   assign debug_instruction = instruction;
+   assign debug_alu_result = alu_result;
+   assign debug_register_data = write_data;
 
    // assigning the bit wise fields for the opcodes registers etc
    wire [15:0] instruction;
@@ -77,7 +86,7 @@ module cpu(
                .read2(read2)
                );
    alu alu0(
-            .a(read1),
+            .a(alu_a),
             .b(alu_b),
             .op(alu_op),
             .result(alu_result),
@@ -125,7 +134,7 @@ module cpu(
          pc <= pc; // this would apparently freeze the cpu cool shit
       end else if (opcode == 4'b1000) begin // this is a JMP instruction
          pc <= {4'b0, addrj};
-      end else if (opcode == 4'b1001) begin // this is a BEQ instruction
+      end else if (opcode == 4'b1001 && zero_flag) begin // this is a BEQ instruction
          pc <= pc + {{10{offset6[5]}}, offset6};
       end else if (opcode == 4'b1010 && !zero_flag) begin // this is a BNE instruction
          pc <= pc + {{10{offset6[5]}}, offset6};
