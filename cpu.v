@@ -32,7 +32,8 @@ module cpu (
     reg [15:0] pc;
 
     assign debug_pc = pc;
-
+   wire pc_invalid = |pc[15:8];
+   reg  pc_fault;
 
     // ------------------------------------------------
     // INSTRUCTION FIELDS
@@ -132,10 +133,10 @@ module cpu (
     // INSTRUCTION MEMORY
     // ------------------------------------------------
 
-    imem imem0 (
-        .addr(pc),
-        .instruction(instruction)
-    );
+   imem imem0 (
+               .addr(pc[7:0]),
+               .instruction(instruction)
+               );
 
 
     // ------------------------------------------------
@@ -200,8 +201,7 @@ module cpu (
 
         alu_op = 4'b0000;
 
-        if (!reset) begin
-
+       if (!reset && !pc_invalid && !pc_fault) begin
             case (opcode)
 
                 // ADD
@@ -302,79 +302,58 @@ module cpu (
     // PROGRAM COUNTER AND LOAD STATE
     // ------------------------------------------------
 
-    always @(posedge clk) begin
+// ------------------------------------------------
+// PROGRAM COUNTER AND LOAD STATE
+// ------------------------------------------------
 
-        if (reset) begin
-
-            pc <= 16'b0;
-
-            load_pending <= 1'b0;
-            load_rd <= 3'b0;
-
-        end
-
-        // LOAD: first clock edge
-        else if (load_request) begin
-
-            // Remember destination register
-            load_rd <= rd;
-
-            // Mark LOAD as pending
-            load_pending <= 1'b1;
-
-            // Keep PC at current instruction
-            pc <= pc;
-
-        end
-
-        // LOAD: second clock edge
-        else if (load_pending) begin
-
-            // Register file writes mem_read_data
-            // at this same clock edge.
-
-            load_pending <= 1'b0;
-
-            // Move to next instruction
-            pc <= pc + 1'b1;
-
-        end
-
-        // HALT
-        else if (is_halt) begin
-
-            pc <= pc;
-
-        end
-
-        // JMP
-        else if (opcode == 4'b1000) begin
-
-            pc <= {4'b0, addrj};
-
-        end
-
-        // BEQ
-        else if (opcode == 4'b1001 && zero_flag) begin
-
-            pc <= pc + {{10{offset6[5]}}, offset6};
-
-        end
-
-        // BNE
-        else if (opcode == 4'b1010 && !zero_flag) begin
-
-            pc <= pc + {{10{offset6[5]}}, offset6};
-
-        end
-
-        // Normal instruction
-        else begin
-
-            pc <= pc + 1'b1;
-
-        end
-
+always @(posedge clk) begin
+    if (reset) begin
+        pc <= 16'b0;
+        load_pending <= 1'b0;
+        load_rd <= 3'b0;
+        pc_fault <= 1'b0;
+    end
+    // Invalid instruction address: halt permanently
+    else if (pc_invalid) begin
+        pc_fault <= 1'b1;
+        load_pending <= 1'b0;
+        pc <= pc;
+    end
+    // Already halted because of invalid PC
+    else if (pc_fault) begin
+        pc <= pc;
+    end
+    // LOAD: first clock edge
+    else if (load_request) begin
+        load_rd <= rd;
+        load_pending <= 1'b1;
+        pc <= pc;
+    end
+    // LOAD: second clock edge
+    else if (load_pending) begin
+        load_pending <= 1'b0;
+        pc <= pc + 1'b1;
+    end
+    // HALT
+    else if (is_halt) begin
+        pc <= pc;
+    end
+    // JMP
+    else if (opcode == 4'b1000) begin
+        pc <= {4'b0, addrj};
+    end
+    // BEQ
+    else if (opcode == 4'b1001 && zero_flag) begin
+        pc <= pc + {{10{offset6[5]}}, offset6};
+    end
+    // BNE
+    else if (opcode == 4'b1010 && !zero_flag) begin
+        pc <= pc + {{10{offset6[5]}}, offset6};
+    end
+    // Normal instruction
+    else begin
+        pc <= pc + 1'b1;
     end
 
+end
 endmodule

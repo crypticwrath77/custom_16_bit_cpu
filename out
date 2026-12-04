@@ -1,0 +1,168 @@
+
+============================================
+Running: Baseline CPU
+============================================
+WARNING: rtl/instruction_memory.v:16: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile build/cpu_test.vcd opened for output.
+-----------------------------------
+       16-BIT CPU TEST
+-----------------------------------
+Cycle=0 | PC=1 | Instruction=c47b | ALU=123 | WriteData=123
+Cycle=1 | PC=2 | Instruction=7280 | ALU=10 | WriteData=10
+Cycle=2 | PC=3 | Instruction=6640 | ALU=10 | WriteData=10
+Cycle=3 | PC=3 | Instruction=6640 | ALU=10 | WriteData=123
+Cycle=4 | PC=4 | Instruction=08d0 | ALU=246 | WriteData=246
+Cycle=5 | PC=5 | Instruction=b000 | ALU=0 | WriteData=0
+PASS: HALT holds PC at address 5
+
+Checking results...
+
+-----------------------------------
+          ALL TESTS PASSED
+-----------------------------------
+R1       = 10
+R2       = 123
+Memory10 = 123
+R3       = 123
+R4       = 246
+-----------------------------------
+tb_cpu.v:111: $finish called at 86000 (1ps)
+RESULT: PASS - Baseline CPU
+
+============================================
+Running: PC Boundary and Reset Recovery
+============================================
+WARNING: rtl/instruction_memory.v:16: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+PASS: Invalid PC detected
+PASS: CPU remains halted
+PASS: Reset cleared PC fault
+PASS: CPU resumed execution after reset
+-----------------------------------
+RESET RECOVERY TEST PASSED
+-----------------------------------
+tests/tb_pc_boundary.v:109: $finish called at 96000 (1ps)
+RESULT: PASS - PC Boundary and Reset Recovery
+
+============================================
+Running: Control Flow Boundary
+============================================
+WARNING: rtl/instruction_memory.v:16: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+PASS: JMP to address 256 triggers fault
+PASS: Taken BEQ to address 256 triggers fault
+PASS: Taken BNE to address 256 triggers fault
+PASS: Untaken BNE does not trigger branch fault
+-----------------------------------
+CONTROL FLOW BOUNDARY TESTS PASSED
+-----------------------------------
+tests/tb_control_boundary.v:140: $finish called at 116000 (1ps)
+RESULT: PASS - Control Flow Boundary
+
+============================================
+Running: Invalid Write Protection
+============================================
+WARNING: rtl/instruction_memory.v:16: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+PASS: CPU entered invalid-PC fault
+PASS: STORE blocked during invalid-PC fault
+PASS: LDI blocked during invalid-PC fault
+-----------------------------------
+INVALID WRITE PROTECTION PASSED
+PC          = 256
+Memory[10]  = aaaa
+R3          = beef
+-----------------------------------
+tests/tb_invalid_write.v:143: $finish called at 76000 (1ps)
+RESULT: PASS - Invalid Write Protection
+
+============================================
+Running: ALU Edge Cases
+============================================
+PASS: ADD overflow | Result = 0000
+PASS: ADD maximum | Result = fffe
+PASS: SUB underflow | Result = ffff
+PASS: SUB equal operands | Result = 0000
+PASS: MUL overflow | Result = fffe
+PASS: MUL truncation | Result = 0000
+PASS: MUL large operands | Result = 0000
+PASS: Zero flag
+-----------------------------------
+ALU EDGE TESTS PASSED: 7
+-----------------------------------
+tests/tb_alu_edge.v:99: $finish called at 70000 (1ps)
+RESULT: PASS - ALU Edge Cases
+
+============================================
+Running: Register File
+============================================
+PASS: R0 reads zero after attempted write
+PASS: Writes completed for R1–R7
+PASS: All registers R1–R7 read correctly
+PASS: Simultaneous two-port read
+PASS: Mixed R0 and normal register read
+-----------------------------------
+REGISTER FILE TESTS PASSED
+R0 = 0000
+-----------------------------------
+tests/tb_regfile.v:144: $finish called at 95000 (1ps)
+RESULT: PASS - Register File
+
+============================================
+Running: Data Memory
+============================================
+PASS: Read address 0 = 1234
+PASS: Read address 255 = abcd
+PASS: Read address 10 = aaaa
+PASS: Read address 20 = bbbb
+PASS: Read address 30 = cccc
+PASS: Same-address read/write returns old data
+PASS: Read address 10 = 5555
+PASS: Read address 20 = bbbb
+PASS: Read address 30 = cccc
+-----------------------------------
+DATA MEMORY TESTS PASSED
+-----------------------------------
+tests/tb_dmem.v:141: $finish called at 146000 (1ps)
+RESULT: PASS - Data Memory
+
+============================================
+Running: Branch Offsets
+============================================
+WARNING: rtl/instruction_memory.v:16: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+PASS: Positive offset +5 | PC=25
+PASS: Negative offset -5 | PC=15
+PASS: Zero offset | PC=20
+PASS: Maximum positive offset | PC=51
+PASS: Maximum negative offset | PC=8
+PASS: Negative PC underflow | PC=65533
+PASS: Negative PC underflow triggers fault
+-----------------------------------
+BRANCH OFFSET TESTS PASSED
+-----------------------------------
+tests/tb_branch_offsets.v:114: $finish called at 136000 (1ps)
+RESULT: PASS - Branch Offsets
+
+============================================
+Running: LOAD Reset Behaviour
+============================================
+WARNING: rtl/instruction_memory.v:16: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+PASS: Reset before LOAD
+PASS: LOAD entered pending state
+PASS: Reset cancelled incomplete LOAD
+PASS: LOAD executes correctly after reset
+PASS: Completed LOAD survives reset
+-----------------------------------
+LOAD RESET TESTS PASSED
+R2 = 1234
+PC = 0
+-----------------------------------
+tests/tb_load_reset.v:156: $finish called at 56000 (1ps)
+RESULT: PASS - LOAD Reset Behaviour
+
+============================================
+         CPU-16 REGRESSION SUMMARY
+============================================
+Total tests : 9
+Passed      : 9
+Failed      : 0
+
+ALL REGRESSION TESTS PASSED!
+============================================
