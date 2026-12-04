@@ -1,21 +1,22 @@
-module imem(
-            input wire [15:0]  addr,
-            output wire [15:0] instruction
-            );
-   reg [15:0] mem [0:255];
-   initial begin
-      // mem[0] = 16'hAAAA;
-      // mem[1] = 16'hBBBB;
-      // mem[2] = 16'hCCCC;
-      // mem[3] = 16'hDDDD;
-      // mem[0] = 16'hC20A;
-      // mem[1] = 16'hC414;
-      // mem[2] = 16'h0650;
-      // mem[3] = 16'hB000;
-      // mem[4] = 16'hB000;
-      // mem[5] = 16'hB000;
-      $readmemh("out.hex", mem, 0, 12);
-   end
-   assign instruction = mem[addr];
+module imem (
+    input wire [7:0] addr,
+    output wire [15:0] instruction
+);
 
-endmodule // imen
+    reg [15:0] mem [0:255];
+
+    integer i;
+
+    // Initialize instruction memory to NOP.
+    initial begin
+        for (i = 0; i < 256; i = i + 1)
+            mem[i] = 16'h0000;
+
+        // Load the actual program.
+        $readmemh("out.hex", mem);
+    end
+
+    // Asynchronous instruction read.
+    assign instruction = mem[addr];
+
+endmodule
