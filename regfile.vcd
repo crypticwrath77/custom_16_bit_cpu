@@ -1,5 +1,5 @@
 $date
-	Fri Jun  5 15:59:56 2026
+	Tue Dec  1 22:43:04 2026
 $end
 $version
 	Icarus Verilog
@@ -25,6 +25,7 @@ $var wire 16 , write_data [15:0] $end
 $var wire 1 ( write_enable $end
 $var wire 16 - read2 [15:0] $end
 $var wire 16 . read1 [15:0] $end
+$var integer 32 / i [31:0] $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
@@ -33,6 +34,7 @@ $dumpall
 $end
 #0
 $dumpvars
+b1000 /
 b0 .
 b0 -
 b0 ,
@@ -70,30 +72,20 @@ b1 *
 #15
 1#
 #16
-b11001000 '
-b11001000 ,
-b11 $
-b11 )
+b1100100 !
+b1100100 -
+b10 &
+b10 +
 #20
 0#
 #25
 1#
-#26
-b1100100 "
-b1100100 .
-b11001000 !
-b11001000 -
-b11 &
-b11 +
-b10 %
-b10 *
-#27
-b1100100 '
-b1100100 ,
-b10 $
-b10 )
 #30
 0#
 #35
 1#
-#36
+#40
+0#
+#45
+1#
+#46

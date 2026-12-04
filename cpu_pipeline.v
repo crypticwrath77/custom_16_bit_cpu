@@ -1,65 +1,29 @@
 /*
- IF stage:
-  - reads PC
-  - fetches instruction from imem
-  - latches into IF_ID register
+  5-stage pipelined 16-bit RISC CPU
 
-ID stage:
-  - reads from IF_ID register
-  - decodes opcode → control signals
-  - reads register file
-  - latches into ID_EX register
+  IF  : read PC, fetch instruction from imem, latch into IF_ID
+  ID  : decode opcode -> control signals, read register file
+        (with bypass from WB), latch into ID_EX
+  EX  : ALU (with forwarding from EX/MEM and MEM/WB), resolve branches,
+        latch into EX_MEM
+  MEM : LOAD/STORE to data memory, latch into MEM_WB
+  WB  : write result back to the register file
 
-EX stage:
-  - reads from ID_EX register
-  - ALU computes result
-  - latches into EX_MEM register
+  Hazard handling:
+    - RAW hazards     : forwarding from EX/MEM and MEM/WB into the ALU inputs
+    - same-cycle WB   : register file bypass in ID (write and read same reg)
+    - load-use hazard : one-cycle stall (PC and IF/ID held, bubble into ID/EX)
+    - control hazards : branch/jump resolved in EX, flush IF/ID and ID/EX
+    - HALT            : holds PC and IF/ID once HALT reaches ID
 
-MEM stage:
-  - reads from EX_MEM register
-  - LOAD/STORE to data memory
-  - latches into MEM_WB register
-
-WB stage:
-  - reads from MEM_WB register
-  - writes result back to register file
-
-// IF/ID — carries raw instruction and PC
-IF_ID_instruction
-IF_ID_pc
-
-// ID/EX — carries decoded values and control signals
-ID_EX_pc
-ID_EX_read1      // register file output rs1
-ID_EX_read2      // register file output rs2
-ID_EX_imm8       // immediate for LDI
-ID_EX_rd         // destination register
-ID_EX_rs1        // source reg 1 (needed for forwarding)
-ID_EX_rs2        // source reg 2 (needed for forwarding)
-ID_EX_alu_op     // which ALU operation
-ID_EX_alu_src    // register or immediate
-ID_EX_reg_write  // should we write to register?
-ID_EX_mem_read   // is this a LOAD?
-ID_EX_mem_write  // is this a STORE?
-ID_EX_is_branch  // is this a branch?
-ID_EX_opcode     // needed for branch type
-
-// EX/MEM — carries ALU result and control signals
-EX_MEM_alu_result
-EX_MEM_read2     // for STORE — value to write to memory
-EX_MEM_rd
-EX_MEM_zero_flag
-EX_MEM_reg_write
-EX_MEM_mem_read
-EX_MEM_mem_write
-
-// MEM/WB — carries data to write back
-MEM_WB_data      // either ALU result or memory read data
-MEM_WB_rd
-MEM_WB_reg_write
-MEM_WB_mem_read  // needed to select correct writeback data
-MEM_WB_alu_result
- */
+  Instruction field layout (matches assembler.py):
+    R-type : op[15:12] rd[11:9] rs1[8:6] rs2[5:3]
+    LDI    : op[15:12] rd[11:9] imm8[7:0]
+    LOAD   : op[15:12] rd[11:9] ra[8:6]            -> rd = mem[R[ra]]
+    STORE  : op[15:12] ra[11:9] rs[8:6]            -> mem[R[ra]] = R[rs]
+    BEQ/BNE: op[15:12] rs1[11:9] rs2[8:6] off6[5:0]
+    JMP    : op[15:12] addr12[11:0]
+*/
 module cpu_pipeline(
     input wire clk,
     input wire reset
@@ -67,11 +31,13 @@ module cpu_pipeline(
 
     reg [15:0] pc;
 
-    // IF/ID pipeline register
+    // ---------------- pipeline registers ----------------
+
+    // IF/ID
     reg [15:0] IF_ID_instruction;
     reg [15:0] IF_ID_pc;
 
-    // ID/EX pipeline register
+    // ID/EX
     reg [15:0] ID_EX_read1, ID_EX_read2;
     reg [7:0]  ID_EX_imm8;
     reg [11:0] ID_EX_imm12;
@@ -84,62 +50,95 @@ module cpu_pipeline(
     reg        ID_EX_reg_write, ID_EX_mem_read;
     reg        ID_EX_mem_write, ID_EX_is_branch;
 
-    // EX/MEM pipeline register
+    // EX/MEM
     reg [15:0] EX_MEM_alu_result, EX_MEM_read2;
     reg [2:0]  EX_MEM_rd;
     reg        EX_MEM_zero_flag;
     reg        EX_MEM_reg_write, EX_MEM_mem_read, EX_MEM_mem_write;
 
-    // MEM/WB pipeline register
+    // MEM/WB
     reg [15:0] MEM_WB_alu_result, MEM_WB_mem_data;
     reg [2:0]  MEM_WB_rd;
     reg        MEM_WB_reg_write, MEM_WB_mem_read;
 
-    // module output wires
+    // ---------------- module output wires ----------------
     wire [15:0] instruction;
     wire [15:0] rf_read1, rf_read2;
     wire [15:0] alu_result;
     wire        zero_flag;
     wire [15:0] mem_read_data;
 
-    // ID stage decode wires
+    // ---------------- ID stage: decode ----------------
     wire [3:0]  opcode  = IF_ID_instruction[15:12];
     wire [2:0]  rd      = IF_ID_instruction[11:9];
     wire [2:0]  rs1     = IF_ID_instruction[8:6];
     wire [2:0]  rs2     = IF_ID_instruction[5:3];
     wire [7:0]  imm8    = IF_ID_instruction[7:0];
-    wire [5:0]  offset6 = IF_ID_instruction[5:0];
-    wire [11:0] addrj   = IF_ID_instruction[11:0];
 
-   // ID stage control signals
-   reg          reg_write, mem_read, mem_write;
-   reg          alu_src, is_branch, is_halt;
-   reg [3:0]    alu_op;
+    // ID stage control signals
+    reg         reg_write, mem_read, mem_write;
+    reg         alu_src, is_branch, is_halt;
+    reg [3:0]   alu_op;
 
-   // branch register mux — BNE/BEQ use different bit positions
-   wire [2:0]   branch_rs1 = IF_ID_instruction[11:9];
-   wire [2:0]   branch_rs2 = IF_ID_instruction[8:6];
-   wire [2:0]   rf_rs1 = is_branch ? branch_rs1 : rs1;
-   wire [2:0]   rf_rs2 = is_branch ? branch_rs2 : rs2;
-    // EX stage wires
-    wire [15:0] alu_b   = ID_EX_alu_src ? {8'b0, ID_EX_imm8} : ID_EX_read2;
+    // BEQ/BNE/STORE keep their two registers in bits [11:9] and [8:6]
+    wire [2:0]  branch_rs1 = IF_ID_instruction[11:9];
+    wire [2:0]  branch_rs2 = IF_ID_instruction[8:6];
+    wire        use_alt_fields = is_branch | mem_write;
+    wire [2:0]  rf_rs1 = use_alt_fields ? branch_rs1 : rs1;
+    wire [2:0]  rf_rs2 = use_alt_fields ? branch_rs2 : rs2;
 
-    // WB stage wire
+    // ---------------- WB stage wire ----------------
     wire [15:0] wb_data = MEM_WB_mem_read ? MEM_WB_mem_data : MEM_WB_alu_result;
 
-    // branch detection — happens in EX stage
+    // ---------------- ID stage: register file bypass ----------------
+    // If the instruction in WB is writing the register we are reading right
+    // now, take the value straight from WB (the regfile only updates at the
+    // clock edge, so it would still return the old value).
+    wire [15:0] id_read1 = (MEM_WB_reg_write && MEM_WB_rd != 3'b000 && MEM_WB_rd == rf_rs1)
+                           ? wb_data : rf_read1;
+    wire [15:0] id_read2 = (MEM_WB_reg_write && MEM_WB_rd != 3'b000 && MEM_WB_rd == rf_rs2)
+                           ? wb_data : rf_read2;
+
+    // ---------------- load-use hazard ----------------
+    // A LOAD is in EX and the instruction in ID needs its result: stall once.
+    wire load_use_stall = ID_EX_mem_read && (ID_EX_rd != 3'b000) &&
+                          (ID_EX_rd == rf_rs1 || ID_EX_rd == rf_rs2);
+
+    // ---------------- EX stage: forwarding ----------------
+    // The instruction in MEM may be a LOAD, in which case its result is the
+    // data memory output and not the ALU result.
+    wire [15:0] mem_stage_result = EX_MEM_mem_read ? mem_read_data : EX_MEM_alu_result;
+
+    wire fwd_a_mem = EX_MEM_reg_write && (EX_MEM_rd != 3'b000) && (EX_MEM_rd == ID_EX_rs1);
+    wire fwd_a_wb  = MEM_WB_reg_write && (MEM_WB_rd != 3'b000) && (MEM_WB_rd == ID_EX_rs1);
+    wire fwd_b_mem = EX_MEM_reg_write && (EX_MEM_rd != 3'b000) && (EX_MEM_rd == ID_EX_rs2);
+    wire fwd_b_wb  = MEM_WB_reg_write && (MEM_WB_rd != 3'b000) && (MEM_WB_rd == ID_EX_rs2);
+
+    // EX/MEM is newer than MEM/WB, so it has priority
+    wire [15:0] fwd_a = fwd_a_mem ? mem_stage_result :
+                        fwd_a_wb  ? wb_data          : ID_EX_read1;
+    wire [15:0] fwd_b = fwd_b_mem ? mem_stage_result :
+                        fwd_b_wb  ? wb_data          : ID_EX_read2;
+
+    // LDI ignores rs1 (its bits overlap the immediate field)
+    wire [15:0] alu_a = (ID_EX_opcode == 4'b1100) ? 16'b0 : fwd_a;
+
+    // STORE: address = R[ra] + 0, and the data (fwd_b) goes to memory
+    wire [15:0] alu_b = ID_EX_alu_src   ? {8'b0, ID_EX_imm8} :
+                        ID_EX_mem_write ? 16'b0              : fwd_b;
+
+    // ---------------- EX stage: branch resolution ----------------
     wire branch_taken = ID_EX_is_branch && (
-        (ID_EX_opcode == 4'b1000) ||
-        (ID_EX_opcode == 4'b1001 &&  zero_flag) ||
-        (ID_EX_opcode == 4'b1010 && !zero_flag)
+        (ID_EX_opcode == 4'b1000) ||                    // JMP
+        (ID_EX_opcode == 4'b1001 &&  zero_flag) ||      // BEQ
+        (ID_EX_opcode == 4'b1010 && !zero_flag)         // BNE
     );
 
-    // branch target PC
     wire [15:0] branch_target =
         (ID_EX_opcode == 4'b1000) ? {4'b0, ID_EX_imm12} :
         ID_EX_pc + {{10{ID_EX_offset6[5]}}, ID_EX_offset6};
 
-    // ── module instantiations ──
+    // ---------------- module instantiations ----------------
 
     imem imem0 (
         .addr(pc),
@@ -158,7 +157,7 @@ module cpu_pipeline(
     );
 
     alu alu0 (
-        .a(ID_EX_read1),
+        .a(alu_a),
         .b(alu_b),
         .op(ID_EX_alu_op),
         .result(alu_result),
@@ -173,16 +172,20 @@ module cpu_pipeline(
         .read_data(mem_read_data)
     );
 
-    // ── IF stage ──
+    // ---------------- IF stage ----------------
     always @(posedge clk) begin
         if (reset) begin
             pc                <= 16'b0;
             IF_ID_instruction <= 16'b0;
             IF_ID_pc          <= 16'b0;
         end else if (branch_taken) begin
-            pc                <= branch_target + 1;
+            // checked first so a wrong-path HALT still gets flushed
+            pc                <= branch_target;
             IF_ID_instruction <= 16'b0;
             IF_ID_pc          <= 16'b0;
+        end else if (load_use_stall || is_halt) begin
+            // hold PC and IF/ID
+            pc                <= pc;
         end else begin
             IF_ID_instruction <= instruction;
             IF_ID_pc          <= pc;
@@ -190,7 +193,7 @@ module cpu_pipeline(
         end
     end
 
-    // ── ID stage control unit ──
+    // ---------------- ID stage: control unit ----------------
     always @(*) begin
         reg_write = 0; mem_read  = 0; mem_write = 0;
         alu_src   = 0; is_branch = 0; is_halt   = 0;
@@ -213,27 +216,28 @@ module cpu_pipeline(
         endcase
     end
 
-    // ── ID/EX pipeline register ──
+    // ---------------- ID/EX pipeline register ----------------
     always @(posedge clk) begin
-        if (reset || branch_taken) begin
-            ID_EX_read1     <= 0; ID_EX_read2    <= 0;
-            ID_EX_imm8      <= 0; ID_EX_rd       <= 0;
-            ID_EX_rs1       <= 0; ID_EX_rs2      <= 0;
-            ID_EX_alu_op    <= 0; ID_EX_alu_src  <= 0;
-            ID_EX_reg_write <= 0; ID_EX_mem_read <= 0;
+        if (reset || branch_taken || load_use_stall) begin
+            // flush / bubble
+            ID_EX_read1     <= 0; ID_EX_read2     <= 0;
+            ID_EX_imm8      <= 0; ID_EX_rd        <= 0;
+            ID_EX_rs1       <= 0; ID_EX_rs2       <= 0;
+            ID_EX_alu_op    <= 0; ID_EX_alu_src   <= 0;
+            ID_EX_reg_write <= 0; ID_EX_mem_read  <= 0;
             ID_EX_mem_write <= 0; ID_EX_is_branch <= 0;
-            ID_EX_opcode    <= 0; ID_EX_imm12    <= 0;
-            ID_EX_offset6   <= 0; ID_EX_pc       <= 0;
+            ID_EX_opcode    <= 0; ID_EX_imm12     <= 0;
+            ID_EX_offset6   <= 0; ID_EX_pc        <= 0;
         end else begin
-            ID_EX_read1     <= rf_read1;
-            ID_EX_read2     <= rf_read2;
+            ID_EX_read1     <= id_read1;
+            ID_EX_read2     <= id_read2;
             ID_EX_imm8      <= imm8;
             ID_EX_imm12     <= IF_ID_instruction[11:0];
             ID_EX_offset6   <= IF_ID_instruction[5:0];
             ID_EX_pc        <= IF_ID_pc;
             ID_EX_rd        <= rd;
-            ID_EX_rs1       <= rs1;
-            ID_EX_rs2       <= rs2;
+            ID_EX_rs1       <= rf_rs1;   // muxed, so BEQ/BNE/STORE forward correctly
+            ID_EX_rs2       <= rf_rs2;
             ID_EX_alu_op    <= alu_op;
             ID_EX_alu_src   <= alu_src;
             ID_EX_reg_write <= reg_write;
@@ -244,16 +248,16 @@ module cpu_pipeline(
         end
     end
 
-    // ── EX/MEM pipeline register ──
+    // ---------------- EX/MEM pipeline register ----------------
     always @(posedge clk) begin
         if (reset) begin
-            EX_MEM_alu_result <= 0; EX_MEM_read2    <= 0;
+            EX_MEM_alu_result <= 0; EX_MEM_read2     <= 0;
             EX_MEM_rd         <= 0; EX_MEM_zero_flag <= 0;
             EX_MEM_reg_write  <= 0; EX_MEM_mem_read  <= 0;
             EX_MEM_mem_write  <= 0;
         end else begin
             EX_MEM_alu_result <= alu_result;
-            EX_MEM_read2      <= ID_EX_read2;
+            EX_MEM_read2      <= fwd_b;     // forwarded value, so STORE data is current
             EX_MEM_rd         <= ID_EX_rd;
             EX_MEM_zero_flag  <= zero_flag;
             EX_MEM_reg_write  <= ID_EX_reg_write;
@@ -262,10 +266,10 @@ module cpu_pipeline(
         end
     end
 
-    // ── MEM/WB pipeline register ──
+    // ---------------- MEM/WB pipeline register ----------------
     always @(posedge clk) begin
         if (reset) begin
-            MEM_WB_alu_result <= 0; MEM_WB_mem_data <= 0;
+            MEM_WB_alu_result <= 0; MEM_WB_mem_data  <= 0;
             MEM_WB_rd         <= 0; MEM_WB_reg_write <= 0;
             MEM_WB_mem_read   <= 0;
         end else begin

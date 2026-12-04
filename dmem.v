@@ -6,7 +6,7 @@ module dmem(
             output wire [15:0] read_data
             );
 
-   reg [15:0] mem [0:255];
+   reg [15:0] mem [0:255]; // declares an array of 256 memory locations with each of the location holding 16 bits
    assign read_data = mem[addr];
 
    always @(posedge clk) begin
