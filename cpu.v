@@ -47,11 +47,20 @@ module cpu(
    wire [15:0] mem_read_data;
 
 
-   wire [15:0] alu_b = alu_src ? {8'b0, imm8} : read2;
    wire [15:0] write_data = mem_read ? mem_read_data : alu_result;
-   wire [2:0] alu_rs1 = is_branch ? branch_rs1 : rs1;
-   wire [2:0] alu_rs2 = is_branch ? branch_rs2 : rs2;
+   wire        use_alt_fields = is_branch | mem_write;
+   wire [2:0]  alu_rs1 = use_alt_fields ? branch_rs1 : rs1;
+   wire [2:0]  alu_rs2 = use_alt_fields ? branch_rs2 : rs2;
+   wire [15:0] alu_a   = (opcode == 4'b1100) ? 16'b0 : read1;
+   wire [15:0] alu_b   = alu_src ? {8'b0, imm8} : (mem_write ? 16'b0 : read2);
+
+   // wire [15:0] alu_b = alu_src ? {8'b0, imm8} : read2;
+   // wire [15:0] write_data = mem_read ? mem_read_data : alu_result;
+   // wire [2:0] alu_rs1 = is_branch ? branch_rs1 : rs1;
+   // wire [2:0] alu_rs2 = is_branch ? branch_rs2 : rs2;
    // then importing those shitty ahh things that i wrote for gods sake this is gonna be a pain
+
+
 
    imem imem0(
               .addr(pc),

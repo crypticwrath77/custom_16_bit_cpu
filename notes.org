@@ -1,0 +1,20 @@
+#+title: Notes
+
+* cpu.v file:
+- there is only one module for this file which is pretty obvious cause cpu only one module right.
+- program counter which is 16 bit.
+- instruction is also 16 bit.
+- opcode is a lil cooked but i mean its whatever
+- some control signals
+-
+
+
+* alu.v file:
+- 16 bit input wires, 4 bit operation wire so we can do 16 operations.
+- add, sub, mul, nand, nor
+- we can obviously increase the number of instructions that we can provide to the cpu
+- jmp, jne we can implement these but we'll have to wait for some time.
+
+* reg_file.v
+- rs1, rs2s are register file numberings and not the address of them or smthg.
+-
