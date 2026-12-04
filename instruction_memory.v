@@ -14,7 +14,7 @@ module imem(
       // mem[3] = 16'hB000;
       // mem[4] = 16'hB000;
       // mem[5] = 16'hB000;
-      $readmemh("out.hex",mem);
+      $readmemh("out.hex", mem, 0, 12);
    end
    assign instruction = mem[addr];
 
