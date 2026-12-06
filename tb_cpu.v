@@ -14,15 +14,24 @@ module tb_cpu;
     integer cycles;
 
     // CPU under test
-    cpu dut (
-        .clk(clk),
-        .reset(reset),
-        .debug_pc(debug_pc),
-        .debug_instruction(debug_instruction),
-        .debug_alu_result(debug_alu_result),
-        .debug_register_data(debug_register_data)
-    );
+	wire [15:0] instruction;
+	wire [15:0] instruction_address;
 
+	imem instruction_memory (
+	    .addr(instruction_address[7:0]),
+	    .instruction(instruction)
+	);
+
+	cpu dut (
+	    .clk(clk),
+	    .reset(reset),
+	    .instruction(instruction),
+	    .instruction_address(instruction_address),
+	    .debug_pc(debug_pc),
+	    .debug_instruction(debug_instruction),
+	    .debug_alu_result(debug_alu_result),
+	    .debug_register_data(debug_register_data)
+	);
     // 10 ns clock period
     initial clk = 0;
     always #5 clk = ~clk;

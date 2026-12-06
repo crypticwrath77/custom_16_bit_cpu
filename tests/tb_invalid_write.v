@@ -6,6 +6,9 @@ module tb_invalid_write;
     reg clk = 0;
     reg reset = 1;
 
+    wire [15:0] instruction;
+    wire [15:0] instruction_address;
+
     wire [15:0] debug_pc;
     wire [15:0] debug_instruction;
     wire [15:0] debug_alu_result;
@@ -13,9 +16,18 @@ module tb_invalid_write;
 
     integer i;
 
+    // External instruction memory
+    imem instruction_memory (
+        .addr(instruction_address[7:0]),
+        .instruction(instruction)
+    );
+
+    // CPU under test
     cpu uut (
         .clk(clk),
         .reset(reset),
+        .instruction(instruction),
+        .instruction_address(instruction_address),
         .debug_pc(debug_pc),
         .debug_instruction(debug_instruction),
         .debug_alu_result(debug_alu_result),
@@ -31,10 +43,10 @@ module tb_invalid_write;
         // --------------------------------------------
 
         for (i = 0; i < 256; i = i + 1)
-            uut.imem0.mem[i] = 16'h0000;
+            instruction_memory.mem[i] = 16'h0000;
 
         // Address 255: NOP
-        uut.imem0.mem[255] = 16'h0000;
+        instruction_memory.mem[255] = 16'h0000;
 
         // --------------------------------------------
         // INITIALIZE REGISTER FILE AND DATA MEMORY
@@ -82,7 +94,7 @@ module tb_invalid_write;
         // R1 = 10, R2 = 123
         // Encoding = 16'h7280
 
-        uut.imem0.mem[0] = 16'h7280;
+        instruction_memory.mem[0] = 16'h7280;
 
         #1;
 
@@ -106,7 +118,7 @@ module tb_invalid_write;
         // LDI R3, 0x55
         // Encoding = 16'hC655
 
-        uut.imem0.mem[0] = 16'hC655;
+        instruction_memory.mem[0] = 16'hC655;
 
         #1;
 
