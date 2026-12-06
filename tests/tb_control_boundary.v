@@ -6,6 +6,9 @@ module tb_control_boundary;
     reg clk = 0;
     reg reset = 1;
 
+    wire [15:0] instruction;
+    wire [15:0] instruction_address;
+
     wire [15:0] debug_pc;
     wire [15:0] debug_instruction;
     wire [15:0] debug_alu_result;
@@ -13,9 +16,18 @@ module tb_control_boundary;
 
     integer i;
 
+    // External instruction memory
+    imem instruction_memory (
+        .addr(instruction_address[7:0]),
+        .instruction(instruction)
+    );
+
+    // CPU under test
     cpu uut (
         .clk(clk),
         .reset(reset),
+        .instruction(instruction),
+        .instruction_address(instruction_address),
         .debug_pc(debug_pc),
         .debug_instruction(debug_instruction),
         .debug_alu_result(debug_alu_result),
@@ -24,7 +36,7 @@ module tb_control_boundary;
 
     always #5 clk = ~clk;
 
-    // Reset the CPU and set the starting PC.
+    // Reset CPU and set starting PC.
     task reset_and_set_pc;
         input [15:0] start_pc;
         begin
@@ -58,7 +70,6 @@ module tb_control_boundary;
 
             if (debug_pc !== expected_pc)
                 $fatal(1, "FAIL: PC changed after fault");
-
         end
     endtask
 
@@ -66,14 +77,14 @@ module tb_control_boundary;
 
         // Initialize instruction memory with NOPs.
         for (i = 0; i < 256; i = i + 1)
-            uut.imem0.mem[i] = 16'h0000;
+            instruction_memory.mem[i] = 16'h0000;
 
         // ------------------------------------------------
         // TEST 1: JMP TO ADDRESS 256
         // JMP 0x100 = 16'h8100
         // ------------------------------------------------
 
-        uut.imem0.mem[10] = 16'h8100;
+        instruction_memory.mem[10] = 16'h8100;
 
         reset_and_set_pc(16'd10);
         check_fault(16'd256);
@@ -86,7 +97,7 @@ module tb_control_boundary;
         // PC = 254 + 2 = 256
         // ------------------------------------------------
 
-        uut.imem0.mem[254] = 16'h9002;
+        instruction_memory.mem[254] = 16'h9002;
 
         reset_and_set_pc(16'd254);
         check_fault(16'd256);
@@ -100,7 +111,7 @@ module tb_control_boundary;
         // ------------------------------------------------
 
         uut.rf0.registers[1] = 16'd1;
-        uut.imem0.mem[254] = 16'hA202;
+        instruction_memory.mem[254] = 16'hA202;
 
         reset_and_set_pc(16'd254);
         check_fault(16'd256);

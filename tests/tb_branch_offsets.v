@@ -6,6 +6,9 @@ module tb_branch_offsets;
     reg clk = 0;
     reg reset = 1;
 
+    wire [15:0] instruction;
+    wire [15:0] instruction_address;
+
     wire [15:0] debug_pc;
     wire [15:0] debug_instruction;
     wire [15:0] debug_alu_result;
@@ -13,9 +16,18 @@ module tb_branch_offsets;
 
     integer i;
 
+    // External instruction memory
+    imem instruction_memory (
+        .addr(instruction_address[7:0]),
+        .instruction(instruction)
+    );
+
+    // CPU under test
     cpu uut (
         .clk(clk),
         .reset(reset),
+        .instruction(instruction),
+        .instruction_address(instruction_address),
         .debug_pc(debug_pc),
         .debug_instruction(debug_instruction),
         .debug_alu_result(debug_alu_result),
@@ -27,7 +39,7 @@ module tb_branch_offsets;
     // Reset and prepare a test.
     task prepare_test;
         input [15:0] start_pc;
-        input [15:0] instruction;
+        input [15:0] instruction_word;
         begin
             @(negedge clk);
             reset = 1;
@@ -36,7 +48,7 @@ module tb_branch_offsets;
             #1;
 
             // Install instruction at starting address.
-            uut.imem0.mem[start_pc[7:0]] = instruction;
+            instruction_memory.mem[start_pc[7:0]] = instruction_word;
 
             @(negedge clk);
             reset = 0;
@@ -66,7 +78,7 @@ module tb_branch_offsets;
 
         // Initialize instruction memory.
         for (i = 0; i < 256; i = i + 1)
-            uut.imem0.mem[i] = 16'h0000;
+            instruction_memory.mem[i] = 16'h0000;
 
         // R0 and R0 are always equal.
 

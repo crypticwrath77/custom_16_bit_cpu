@@ -6,6 +6,9 @@ module tb_load_reset;
     reg clk = 0;
     reg reset = 1;
 
+    wire [15:0] instruction;
+    wire [15:0] instruction_address;
+
     wire [15:0] debug_pc;
     wire [15:0] debug_instruction;
     wire [15:0] debug_alu_result;
@@ -13,9 +16,17 @@ module tb_load_reset;
 
     integer i;
 
+    // External instruction memory
+    imem instruction_memory (
+        .addr(instruction_address[7:0]),
+        .instruction(instruction)
+    );
+
     cpu uut (
         .clk(clk),
         .reset(reset),
+        .instruction(instruction),
+        .instruction_address(instruction_address),
         .debug_pc(debug_pc),
         .debug_instruction(debug_instruction),
         .debug_alu_result(debug_alu_result),
@@ -31,7 +42,7 @@ module tb_load_reset;
         // --------------------------------------------
 
         for (i = 0; i < 256; i = i + 1)
-            uut.imem0.mem[i] = 16'h0000;
+            instruction_memory.mem[i] = 16'h0000;
 
         uut.rf0.registers[1] = 16'd10;
         uut.rf0.registers[2] = 16'hAAAA;
@@ -43,10 +54,10 @@ module tb_load_reset;
         // LOAD R2, [R1 + R0]
         // R1 = 10
         // Expected loaded value = 1234
-        uut.imem0.mem[0] = 16'h6440;
+        instruction_memory.mem[0] = 16'h6440;
 
         // LOAD R3, [R1 + R0]
-        uut.imem0.mem[1] = 16'h6640;
+        instruction_memory.mem[1] = 16'h6640;
 
         // --------------------------------------------
         // TEST 1: RESET BEFORE LOAD
