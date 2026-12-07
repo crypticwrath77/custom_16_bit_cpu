@@ -1,0 +1,873 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+UNITS
+    DATABASE MICRONS 1000 ;
+END UNITS
+
+MACRO cpu
+  FOREIGN cpu 0 0 ;
+  CLASS BLOCK ;
+  SIZE 654.855 BY 654.855 ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  51.68 0 51.82 0.485 ;
+    END
+  END clk
+  PIN debug_alu_result[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  62.72 0 62.86 0.485 ;
+    END
+  END debug_alu_result[0]
+  PIN debug_alu_result[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 374.19 654.855 374.49 ;
+    END
+  END debug_alu_result[10]
+  PIN debug_alu_result[11]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 348.35 654.855 348.65 ;
+    END
+  END debug_alu_result[11]
+  PIN debug_alu_result[12]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 472.11 654.855 472.41 ;
+    END
+  END debug_alu_result[12]
+  PIN debug_alu_result[13]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 402.75 654.855 403.05 ;
+    END
+  END debug_alu_result[13]
+  PIN debug_alu_result[14]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 321.15 654.855 321.45 ;
+    END
+  END debug_alu_result[14]
+  PIN debug_alu_result[15]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 408.19 654.855 408.49 ;
+    END
+  END debug_alu_result[15]
+  PIN debug_alu_result[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  68.24 0 68.38 0.485 ;
+    END
+  END debug_alu_result[1]
+  PIN debug_alu_result[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  70.08 0 70.22 0.485 ;
+    END
+  END debug_alu_result[2]
+  PIN debug_alu_result[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  65.48 0 65.62 0.485 ;
+    END
+  END debug_alu_result[3]
+  PIN debug_alu_result[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  462.92 654.37 463.06 654.855 ;
+    END
+  END debug_alu_result[4]
+  PIN debug_alu_result[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  468.44 654.37 468.58 654.855 ;
+    END
+  END debug_alu_result[5]
+  PIN debug_alu_result[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  416.92 654.37 417.06 654.855 ;
+    END
+  END debug_alu_result[6]
+  PIN debug_alu_result[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  361.72 654.37 361.86 654.855 ;
+    END
+  END debug_alu_result[7]
+  PIN debug_alu_result[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 406.83 654.855 407.13 ;
+    END
+  END debug_alu_result[8]
+  PIN debug_alu_result[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 469.39 654.855 469.69 ;
+    END
+  END debug_alu_result[9]
+  PIN debug_pc[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 468.03 654.855 468.33 ;
+    END
+  END debug_pc[0]
+  PIN instruction_address[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 453.07 654.855 453.37 ;
+    END
+  END instruction_address[0]
+  PIN debug_pc[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 436.75 654.855 437.05 ;
+    END
+  END debug_pc[10]
+  PIN instruction_address[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 438.11 654.855 438.41 ;
+    END
+  END instruction_address[10]
+  PIN debug_pc[11]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 446.27 654.855 446.57 ;
+    END
+  END debug_pc[11]
+  PIN instruction_address[11]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 458.51 654.855 458.81 ;
+    END
+  END instruction_address[11]
+  PIN debug_pc[12]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 465.31 654.855 465.61 ;
+    END
+  END debug_pc[12]
+  PIN instruction_address[12]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 462.59 654.855 462.89 ;
+    END
+  END instruction_address[12]
+  PIN debug_pc[13]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 448.99 654.855 449.29 ;
+    END
+  END debug_pc[13]
+  PIN instruction_address[13]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 447.63 654.855 447.93 ;
+    END
+  END instruction_address[13]
+  PIN debug_pc[14]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 455.79 654.855 456.09 ;
+    END
+  END debug_pc[14]
+  PIN instruction_address[14]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 463.95 654.855 464.25 ;
+    END
+  END instruction_address[14]
+  PIN debug_pc[15]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 454.43 654.855 454.73 ;
+    END
+  END debug_pc[15]
+  PIN instruction_address[15]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 466.67 654.855 466.97 ;
+    END
+  END instruction_address[15]
+  PIN debug_pc[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 451.71 654.855 452.01 ;
+    END
+  END debug_pc[1]
+  PIN instruction_address[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 457.15 654.855 457.45 ;
+    END
+  END instruction_address[1]
+  PIN debug_pc[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 461.23 654.855 461.53 ;
+    END
+  END debug_pc[2]
+  PIN instruction_address[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 459.87 654.855 460.17 ;
+    END
+  END instruction_address[2]
+  PIN debug_pc[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 434.03 654.855 434.33 ;
+    END
+  END debug_pc[3]
+  PIN instruction_address[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 435.39 654.855 435.69 ;
+    END
+  END instruction_address[3]
+  PIN debug_pc[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 421.79 654.855 422.09 ;
+    END
+  END debug_pc[4]
+  PIN instruction_address[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 423.15 654.855 423.45 ;
+    END
+  END instruction_address[4]
+  PIN debug_pc[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 431.31 654.855 431.61 ;
+    END
+  END debug_pc[5]
+  PIN instruction_address[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 432.67 654.855 432.97 ;
+    END
+  END instruction_address[5]
+  PIN debug_pc[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 410.91 654.855 411.21 ;
+    END
+  END debug_pc[6]
+  PIN instruction_address[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 409.55 654.855 409.85 ;
+    END
+  END instruction_address[6]
+  PIN debug_pc[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 404.11 654.855 404.41 ;
+    END
+  END debug_pc[7]
+  PIN instruction_address[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 405.47 654.855 405.77 ;
+    END
+  END instruction_address[7]
+  PIN debug_pc[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 424.51 654.855 424.81 ;
+    END
+  END debug_pc[8]
+  PIN instruction_address[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 428.59 654.855 428.89 ;
+    END
+  END instruction_address[8]
+  PIN debug_pc[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 429.95 654.855 430.25 ;
+    END
+  END debug_pc[9]
+  PIN instruction_address[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 427.23 654.855 427.53 ;
+    END
+  END instruction_address[9]
+  PIN debug_register_data[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 370.11 654.855 370.41 ;
+    END
+  END debug_register_data[0]
+  PIN debug_register_data[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 379.63 654.855 379.93 ;
+    END
+  END debug_register_data[10]
+  PIN debug_register_data[11]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 336.11 654.855 336.41 ;
+    END
+  END debug_register_data[11]
+  PIN debug_register_data[12]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 382.35 654.855 382.65 ;
+    END
+  END debug_register_data[12]
+  PIN debug_register_data[13]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 371.47 654.855 371.77 ;
+    END
+  END debug_register_data[13]
+  PIN debug_register_data[14]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 318.43 654.855 318.73 ;
+    END
+  END debug_register_data[14]
+  PIN debug_register_data[15]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 352.43 654.855 352.73 ;
+    END
+  END debug_register_data[15]
+  PIN debug_register_data[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 319.79 654.855 320.09 ;
+    END
+  END debug_register_data[1]
+  PIN debug_register_data[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 351.07 654.855 351.37 ;
+    END
+  END debug_register_data[2]
+  PIN debug_register_data[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 322.51 654.855 322.81 ;
+    END
+  END debug_register_data[3]
+  PIN debug_register_data[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 346.99 654.855 347.29 ;
+    END
+  END debug_register_data[4]
+  PIN debug_register_data[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 323.87 654.855 324.17 ;
+    END
+  END debug_register_data[5]
+  PIN debug_register_data[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 372.83 654.855 373.13 ;
+    END
+  END debug_register_data[6]
+  PIN debug_register_data[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 363.31 654.855 363.61 ;
+    END
+  END debug_register_data[7]
+  PIN debug_register_data[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 353.79 654.855 354.09 ;
+    END
+  END debug_register_data[8]
+  PIN debug_register_data[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 325.23 654.855 325.53 ;
+    END
+  END debug_register_data[9]
+  PIN debug_instruction[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 444.91 654.855 445.21 ;
+    END
+  END debug_instruction[0]
+  PIN instruction[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 443.55 654.855 443.85 ;
+    END
+  END instruction[0]
+  PIN debug_instruction[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 394.59 654.855 394.89 ;
+    END
+  END debug_instruction[10]
+  PIN instruction[10]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 397.31 654.855 397.61 ;
+    END
+  END instruction[10]
+  PIN debug_instruction[11]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 385.07 654.855 385.37 ;
+    END
+  END debug_instruction[11]
+  PIN instruction[11]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 391.87 654.855 392.17 ;
+    END
+  END instruction[11]
+  PIN debug_instruction[12]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 420.43 654.855 420.73 ;
+    END
+  END debug_instruction[12]
+  PIN instruction[12]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 425.87 654.855 426.17 ;
+    END
+  END instruction[12]
+  PIN debug_instruction[13]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 416.35 654.855 416.65 ;
+    END
+  END debug_instruction[13]
+  PIN instruction[13]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 414.99 654.855 415.29 ;
+    END
+  END instruction[13]
+  PIN debug_instruction[14]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 417.71 654.855 418.01 ;
+    END
+  END debug_instruction[14]
+  PIN instruction[14]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 413.63 654.855 413.93 ;
+    END
+  END instruction[14]
+  PIN debug_instruction[15]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 419.07 654.855 419.37 ;
+    END
+  END debug_instruction[15]
+  PIN instruction[15]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 412.27 654.855 412.57 ;
+    END
+  END instruction[15]
+  PIN debug_instruction[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 442.19 654.855 442.49 ;
+    END
+  END debug_instruction[1]
+  PIN instruction[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 440.83 654.855 441.13 ;
+    END
+  END instruction[1]
+  PIN debug_instruction[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 450.35 654.855 450.65 ;
+    END
+  END debug_instruction[2]
+  PIN instruction[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 439.47 654.855 439.77 ;
+    END
+  END instruction[2]
+  PIN debug_instruction[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 400.03 654.855 400.33 ;
+    END
+  END debug_instruction[3]
+  PIN instruction[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 401.39 654.855 401.69 ;
+    END
+  END instruction[3]
+  PIN debug_instruction[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 376.91 654.855 377.21 ;
+    END
+  END debug_instruction[4]
+  PIN instruction[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 375.55 654.855 375.85 ;
+    END
+  END instruction[4]
+  PIN debug_instruction[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 386.43 654.855 386.73 ;
+    END
+  END debug_instruction[5]
+  PIN instruction[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 387.79 654.855 388.09 ;
+    END
+  END instruction[5]
+  PIN debug_instruction[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 380.99 654.855 381.29 ;
+    END
+  END debug_instruction[6]
+  PIN instruction[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 378.27 654.855 378.57 ;
+    END
+  END instruction[6]
+  PIN debug_instruction[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 393.23 654.855 393.53 ;
+    END
+  END debug_instruction[7]
+  PIN instruction[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 395.95 654.855 396.25 ;
+    END
+  END instruction[7]
+  PIN debug_instruction[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 389.15 654.855 389.45 ;
+    END
+  END debug_instruction[8]
+  PIN instruction[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 390.51 654.855 390.81 ;
+    END
+  END instruction[8]
+  PIN debug_instruction[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 383.71 654.855 384.01 ;
+    END
+  END debug_instruction[9]
+  PIN instruction[9]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 398.67 654.855 398.97 ;
+    END
+  END instruction[9]
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  654.055 470.75 654.855 471.05 ;
+    END
+  END reset
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met5 ;
+        RECT  1.38 647.92 653.66 649.52 ;
+        RECT  1.38 620.72 653.66 622.32 ;
+        RECT  1.38 593.52 653.66 595.12 ;
+        RECT  1.38 566.32 653.66 567.92 ;
+        RECT  1.38 539.12 653.66 540.72 ;
+        RECT  1.38 511.92 653.66 513.52 ;
+        RECT  1.38 484.72 653.66 486.32 ;
+        RECT  1.38 457.52 653.66 459.12 ;
+        RECT  1.38 430.32 653.66 431.92 ;
+        RECT  1.38 403.12 653.66 404.72 ;
+        RECT  1.38 375.92 653.66 377.52 ;
+        RECT  1.38 348.72 653.66 350.32 ;
+        RECT  1.38 321.52 653.66 323.12 ;
+        RECT  1.38 294.32 653.66 295.92 ;
+        RECT  1.38 267.12 653.66 268.72 ;
+        RECT  1.38 239.92 653.66 241.52 ;
+        RECT  1.38 212.72 653.66 214.32 ;
+        RECT  1.38 185.52 653.66 187.12 ;
+        RECT  1.38 158.32 653.66 159.92 ;
+        RECT  1.38 131.12 653.66 132.72 ;
+        RECT  1.38 103.92 653.66 105.52 ;
+        RECT  1.38 76.72 653.66 78.32 ;
+        RECT  1.38 49.52 653.66 51.12 ;
+        RECT  1.38 22.32 653.66 23.92 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met5 ;
+        RECT  1.38 634.32 653.66 635.92 ;
+        RECT  1.38 607.12 653.66 608.72 ;
+        RECT  1.38 579.92 653.66 581.52 ;
+        RECT  1.38 552.72 653.66 554.32 ;
+        RECT  1.38 525.52 653.66 527.12 ;
+        RECT  1.38 498.32 653.66 499.92 ;
+        RECT  1.38 471.12 653.66 472.72 ;
+        RECT  1.38 443.92 653.66 445.52 ;
+        RECT  1.38 416.72 653.66 418.32 ;
+        RECT  1.38 389.52 653.66 391.12 ;
+        RECT  1.38 362.32 653.66 363.92 ;
+        RECT  1.38 335.12 653.66 336.72 ;
+        RECT  1.38 307.92 653.66 309.52 ;
+        RECT  1.38 280.72 653.66 282.32 ;
+        RECT  1.38 253.52 653.66 255.12 ;
+        RECT  1.38 226.32 653.66 227.92 ;
+        RECT  1.38 199.12 653.66 200.72 ;
+        RECT  1.38 171.92 653.66 173.52 ;
+        RECT  1.38 144.72 653.66 146.32 ;
+        RECT  1.38 117.52 653.66 119.12 ;
+        RECT  1.38 90.32 653.66 91.92 ;
+        RECT  1.38 63.12 653.66 64.72 ;
+        RECT  1.38 35.92 653.66 37.52 ;
+        RECT  1.38 8.72 653.66 10.32 ;
+    END
+  END VSS
+  OBS
+    LAYER li1 ;
+     RECT  1.38 0 654.855 654.855 ;
+    LAYER met1 ;
+     RECT  1.38 0 654.855 654.855 ;
+    LAYER met2 ;
+     RECT  1.38 0 654.855 654.855 ;
+    LAYER met3 ;
+     RECT  1.38 0 654.855 654.855 ;
+    LAYER met4 ;
+     RECT  1.38 0 654.855 654.855 ;
+    LAYER met5 ;
+     RECT  1.38 0 654.855 654.855 ;
+  END
+END cpu
+END LIBRARY

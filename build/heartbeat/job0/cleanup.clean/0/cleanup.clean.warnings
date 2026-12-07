@@ -1,0 +1,2 @@
+ 17: [WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+255: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.

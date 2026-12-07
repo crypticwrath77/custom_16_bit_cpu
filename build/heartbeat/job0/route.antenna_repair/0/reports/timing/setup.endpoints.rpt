@@ -1,0 +1,37 @@
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.38    5.02    5.36 (MET)
+out$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.40    4.92    5.48 (MET)
+counter_reg[5]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.40    4.91    5.49 (MET)
+out (output)                            8.00    2.49    5.51 (MET)
+counter_reg[6]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.39    4.82    5.56 (MET)
+counter_reg[4]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.42    4.42    6.01 (MET)
+counter_reg[3]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.41    4.05    6.36 (MET)
+counter_reg[2]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.42    3.59    6.84 (MET)
+counter_reg[1]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.38    3.30    7.08 (MET)
+
+max_delay/setup group asynchronous
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.64    4.56    7.08 (MET)
+out$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.64    4.56    7.08 (MET)
+counter_reg[7]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.64    4.56    7.08 (MET)
+counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.64    4.56    7.08 (MET)
+counter_reg[1]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.64    4.56    7.08 (MET)
+counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.67    4.56    7.11 (MET)
+counter_reg[4]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.67    4.56    7.11 (MET)
+counter_reg[5]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.67    4.56    7.11 (MET)
+counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   11.67    4.56    7.11 (MET)
+
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.40    2.77    7.63 (MET)
+

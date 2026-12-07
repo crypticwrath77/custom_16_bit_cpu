@@ -1,0 +1,7 @@
+Clock clk
+ 3.1940 source latency rf0/registers[5][5]$_DFFE_PP_/CLK ^
+-3.0663 target latency data_memory/mem[146][3]$_DFFE_PP_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.1276 setup skew
+

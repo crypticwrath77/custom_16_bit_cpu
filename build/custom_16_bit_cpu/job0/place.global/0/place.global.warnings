@@ -1,0 +1,5 @@
+153: [WARNING RSZ-2005] cannot find a viable buffering solution on pin _14762_/Y after 1 rounds of buffering (no solution meets design rules)
+155: [WARNING RSZ-2005] cannot find a viable buffering solution on pin _09272_/Y after 1 rounds of buffering (no solution meets design rules)
+185: [WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+232: [WARNING RSZ-2005] cannot find a viable buffering solution on pin _14762_/Y after 1 rounds of buffering (no solution meets design rules)
+234: [WARNING RSZ-2005] cannot find a viable buffering solution on pin _09272_/Y after 1 rounds of buffering (no solution meets design rules)

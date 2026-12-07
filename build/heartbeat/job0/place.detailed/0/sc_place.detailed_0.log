@@ -1,0 +1,420 @@
+| INFO     | job0 | place.detailed       | 0 | Running in /sc_work/build/heartbeat/job0/place.detailed/0
+| INFO     | job0 | place.detailed       | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | place.detailed       | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_detailed_placement.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | place.detailed       | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | place.detailed       | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | place.detailed       | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | place.detailed       | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | place.detailed       | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | place.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | place.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | place.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | place.detailed       | 0 | Reading ODB: inputs/heartbeat.odb.gz
+| LOG      | job0 | place.detailed       | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0006] Core area: 675.65 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0007] Movable instances area: 319.06 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0009] Utilization: 48.1%
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1102] Legalizing using negotiation legalizer.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+| LOG      | job0 | place.detailed       | 0 | 	Automatic search window extension enabled.
+| LOG      | job0 | place.detailed       | 0 | 	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0393]   height 1 row(s): 30 cells
+| LOG      | job0 | place.detailed       | 0 |           |      Total |  Illegal |  Illegal
+| LOG      | job0 | place.detailed       | 0 | Iteration | Violations |    Cells |    Sites
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |         0 |          6 |         2 |         4
+| LOG      | job0 | place.detailed       | 0 |         1 |          0 |         0 |         0
+| LOG      | job0 | place.detailed       | 0 | Negotiation phase 1 converged at iteration 1.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0500] Runtime: 0.02s
+| LOG      | job0 | place.detailed       | 0 | Detailed Placement Analysis
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------
+| LOG      | job0 | place.detailed       | 0 | legalizer            negotiation
+| LOG      | job0 | place.detailed       | 0 | total moves                  26
+| LOG      | job0 | place.detailed       | 0 | total displacement         72.4 u
+| LOG      | job0 | place.detailed       | 0 | average displacement        2.4 u
+| LOG      | job0 | place.detailed       | 0 | max displacement            6.9 u
+| LOG      | job0 | place.detailed       | 0 | original HPWL             192.0 u
+| LOG      | job0 | place.detailed       | 0 | legalized HPWL            278.6 u
+| LOG      | job0 | place.detailed       | 0 | delta HPWL                   45 %
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Detailed placement improvement.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0401] Setting random seed to 1.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0402] Setting maximum displacement 5 5 to 13600 13600 units.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0320] Collected 8 fixed cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0318] Collected 25 single height cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0321] Collected 0 wide cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0322] Image (1380, 2720) - (28980, 27200)
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0310] Assigned 25 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0313] Found 0 cells in wrong regions.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0315] Found 0 row alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0314] Found 0 site alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0311] Found 0 overlaps between adjacent cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for independent set matching.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0300] Set matching objective is wirelength.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0301] Pass   1 of matching; objective is 2.779740e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0302] End of matching; objective is 2.763420e+05, improvement is 0.59 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for global swaps.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0306] Pass   1 of global swaps; hpwl is 2.730470e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0306] Pass   2 of global swaps; hpwl is 2.730470e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0307] End of global swaps; objective is 2.730470e+05, improvement is 1.19 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for vertical swaps.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 2.709580e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0309] End of vertical swaps; objective is 2.709580e+05, improvement is 0.77 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for reordering.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0304] Pass   1 of reordering; objective is 2.696220e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0305] End of reordering; objective is 2.696220e+05, improvement is 0.49 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for random improvement.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0324] Random improver is using random generator.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0325] Random improver is using hpwl objective.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0326] Random improver cost string is (a).
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0332] End of pass, Generator random called 500 times.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0335] Generator random, Cumulative attempts 500, swaps 47, moves   449 since last reset.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0333] End of pass, Objective hpwl, Initial cost 2.696220e+05, Scratch cost 2.635460e+05, Incremental cost 2.635460e+05, Mismatch? N
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0338] End of pass, Total cost is 2.635460e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0327] Pass   1 of random improver; improvement in cost is 2.25 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0332] End of pass, Generator random called 500 times.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0335] Generator random, Cumulative attempts 1000, swaps 102, moves   890 since last reset.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0333] End of pass, Objective hpwl, Initial cost 2.635460e+05, Scratch cost 2.613730e+05, Incremental cost 2.613730e+05, Mismatch? N
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0338] End of pass, Total cost is 2.613730e+05.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0327] Pass   2 of random improver; improvement in cost is 0.82 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0328] End of random improver; improvement is 3.059468 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0380] Cell flipping.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0383] Performed 7 cell flips.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0384] End of flipping; objective is 2.556400e+05, improvement is 2.19 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0313] Found 0 cells in wrong regions.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0315] Found 0 row alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0314] Found 0 site alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0311] Found 0 overlaps between adjacent cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+| LOG      | job0 | place.detailed       | 0 | Place Optimization Analysis
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------
+| LOG      | job0 | place.detailed       | 0 | total attempts             1500
+| LOG      | job0 | place.detailed       | 0 | relocated cells              15
+| LOG      | job0 | place.detailed       | 0 | total displacement         82.6 u
+| LOG      | job0 | place.detailed       | 0 | average displacement        5.5 u
+| LOG      | job0 | place.detailed       | 0 | max displacement           12.8 u
+| LOG      | job0 | place.detailed       | 0 | original HPWL             278.6 u
+| LOG      | job0 | place.detailed       | 0 | improved HPWL             255.1 u
+| LOG      | job0 | place.detailed       | 0 | delta HPWL                   -8 %
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0006] Core area: 675.65 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0007] Movable instances area: 319.06 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0009] Utilization: 48.1%
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1102] Legalizing using negotiation legalizer.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+| LOG      | job0 | place.detailed       | 0 | 	Automatic search window extension enabled.
+| LOG      | job0 | place.detailed       | 0 | 	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0393]   height 1 row(s): 30 cells
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0500] Runtime: 0.00s
+| LOG      | job0 | place.detailed       | 0 | Detailed Placement Analysis
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------
+| LOG      | job0 | place.detailed       | 0 | legalizer            negotiation
+| LOG      | job0 | place.detailed       | 0 | total moves                   0
+| LOG      | job0 | place.detailed       | 0 | total displacement         15.6 u
+| LOG      | job0 | place.detailed       | 0 | average displacement        0.5 u
+| LOG      | job0 | place.detailed       | 0 | max displacement            3.2 u
+| LOG      | job0 | place.detailed       | 0 | original HPWL             255.1 u
+| LOG      | job0 | place.detailed       | 0 | legalized HPWL            261.1 u
+| LOG      | job0 | place.detailed       | 0 | delta HPWL                    2 %
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0020] Mirrored 8 instances
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0021] HPWL before             261.1 u
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0022] HPWL after              254.9 u
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0023] HPWL delta               -2.4 %
+| LOG      | job0 | place.detailed       | 0 | Writing database: outputs/heartbeat.odb.gz
+| LOG      | job0 | place.detailed       | 0 | Writing DEF: outputs/heartbeat.def.gz
+| LOG      | job0 | place.detailed       | 0 | Writing netlist: outputs/heartbeat.vg
+| LOG      | job0 | place.detailed       | 0 | Writing LEC netlist: outputs/heartbeat.lec.vg
+| LOG      | job0 | place.detailed       | 0 | Writing SDC: outputs/heartbeat.sdc
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Timing scenarios
+| LOG      | job0 | place.detailed       | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Timing scenarios:
+| LOG      | job0 | place.detailed       | 0 |   fast:
+| LOG      | job0 | place.detailed       | 0 |     libcorner: fast generic
+| LOG      | job0 | place.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | place.detailed       | 0 |     mode:
+| LOG      | job0 | place.detailed       | 0 |     checks: hold
+| LOG      | job0 | place.detailed       | 0 |   slow:
+| LOG      | job0 | place.detailed       | 0 |     libcorner: slow generic
+| LOG      | job0 | place.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | place.detailed       | 0 |     mode:
+| LOG      | job0 | place.detailed       | 0 |     checks: setup
+| LOG      | job0 | place.detailed       | 0 |   typical:
+| LOG      | job0 | place.detailed       | 0 |     libcorner: typical generic
+| LOG      | job0 | place.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | place.detailed       | 0 |     mode:
+| LOG      | job0 | place.detailed       | 0 |     checks: power
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | SDC files loaded:
+| LOG      | job0 | place.detailed       | 0 |   (**sc_default_mode**) inputs/heartbeat.sdc
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Setup timing
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | place.detailed       | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.detailed       | 0 | Endpoint: counter_reg[7]$_DFF_PN0_
+| LOG      | job0 | place.detailed       | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.detailed       | 0 | Path Group: clk
+| LOG      | job0 | place.detailed       | 0 | Path Type: max
+| LOG      | job0 | place.detailed       | 0 | Corner: slow
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | place.detailed       | 0 |                           0.00    0.00   clock network delay (ideal)
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.detailed       | 0 |      4    0.01    0.34    1.26    1.26 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.detailed       | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.34    0.00    1.26 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.detailed       | 0 |      4    0.01    0.41    0.75    2.02 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _01_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.41    0.00    2.02 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.detailed       | 0 |      4    0.01    0.41    0.81    2.83 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _02_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.41    0.00    2.83 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.22    0.42    3.25 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _06_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.22    0.00    3.25 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.08    0.42    3.67 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _15_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.08    0.00    3.67 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.detailed       | 0 |                                   3.67   data arrival time
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 |                   0.00   10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | place.detailed       | 0 |                           0.00   10.00   clock network delay (ideal)
+| LOG      | job0 | place.detailed       | 0 |                           0.00   10.00   clock reconvergence pessimism
+| LOG      | job0 | place.detailed       | 0 |                                  10.00 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.detailed       | 0 |                          -0.83    9.17   library setup time
+| LOG      | job0 | place.detailed       | 0 |                                   9.17   data required time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                                   9.17   data required time
+| LOG      | job0 | place.detailed       | 0 |                                  -3.67   data arrival time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                                   5.50   slack (MET)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | place.detailed       | 0 | Endpoint: counter_reg[3]$_DFF_PN0_
+| LOG      | job0 | place.detailed       | 0 |           (recovery check against rising-edge clock clk)
+| LOG      | job0 | place.detailed       | 0 | Path Group: asynchronous
+| LOG      | job0 | place.detailed       | 0 | Path Type: max
+| LOG      | job0 | place.detailed       | 0 | Corner: fast
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | place.detailed       | 0 |                           0.00    0.00   clock network delay (ideal)
+| LOG      | job0 | place.detailed       | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | place.detailed       | 0 |      9    0.04    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | place.detailed       | 0 |                                          nreset (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    2.00 ^ counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.detailed       | 0 |                                   2.00   data arrival time
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 |                   0.00   10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | place.detailed       | 0 |                           0.00   10.00   clock network delay (ideal)
+| LOG      | job0 | place.detailed       | 0 |                           0.00   10.00   clock reconvergence pessimism
+| LOG      | job0 | place.detailed       | 0 |                                  10.00 ^ counter_reg[3]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.detailed       | 0 |                           0.15   10.15   library recovery time
+| LOG      | job0 | place.detailed       | 0 |                                  10.15   data required time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                                  10.15   data required time
+| LOG      | job0 | place.detailed       | 0 |                                  -2.00   data arrival time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                                   8.15   slack (MET)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | worst slack max 5.50
+| LOG      | job0 | place.detailed       | 0 | tns max 0.00
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Unconstrained paths
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | No paths found.
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == DRV violators
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/drv_violators.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Floating nets
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Overdriven nets
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Fmax
+| LOG      | job0 | place.detailed       | 0 | == report: reports/clocks/fmax.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | clk fmax = 222.25 MHz (registers: 9)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Clock properties
+| LOG      | job0 | place.detailed       | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Clock                   Period          Waveform
+| LOG      | job0 | place.detailed       | 0 | ----------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | clk                      10.00        0.00      5.00
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Logic depth
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | [ 0,  1): ************************************************** (10)
+| LOG      | job0 | place.detailed       | 0 | [ 1,  2): ********** (2)
+| LOG      | job0 | place.detailed       | 0 | [ 2,  3): ********** (2)
+| LOG      | job0 | place.detailed       | 0 | [ 3,  4): ********** (2)
+| LOG      | job0 | place.detailed       | 0 | [ 4,  5): *************** (3)
+| LOG      | job0 | place.detailed       | 0 | [ 5,  6):  (0)
+| LOG      | job0 | place.detailed       | 0 | [ 6,  7):  (0)
+| LOG      | job0 | place.detailed       | 0 | [ 7,  8):  (0)
+| LOG      | job0 | place.detailed       | 0 | [ 8,  9):  (0)
+| LOG      | job0 | place.detailed       | 0 | [ 9, 10):  (0)
+| LOG      | job0 | place.detailed       | 0 | [10, 11):  (0)
+| LOG      | job0 | place.detailed       | 0 | [11, 12):  (0)
+| LOG      | job0 | place.detailed       | 0 | [12, 13):  (0)
+| LOG      | job0 | place.detailed       | 0 | [13, 14):  (0)
+| LOG      | job0 | place.detailed       | 0 | [14, 15):  (0)
+| LOG      | job0 | place.detailed       | 0 | [15, 16):  (0)
+| LOG      | job0 | place.detailed       | 0 | [16, 17):  (0)
+| LOG      | job0 | place.detailed       | 0 | [17, 18):  (0)
+| LOG      | job0 | place.detailed       | 0 | [18, 19):  (0)
+| LOG      | job0 | place.detailed       | 0 | [19, 20]:  (0)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Power
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Power for scene: typical
+| LOG      | job0 | place.detailed       | 0 | report: reports/power/typical.rpt
+| LOG      | job0 | place.detailed       | 0 | [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| LOG      | job0 | place.detailed       | 0 | Group                  Internal  Switching    Leakage      Total
+| LOG      | job0 | place.detailed       | 0 |                           Power      Power      Power      Power (Watts)
+| LOG      | job0 | place.detailed       | 0 | ----------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | Sequential             3.71e-05   0.00e+00   5.31e-08   3.71e-05 100.0%
+| LOG      | job0 | place.detailed       | 0 | Combinational          0.00e+00   0.00e+00   4.93e-11   4.93e-11   0.0%
+| LOG      | job0 | place.detailed       | 0 | Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.detailed       | 0 | Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.detailed       | 0 | Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.detailed       | 0 | ----------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | Total                  3.71e-05   0.00e+00   5.32e-08   3.71e-05 100.0%
+| LOG      | job0 | place.detailed       | 0 |                           99.9%       0.0%       0.1%
+| LOG      | job0 | place.detailed       | 0 | report: reports/power/activity_annotation.rpt
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Design area
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Design area 325 um^2 48% utilization.
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Cell usage
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Cell type report:                       Count       Area
+| LOG      | job0 | place.detailed       | 0 |   Tap cell                                  5       6.26
+| LOG      | job0 | place.detailed       | 0 |   Inverter                                  2       7.51
+| LOG      | job0 | place.detailed       | 0 |   Sequential cell                           9     225.22
+| LOG      | job0 | place.detailed       | 0 |   Multi-Input combinational cell           14      86.33
+| LOG      | job0 | place.detailed       | 0 |   Total                                    30     325.31
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Cell instance report:
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a21oi_1                  2      10.01
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__and3_1                   2      12.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__dfrtp_1                  9     225.22
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__inv_1                    2       7.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand2_1                  1       3.75
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand3_1                  1       5.00
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor2_1                   3      11.26
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__xnor2_1                  2      17.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__xor2_1                   3      26.28
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+| WARNING  | job0 | place.detailed       | 0 | 367: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| INFO     | job0 | place.detailed       | 0 | Number of errors: 0
+| INFO     | job0 | place.detailed       | 0 | Number of warnings: 1
+| INFO     | job0 | place.detailed       | 0 | Finished task in 2.82s

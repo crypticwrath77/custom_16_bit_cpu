@@ -1,0 +1,16 @@
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+debug_pc[11]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   20.97    9.11   11.86 (MET)
+debug_pc[10]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   20.97    9.09   11.89 (MET)
+debug_pc[13]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   21.01    9.13   11.89 (MET)
+debug_pc[14]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   21.02    9.13   11.89 (MET)
+debug_pc[12]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   21.02    9.12   11.89 (MET)
+debug_pc[15]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   21.02    9.11   11.90 (MET)
+debug_pc[7]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   20.96    9.05   11.91 (MET)
+debug_pc[8]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   20.98    9.06   11.92 (MET)
+debug_pc[4]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   21.00    9.08   11.92 (MET)
+debug_pc[1]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   20.97    9.02   11.95 (MET)
+

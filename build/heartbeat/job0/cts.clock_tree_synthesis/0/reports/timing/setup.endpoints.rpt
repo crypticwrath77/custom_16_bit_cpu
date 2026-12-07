@@ -1,0 +1,31 @@
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.31    4.88    5.43 (MET)
+out$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.32    4.80    5.52 (MET)
+counter_reg[5]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.32    4.80    5.52 (MET)
+out (output)                            8.00    2.40    5.60 (MET)
+counter_reg[6]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.31    4.69    5.61 (MET)
+counter_reg[4]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.34    4.29    6.05 (MET)
+counter_reg[3]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.33    3.94    6.38 (MET)
+counter_reg[2]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.34    3.47    6.87 (MET)
+counter_reg[1]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.30    3.21    7.09 (MET)
+counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.32    2.68    7.64 (MET)
+
+max_delay/setup group asynchronous
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[1]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[7]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+out$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[4]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+counter_reg[5]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.34    2.00    8.34 (MET)
+

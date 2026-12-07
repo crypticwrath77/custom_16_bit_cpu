@@ -1,0 +1,779 @@
+| INFO     | job0 | place.detailed       | 0 | Running in /sc_work/build/custom_16_bit_cpu/job0/place.detailed/0
+| INFO     | job0 | place.detailed       | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | place.detailed       | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_detailed_placement.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | place.detailed       | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | place.detailed       | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | place.detailed       | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | place.detailed       | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | place.detailed       | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | place.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | place.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | place.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | place.detailed       | 0 | Reading ODB: inputs/cpu.odb.gz
+| LOG      | job0 | place.detailed       | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | Reading SDC into mode (**sc_default_mode**): inputs/cpu.sdc
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0006] Core area: 424034.18 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0007] Movable instances area: 182020.82 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0008] Fixed instances area within core: 7085.55 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0009] Utilization: 44.6%
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1102] Legalizing using negotiation legalizer.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+| LOG      | job0 | place.detailed       | 0 | 	Automatic search window extension enabled.
+| LOG      | job0 | place.detailed       | 0 | 	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0393]   height 1 row(s): 19319 cells
+| LOG      | job0 | place.detailed       | 0 |           |      Total |  Illegal |  Illegal
+| LOG      | job0 | place.detailed       | 0 | Iteration | Violations |    Cells |    Sites
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |         0 |       3581 |       909 |      2666
+| LOG      | job0 | place.detailed       | 0 |         1 |        250 |        34 |       216
+| LOG      | job0 | place.detailed       | 0 |         2 |         16 |         4 |        12
+| LOG      | job0 | place.detailed       | 0 |         3 |         18 |         2 |        16
+| LOG      | job0 | place.detailed       | 0 |         4 |         10 |         2 |         8
+| LOG      | job0 | place.detailed       | 0 |         5 |          0 |         0 |         0
+| LOG      | job0 | place.detailed       | 0 | Negotiation phase 1 converged at iteration 5.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0500] Runtime: 0.18s
+| LOG      | job0 | place.detailed       | 0 | Detailed Placement Analysis
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------
+| LOG      | job0 | place.detailed       | 0 | legalizer            negotiation
+| LOG      | job0 | place.detailed       | 0 | total moves               14239
+| LOG      | job0 | place.detailed       | 0 | total displacement      37465.7 u
+| LOG      | job0 | place.detailed       | 0 | average displacement        1.9 u
+| LOG      | job0 | place.detailed       | 0 | max displacement           16.2 u
+| LOG      | job0 | place.detailed       | 0 | original HPWL          353967.1 u
+| LOG      | job0 | place.detailed       | 0 | legalized HPWL         373715.2 u
+| LOG      | job0 | place.detailed       | 0 | delta HPWL                    6 %
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Detailed placement improvement.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0401] Setting random seed to 1.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0402] Setting maximum displacement 5 5 to 13600 13600 units.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0320] Collected 5761 fixed cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0318] Collected 13656 single height cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0321] Collected 0 wide cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0322] Image (1380, 2720) - (653660, 652800)
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0310] Assigned 13656 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0313] Found 0 cells in wrong regions.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0315] Found 0 row alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0314] Found 0 site alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0311] Found 0 overlaps between adjacent cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for independent set matching.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0300] Set matching objective is wirelength.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0301] Pass   1 of matching; objective is 3.738035e+08.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0302] End of matching; objective is 3.737171e+08, improvement is 0.02 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for global swaps.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0306] Pass   1 of global swaps; hpwl is 3.677385e+08.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0306] Pass   2 of global swaps; hpwl is 3.664404e+08.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0307] End of global swaps; objective is 3.664404e+08, improvement is 1.95 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for vertical swaps.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 3.651928e+08.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0309] End of vertical swaps; objective is 3.651928e+08, improvement is 0.34 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for reordering.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0304] Pass   1 of reordering; objective is 3.650286e+08.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0305] End of reordering; objective is 3.650286e+08, improvement is 0.04 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0303] Running algorithm for random improvement.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0324] Random improver is using random generator.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0325] Random improver is using hpwl objective.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0326] Random improver cost string is (a).
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0332] End of pass, Generator random called 273120 times.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0335] Generator random, Cumulative attempts 273120, swaps 95456, moves 145563 since last reset.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0333] End of pass, Objective hpwl, Initial cost 3.637824e+08, Scratch cost 3.605489e+08, Incremental cost 3.605489e+08, Mismatch? N
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0338] End of pass, Total cost is 3.605489e+08.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0327] Pass   1 of random improver; improvement in cost is 0.89 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0328] End of random improver; improvement is 0.888850 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0380] Cell flipping.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0383] Performed 3451 cell flips.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0384] End of flipping; objective is 3.572208e+08, improvement is 1.26 percent.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0313] Found 0 cells in wrong regions.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0315] Found 0 row alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0314] Found 0 site alignment problems.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0311] Found 0 overlaps between adjacent cells.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+| LOG      | job0 | place.detailed       | 0 | Place Optimization Analysis
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------
+| LOG      | job0 | place.detailed       | 0 | total attempts           273120
+| LOG      | job0 | place.detailed       | 0 | relocated cells            6412
+| LOG      | job0 | place.detailed       | 0 | total displacement      36299.3 u
+| LOG      | job0 | place.detailed       | 0 | average displacement        5.7 u
+| LOG      | job0 | place.detailed       | 0 | max displacement           26.9 u
+| LOG      | job0 | place.detailed       | 0 | original HPWL          373715.2 u
+| LOG      | job0 | place.detailed       | 0 | improved HPWL          357163.7 u
+| LOG      | job0 | place.detailed       | 0 | delta HPWL                   -4 %
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0006] Core area: 424034.18 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0007] Movable instances area: 182020.82 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0008] Fixed instances area within core: 7085.55 um^2
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0009] Utilization: 44.6%
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1102] Legalizing using negotiation legalizer.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+| LOG      | job0 | place.detailed       | 0 | 	Automatic search window extension enabled.
+| LOG      | job0 | place.detailed       | 0 | 	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0393]   height 1 row(s): 19319 cells
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0500] Runtime: 0.06s
+| LOG      | job0 | place.detailed       | 0 | Detailed Placement Analysis
+| LOG      | job0 | place.detailed       | 0 | ---------------------------------
+| LOG      | job0 | place.detailed       | 0 | legalizer            negotiation
+| LOG      | job0 | place.detailed       | 0 | total moves                   0
+| LOG      | job0 | place.detailed       | 0 | total displacement       7401.4 u
+| LOG      | job0 | place.detailed       | 0 | average displacement        0.4 u
+| LOG      | job0 | place.detailed       | 0 | max displacement           11.0 u
+| LOG      | job0 | place.detailed       | 0 | original HPWL          357163.7 u
+| LOG      | job0 | place.detailed       | 0 | legalized HPWL         361775.3 u
+| LOG      | job0 | place.detailed       | 0 | delta HPWL                    1 %
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0020] Mirrored 3773 instances
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0021] HPWL before          361775.3 u
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0022] HPWL after           357144.6 u
+| LOG      | job0 | place.detailed       | 0 | [INFO DPL-0023] HPWL delta               -1.3 %
+| LOG      | job0 | place.detailed       | 0 | Writing database: outputs/cpu.odb.gz
+| LOG      | job0 | place.detailed       | 0 | Writing DEF: outputs/cpu.def.gz
+| LOG      | job0 | place.detailed       | 0 | Writing netlist: outputs/cpu.vg
+| LOG      | job0 | place.detailed       | 0 | Writing LEC netlist: outputs/cpu.lec.vg
+| LOG      | job0 | place.detailed       | 0 | Writing SDC: outputs/cpu.sdc
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Timing scenarios
+| LOG      | job0 | place.detailed       | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Timing scenarios:
+| LOG      | job0 | place.detailed       | 0 |   fast:
+| LOG      | job0 | place.detailed       | 0 |     libcorner: fast generic
+| LOG      | job0 | place.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | place.detailed       | 0 |     mode:
+| LOG      | job0 | place.detailed       | 0 |     checks: hold
+| LOG      | job0 | place.detailed       | 0 |   slow:
+| LOG      | job0 | place.detailed       | 0 |     libcorner: slow generic
+| LOG      | job0 | place.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | place.detailed       | 0 |     mode:
+| LOG      | job0 | place.detailed       | 0 |     checks: setup
+| LOG      | job0 | place.detailed       | 0 |   typical:
+| LOG      | job0 | place.detailed       | 0 |     libcorner: typical generic
+| LOG      | job0 | place.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | place.detailed       | 0 |     mode:
+| LOG      | job0 | place.detailed       | 0 |     checks: power
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | SDC files loaded:
+| LOG      | job0 | place.detailed       | 0 |   (**sc_default_mode**) inputs/cpu.sdc
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Setup timing
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Startpoint: debug_pc[11]$_SDFFE_PP0P_
+| LOG      | job0 | place.detailed       | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.detailed       | 0 | Endpoint: debug_pc[2]$_SDFFE_PP0P_
+| LOG      | job0 | place.detailed       | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.detailed       | 0 | Path Group: clk
+| LOG      | job0 | place.detailed       | 0 | Path Type: max
+| LOG      | job0 | place.detailed       | 0 | Corner: slow
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | place.detailed       | 0 |                           0.00    0.00   clock network delay (ideal)
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    0.00 ^ debug_pc[11]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.09    0.95    0.95 v debug_pc[11]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | place.detailed       | 0 |                                          net1725 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.09    0.00    0.95 v _08883_/A (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.69    0.84    1.79 ^ _08883_/Y (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _03850_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.69    0.00    1.79 ^ _11105_/A (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.detailed       | 0 |      4    0.01    0.37    0.65    2.44 v _11105_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _03853_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.37    0.00    2.44 v _12216_/C (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.26    1.89    4.33 v _12216_/X (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _03854_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.26    0.00    4.33 v _08996_/A (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.55    0.83    5.17 ^ _08996_/Y (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _03861_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.55    0.00    5.17 ^ _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.19    0.29    5.46 v _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _03866_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.19    0.00    5.46 v place3022/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      3    0.01    0.09    0.59    6.04 v place3022/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net3017 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.09    0.00    6.04 v place3021/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      4    0.02    0.11    0.55    6.59 v place3021/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net3016 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.11    0.00    6.59 v _16994_/S (sky130_fd_sc_hd__mux2i_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.54    0.67    7.26 ^ _16994_/Y (sky130_fd_sc_hd__mux2i_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _03933_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.54    0.00    7.26 ^ place2966/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      8    0.03    0.30    0.69    7.95 ^ place2966/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2961 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.30    0.00    7.95 ^ place2964/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |     12    0.03    0.36    0.60    8.55 ^ place2964/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2959 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.36    0.00    8.55 ^ _14706_/A2 (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.12    0.30    8.85 v _14706_/Y (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | place.detailed       | 0 |                                          _04461_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.12    0.00    8.85 v _14739_/A2 (sky130_fd_sc_hd__o22a_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.12    0.84    9.68 v _14739_/X (sky130_fd_sc_hd__o22a_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04464_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.12    0.00    9.68 v _14817_/A2 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    1.04    1.03   10.71 ^ _14817_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |                                          net231 (net)
+| LOG      | job0 | place.detailed       | 0 |                   1.04    0.00   10.71 ^ _14828_/B2 (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | place.detailed       | 0 |      7    0.03    0.93    1.42   12.13 ^ _14828_/X (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04471_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.93    0.00   12.13 ^ _15850_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.16    0.55   12.68 v _15850_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04563_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.16    0.00   12.68 v place2736/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      3    0.01    0.08    0.54   13.22 v place2736/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2731 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.08    0.00   13.22 v _15917_/C (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.85    0.78   14.00 ^ _15917_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04569_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.85    0.00   14.00 ^ _15939_/A (sky130_fd_sc_hd__nor2b_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.16    0.49   14.49 v _15939_/Y (sky130_fd_sc_hd__nor2b_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04571_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.16    0.00   14.49 v _15950_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.85    0.87   15.36 ^ _15950_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04572_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.85    0.00   15.36 ^ place2600/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    0.13    0.71   16.07 ^ place2600/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2595 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.13    0.00   16.07 ^ _16050_/A (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.12    0.19   16.27 v _16050_/Y (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _04581_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.12    0.00   16.27 v _16272_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.88    0.87   17.14 ^ _16272_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04601_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.88    0.00   17.14 ^ _08900_/B (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.18    0.52   17.66 v _08900_/X (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04848_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.18    0.00   17.66 v _08902_/C (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.21    1.70   19.36 v _08902_/X (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04850_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.21    0.00   19.36 v _08903_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.26    0.37   19.72 ^ _08903_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04851_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.26    0.00   19.72 ^ _08915_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.89    0.51   20.24 ^ _08915_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04862_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.89    0.00   20.24 ^ _08950_/B (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.55    0.97   21.21 ^ _08950_/X (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04894_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.55    0.00   21.21 ^ place2232/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    0.13    0.56   21.76 ^ place2232/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2231 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.13    0.00   21.77 ^ _08989_/B (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.65    0.39   22.16 ^ _08989_/Y (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _04929_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.65    0.00   22.16 ^ _09031_/B (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.57    0.62   22.78 ^ _09031_/Y (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _04966_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.57    0.00   22.78 ^ _09081_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.13    0.40   23.17 v _09081_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05012_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.13    0.00   23.17 v _09082_/B1 (sky130_fd_sc_hd__a21o_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.10    0.62   23.80 v _09082_/X (sky130_fd_sc_hd__a21o_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05013_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.10    0.00   23.80 v _09083_/B1 (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.80    0.46   24.25 ^ _09083_/Y (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05014_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.80    0.00   24.25 ^ _09086_/A (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.22    0.76   25.02 ^ _09086_/X (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05016_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.22    0.00   25.02 ^ _09088_/A2 (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.23    0.45   25.46 ^ _09088_/X (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05018_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.23    0.00   25.46 ^ _09090_/A2 (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.29    0.49   25.96 ^ _09090_/X (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05020_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.29    0.00   25.96 ^ _09091_/B (sky130_fd_sc_hd__nor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.07    0.19   26.14 v _09091_/Y (sky130_fd_sc_hd__nor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05021_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.07    0.00   26.14 v _09092_/C (sky130_fd_sc_hd__maj3_2)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.19    1.38   27.53 v _09092_/X (sky130_fd_sc_hd__maj3_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05022_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.19    0.00   27.53 v _09164_/A (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.47    0.65   28.18 ^ _09164_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05086_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.47    0.00   28.18 ^ _09165_/B (sky130_fd_sc_hd__nor2_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    0.22    0.34   28.52 v _09165_/Y (sky130_fd_sc_hd__nor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05087_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.22    0.00   28.52 v _09166_/B (sky130_fd_sc_hd__nor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.41    0.51   29.03 ^ _09166_/Y (sky130_fd_sc_hd__nor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05088_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.41    0.00   29.03 ^ _09293_/A (sky130_fd_sc_hd__nand4_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.22    0.36   29.39 v _09293_/Y (sky130_fd_sc_hd__nand4_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05199_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.22    0.00   29.39 v _09294_/A (sky130_fd_sc_hd__nor3b_2)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.50    0.79   30.18 ^ _09294_/Y (sky130_fd_sc_hd__nor3b_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05200_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.50    0.00   30.18 ^ _09295_/B1 (sky130_fd_sc_hd__a21oi_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.19    0.29   30.47 v _09295_/Y (sky130_fd_sc_hd__a21oi_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05201_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.19    0.00   30.47 v _09794_/B (sky130_fd_sc_hd__nor2_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    0.33    0.44   30.91 ^ _09794_/Y (sky130_fd_sc_hd__nor2_4)
+| LOG      | job0 | place.detailed       | 0 |                                          _05396_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.33    0.00   30.91 ^ place1729/A (sky130_fd_sc_hd__buf_12)
+| LOG      | job0 | place.detailed       | 0 |     17    0.05    0.25    0.51   31.42 ^ place1729/X (sky130_fd_sc_hd__buf_12)
+| LOG      | job0 | place.detailed       | 0 |                                          net1729 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.25    0.00   31.42 ^ _09811_/S (sky130_fd_sc_hd__mux2_2)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.16    1.55   32.97 v _09811_/X (sky130_fd_sc_hd__mux2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05410_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.16    0.00   32.97 v _09813_/A2 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.35    0.52   33.49 ^ _09813_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05412_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.35    0.00   33.49 ^ _09815_/B (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.07    0.22   33.71 v _09815_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _00293_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.07    0.00   33.71 v debug_pc[2]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | place.detailed       | 0 |                                  33.71   data arrival time
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 |                   0.00   20.00   20.00   clock clk (rise edge)
+| LOG      | job0 | place.detailed       | 0 |                           0.00   20.00   clock network delay (ideal)
+| LOG      | job0 | place.detailed       | 0 |                           0.00   20.00   clock reconvergence pessimism
+| LOG      | job0 | place.detailed       | 0 |                                  20.00 ^ debug_pc[2]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | place.detailed       | 0 |                          -0.82   19.18   library setup time
+| LOG      | job0 | place.detailed       | 0 |                                  19.18   data required time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                                  19.18   data required time
+| LOG      | job0 | place.detailed       | 0 |                                 -33.71   data arrival time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                                 -14.53   slack (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | worst slack max -14.53
+| LOG      | job0 | place.detailed       | 0 | tns max -46965.56
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Unconstrained paths
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Startpoint: debug_pc[11]$_SDFFE_PP0P_
+| LOG      | job0 | place.detailed       | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.detailed       | 0 | Endpoint: debug_register_data[14] (output port)
+| LOG      | job0 | place.detailed       | 0 | Path Group: unconstrained
+| LOG      | job0 | place.detailed       | 0 | Path Type: max
+| LOG      | job0 | place.detailed       | 0 | Corner: slow
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 |                   0.00    0.00    0.00 ^ debug_pc[11]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.09    0.95    0.95 v debug_pc[11]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | place.detailed       | 0 |                                          net1725 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.09    0.00    0.95 v _08883_/A (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.69    0.84    1.79 ^ _08883_/Y (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _03850_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.69    0.00    1.79 ^ _11105_/A (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.detailed       | 0 |      4    0.01    0.37    0.65    2.44 v _11105_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _03853_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.37    0.00    2.44 v _12216_/C (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.26    1.89    4.33 v _12216_/X (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _03854_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.26    0.00    4.33 v _08996_/A (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.55    0.83    5.17 ^ _08996_/Y (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _03861_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.55    0.00    5.17 ^ _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.19    0.29    5.46 v _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _03866_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.19    0.00    5.46 v place3022/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      3    0.01    0.09    0.59    6.04 v place3022/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net3017 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.09    0.00    6.04 v place3021/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      4    0.02    0.11    0.55    6.59 v place3021/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net3016 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.11    0.00    6.59 v _16994_/S (sky130_fd_sc_hd__mux2i_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.54    0.67    7.26 ^ _16994_/Y (sky130_fd_sc_hd__mux2i_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _03933_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.54    0.00    7.26 ^ place2966/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      8    0.03    0.30    0.69    7.95 ^ place2966/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2961 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.30    0.00    7.95 ^ place2964/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |     12    0.03    0.36    0.60    8.55 ^ place2964/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2959 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.36    0.00    8.55 ^ _14706_/A2 (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.12    0.30    8.85 v _14706_/Y (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | place.detailed       | 0 |                                          _04461_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.12    0.00    8.85 v _14739_/A2 (sky130_fd_sc_hd__o22a_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.12    0.84    9.68 v _14739_/X (sky130_fd_sc_hd__o22a_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04464_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.12    0.00    9.68 v _14817_/A2 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    1.04    1.03   10.71 ^ _14817_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |                                          net231 (net)
+| LOG      | job0 | place.detailed       | 0 |                   1.04    0.00   10.71 ^ _14828_/B2 (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | place.detailed       | 0 |      7    0.03    0.93    1.42   12.13 ^ _14828_/X (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04471_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.93    0.00   12.13 ^ _15850_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.16    0.55   12.68 v _15850_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04563_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.16    0.00   12.68 v place2736/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      3    0.01    0.08    0.54   13.22 v place2736/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2731 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.08    0.00   13.22 v _15917_/C (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.85    0.78   14.00 ^ _15917_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04569_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.85    0.00   14.00 ^ _15939_/A (sky130_fd_sc_hd__nor2b_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.16    0.49   14.49 v _15939_/Y (sky130_fd_sc_hd__nor2b_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04571_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.16    0.00   14.49 v _15950_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.85    0.87   15.36 ^ _15950_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04572_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.85    0.00   15.36 ^ place2600/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    0.13    0.71   16.07 ^ place2600/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2595 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.13    0.00   16.07 ^ _16050_/A (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.12    0.19   16.27 v _16050_/Y (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _04581_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.12    0.00   16.27 v _16272_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.88    0.87   17.14 ^ _16272_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04601_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.88    0.00   17.14 ^ _08900_/B (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.18    0.52   17.66 v _08900_/X (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04848_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.18    0.00   17.66 v _08902_/C (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.21    1.70   19.36 v _08902_/X (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04850_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.21    0.00   19.36 v _08903_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.26    0.37   19.72 ^ _08903_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04851_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.26    0.00   19.72 ^ _08915_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.89    0.51   20.24 ^ _08915_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04862_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.89    0.00   20.24 ^ _08950_/B (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.55    0.97   21.21 ^ _08950_/X (sky130_fd_sc_hd__xor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _04894_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.55    0.00   21.21 ^ place2232/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    0.13    0.56   21.76 ^ place2232/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net2231 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.13    0.00   21.77 ^ _08989_/B (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.65    0.39   22.16 ^ _08989_/Y (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _04929_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.65    0.00   22.16 ^ _09031_/B (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.57    0.62   22.78 ^ _09031_/Y (sky130_fd_sc_hd__xnor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _04966_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.57    0.00   22.78 ^ _09081_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.13    0.40   23.17 v _09081_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05012_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.13    0.00   23.17 v _09082_/B1 (sky130_fd_sc_hd__a21o_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.10    0.62   23.80 v _09082_/X (sky130_fd_sc_hd__a21o_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05013_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.10    0.00   23.80 v _09083_/B1 (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.80    0.46   24.25 ^ _09083_/Y (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05014_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.80    0.00   24.25 ^ _09086_/A (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.00    0.22    0.76   25.02 ^ _09086_/X (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05016_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.22    0.00   25.02 ^ _09088_/A2 (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.23    0.45   25.46 ^ _09088_/X (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05018_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.23    0.00   25.46 ^ _09090_/A2 (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.29    0.49   25.96 ^ _09090_/X (sky130_fd_sc_hd__o21a_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05020_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.29    0.00   25.96 ^ _09091_/B (sky130_fd_sc_hd__nor2_2)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.07    0.19   26.14 v _09091_/Y (sky130_fd_sc_hd__nor2_2)
+| LOG      | job0 | place.detailed       | 0 |                                          _05021_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.07    0.00   26.14 v place1743/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.07    0.48   26.62 v place1743/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net1743 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.07    0.00   26.62 v _09168_/A (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |      1    0.01    1.02    1.01   27.63 ^ _09168_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05090_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   1.02    0.00   27.63 ^ _09177_/A2 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |      2    0.01    0.20    0.66   28.29 v _09177_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | place.detailed       | 0 |                                          _05098_ (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.20    0.00   28.29 v place1736/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      2    0.02    0.10    0.60   28.88 v place1736/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net1736 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.10    0.00   28.88 v _09968_/A2 (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | place.detailed       | 0 |      9    0.02    2.85    2.39   31.27 ^ _09968_/Y (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | place.detailed       | 0 |                                          net338 (net)
+| LOG      | job0 | place.detailed       | 0 |                   2.85    0.00   31.27 ^ place1734/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.10    1.50   32.77 ^ place1734/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          net1734 (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.10    0.00   32.77 ^ place338/A (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |      1    0.00    0.05    0.24   33.01 ^ place338/X (sky130_fd_sc_hd__buf_4)
+| LOG      | job0 | place.detailed       | 0 |                                          debug_register_data[14] (net)
+| LOG      | job0 | place.detailed       | 0 |                   0.05    0.00   33.01 ^ debug_register_data[14] (out)
+| LOG      | job0 | place.detailed       | 0 |                                  33.01   data arrival time
+| LOG      | job0 | place.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | (Path is unconstrained)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == DRV violators
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/drv_violators.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | max slew
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Pin                                    Limit    Slew   Slack
+| LOG      | job0 | place.detailed       | 0 | ------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | _09486_/Y                               1.49    1.50   -0.01 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][14]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][0]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][11]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][2]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][8]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][3]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][6]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][9]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][12]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][5]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][13]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][1]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][7]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][10]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][4]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | data_memory/mem[93][15]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | max capacitance
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Pin                                    Limit     Cap   Slack
+| LOG      | job0 | place.detailed       | 0 | ------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | _09486_/Y                               0.09    0.09   -0.00 (VIOLATED)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Floating nets
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Overdriven nets
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Fmax
+| LOG      | job0 | place.detailed       | 0 | == report: reports/clocks/fmax.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | clk fmax = 28.96 MHz (registers: 4261)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Clock properties
+| LOG      | job0 | place.detailed       | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Clock                   Period          Waveform
+| LOG      | job0 | place.detailed       | 0 | ----------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | clk                      20.00        0.00     10.00
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Logic depth
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | [ 0,  3): * (80)
+| LOG      | job0 | place.detailed       | 0 | [ 3,  6): * (1)
+| LOG      | job0 | place.detailed       | 0 | [ 6,  9): ** (100)
+| LOG      | job0 | place.detailed       | 0 | [ 9, 12): * (28)
+| LOG      | job0 | place.detailed       | 0 | [12, 15): ********* (596)
+| LOG      | job0 | place.detailed       | 0 | [15, 18): ************************************* (2351)
+| LOG      | job0 | place.detailed       | 0 | [18, 21): ***************** (1065)
+| LOG      | job0 | place.detailed       | 0 | [21, 24): * (88)
+| LOG      | job0 | place.detailed       | 0 | [24, 27): * (8)
+| LOG      | job0 | place.detailed       | 0 | [27, 30): * (8)
+| LOG      | job0 | place.detailed       | 0 | [30, 33): * (24)
+| LOG      | job0 | place.detailed       | 0 | [33, 36): *************** (966)
+| LOG      | job0 | place.detailed       | 0 | [36, 39): ************************************************** (3185)
+| LOG      | job0 | place.detailed       | 0 | [39, 42): * (9)
+| LOG      | job0 | place.detailed       | 0 | [42, 45): * (24)
+| LOG      | job0 | place.detailed       | 0 | [45, 48):  (0)
+| LOG      | job0 | place.detailed       | 0 | [48, 51): * (9)
+| LOG      | job0 | place.detailed       | 0 | [51, 54): * (7)
+| LOG      | job0 | place.detailed       | 0 | [54, 57):  (0)
+| LOG      | job0 | place.detailed       | 0 | [57, 60]:  (0)
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Power
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Power for scene: typical
+| LOG      | job0 | place.detailed       | 0 | report: reports/power/typical.rpt
+| LOG      | job0 | place.detailed       | 0 | Group                  Internal  Switching    Leakage      Total
+| LOG      | job0 | place.detailed       | 0 |                           Power      Power      Power      Power (Watts)
+| LOG      | job0 | place.detailed       | 0 | ----------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | Sequential             1.02e-02   8.69e-06   3.97e-08   1.02e-02  79.5%
+| LOG      | job0 | place.detailed       | 0 | Combinational          1.00e-03   1.62e-03   2.26e-08   2.62e-03  20.5%
+| LOG      | job0 | place.detailed       | 0 | Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.detailed       | 0 | Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.detailed       | 0 | Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.detailed       | 0 | ----------------------------------------------------------------
+| LOG      | job0 | place.detailed       | 0 | Total                  1.12e-02   1.63e-03   6.23e-08   1.28e-02 100.0%
+| LOG      | job0 | place.detailed       | 0 |                           87.3%      12.7%       0.0%
+| LOG      | job0 | place.detailed       | 0 | report: reports/power/activity_annotation.rpt
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Design area
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Design area 189106 um^2 45% utilization.
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | == Cell usage
+| LOG      | job0 | place.detailed       | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | place.detailed       | 0 | ============================================================
+| LOG      | job0 | place.detailed       | 0 | Cell type report:                       Count        Area
+| LOG      | job0 | place.detailed       | 0 |   Tap cell                               5663     7085.55
+| LOG      | job0 | place.detailed       | 0 |   Timing Repair Buffer                   1367    11473.50
+| LOG      | job0 | place.detailed       | 0 |   Inverter                                 51      191.43
+| LOG      | job0 | place.detailed       | 0 |   Sequential cell                        4261   127582.36
+| LOG      | job0 | place.detailed       | 0 |   Multi-Input combinational cell         7977    42773.52
+| LOG      | job0 | place.detailed       | 0 |   Total                                 19319   189106.37
+| LOG      | job0 | place.detailed       | 0 | 
+| LOG      | job0 | place.detailed       | 0 | Cell instance report:
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a2111oi_0                3       26.28
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a211o_1                  1        8.76
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a211oi_1                11       82.58
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a21boi_0                 1        7.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a21o_1                   6       45.04
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a21oi_1                565     2827.71
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a21oi_2                  5       43.79
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a221o_1                 14      140.13
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a221oi_1               143     1252.45
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a221oi_2                 1       15.01
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a222oi_1                 1       10.01
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a22o_1                   5       43.79
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a22oi_1                 77      578.05
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a2bb2oi_1                2       17.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a311o_1                  3       30.03
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a311oi_1                33      289.03
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a31o_1                   2       17.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a31oi_1                198     1238.69
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a32o_1                  14      140.13
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a32oi_1                 55      481.71
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__a41oi_1                  2       17.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__and2_0                   6       37.54
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__and2_1                  12       75.07
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__and3_1                  21      131.38
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__and3b_1                  1        8.76
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__and4_1                   2       17.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__buf_12                  92     1841.77
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__buf_4                 1267     9511.62
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__buf_8                    8      120.12
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__clkinv_1                 2        7.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__conb_1                  16       60.06
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__dfxtp_1                 37      740.71
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__edfxtp_1              4224   126841.65
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__inv_1                   45      168.91
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__inv_2                    4       15.01
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__maj3_1                  34      340.33
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__maj3_2                   2       22.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__mux2_2                   8       90.09
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__mux2_4                   2       30.03
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__mux2i_1                447     4474.29
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__mux2i_2                  4       55.05
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__mux4_2                   2       45.04
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand2_1                921     3457.07
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand2b_1                20      125.12
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand3_1                149      745.72
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand3b_1                 3       22.52
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand4_1                 51      319.06
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand4_2                  1       12.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nand4b_1                 1        8.76
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor2_1                2607     9785.64
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor2_2                   4       25.02
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor2_4                   1       11.26
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor2b_1                 17      106.35
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor3_1                 314     1571.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor3_2                   4       40.04
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor3b_2                  1       12.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__nor4_1                  55      344.08
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o2111ai_1                3       26.28
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o211a_1                  2       20.02
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o211ai_1                15      112.61
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o21a_1                  10       75.07
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o21ai_0               1240     6205.95
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o21ai_1                 32      160.15
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o21ai_2                  3       26.28
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o21ai_4                  1       16.27
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o21bai_1                 1        7.51
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o221ai_1               177     1550.24
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o22a_1                  24      210.20
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o22ai_1                164     1025.98
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o311a_1                  1       10.01
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o311ai_0                22      192.68
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o31a_1                   1        8.76
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o31ai_1                  9       67.56
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o32a_1                   9       90.09
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o32ai_1                128     1121.08
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__o41ai_1                  5       43.79
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__or2_0                    3       18.77
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__or2_1                   10       62.56
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__or2_2                    1        6.26
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__or3_1                   17      106.35
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__or4_1                    4       30.03
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1         5663     7085.55
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__xnor2_1                144     1261.21
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__xnor2_2                 16      260.25
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__xor2_1                  86      753.22
+| LOG      | job0 | place.detailed       | 0 |   sky130_fd_sc_hd__xor2_2                   1       16.27
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/cpu.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "placement" to reports/images/cpu.placement.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | place.detailed       | 0 | [WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+| LOG      | job0 | place.detailed       | 0 | [INFO FLW-0001] Saving "optimizer" to reports/images/cpu.optimizer.png
+| WARNING  | job0 | place.detailed       | 0 | 769: [WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+| INFO     | job0 | place.detailed       | 0 | Number of errors: 0
+| INFO     | job0 | place.detailed       | 0 | Number of warnings: 1
+| INFO     | job0 | place.detailed       | 0 | Finished task in 8.69s

@@ -1,0 +1,73 @@
+Startpoint: counter_reg[0]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: counter_reg[7]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     4    0.01    0.32    1.25    1.25 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         counter_reg[0] (net)
+                  0.32    0.00    1.25 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.39    0.73    1.98 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+                                         _01_ (net)
+                  0.39    0.00    1.98 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.40    0.80    2.77 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+                                         _02_ (net)
+                  0.40    0.00    2.77 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+     2    0.01    0.22    0.42    3.19 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+                                         _06_ (net)
+                  0.22    0.00    3.19 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+     1    0.00    0.08    0.42    3.61 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+                                         _15_ (net)
+                  0.08    0.00    3.61 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  3.61   data arrival time
+
+                  0.00   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                          0.00   10.00   clock reconvergence pessimism
+                                 10.00 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                         -0.83    9.17   library setup time
+                                  9.17   data required time
+-----------------------------------------------------------------------------
+                                  9.17   data required time
+                                 -3.61   data arrival time
+-----------------------------------------------------------------------------
+                                  5.55   slack (MET)
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[3]$_DFF_PN0_
+          (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+Corner: fast
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+     9    0.04    0.00    0.00    2.00 ^ nreset (in)
+                                         nreset (net)
+                  0.00    0.00    2.00 ^ counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                  2.00   data arrival time
+
+                  0.00   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                          0.00   10.00   clock reconvergence pessimism
+                                 10.00 ^ counter_reg[3]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.15   10.15   library recovery time
+                                 10.15   data required time
+-----------------------------------------------------------------------------
+                                 10.15   data required time
+                                 -2.00   data arrival time
+-----------------------------------------------------------------------------
+                                  8.15   slack (MET)
+
+

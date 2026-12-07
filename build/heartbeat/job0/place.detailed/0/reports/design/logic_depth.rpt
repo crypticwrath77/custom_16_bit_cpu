@@ -1,0 +1,9 @@
+Logic depth: 5
+
+Critical path drivers:
+  _21_/Y
+  _20_/Y
+  _24_/X
+  _17_/X
+  counter_reg[0]$_DFF_PN0_/Q
+  clk

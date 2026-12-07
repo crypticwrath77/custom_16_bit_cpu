@@ -1,0 +1,2 @@
+ 15: Warning 441: heartbeat.sdc line 3, set_input_delay relative to a clock defined on the same port/pin not allowed.
+329: Warning 2402: power activity propagation through registers did not converge after 50 passes.

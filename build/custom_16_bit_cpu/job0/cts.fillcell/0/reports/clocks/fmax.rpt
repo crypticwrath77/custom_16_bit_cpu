@@ -1,0 +1,2 @@
+clock                                period   min_period     fmax_mhz  registers
+clk                                 20.0000      32.3151        30.95       4261

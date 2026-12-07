@@ -1,0 +1,513 @@
+| INFO     | job0 | route.antenna_repair | 0 | Running in /sc_work/build/heartbeat/job0/route.antenna_repair/0
+| INFO     | job0 | route.antenna_repair | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | route.antenna_repair | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_antenna_repair.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | route.antenna_repair | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | route.antenna_repair | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | route.antenna_repair | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | route.antenna_repair | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | route.antenna_repair | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | route.antenna_repair | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | route.antenna_repair | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | route.antenna_repair | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | route.antenna_repair | 0 | Reading ODB: inputs/heartbeat.odb.gz
+| LOG      | job0 | route.antenna_repair | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | route.antenna_repair | 0 | Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing signal routing layers to: met1-met5
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Setting global routing clock routing layers to: met1-met5
+| LOG      | job0 | route.antenna_repair | 0 | [INFO ANT-0002] Found 0 net violations.
+| LOG      | job0 | route.antenna_repair | 0 | [INFO ANT-0001] Found 0 pin violations.
+| LOG      | job0 | route.antenna_repair | 0 | Writing database: outputs/heartbeat.odb.gz
+| LOG      | job0 | route.antenna_repair | 0 | Writing DEF: outputs/heartbeat.def.gz
+| LOG      | job0 | route.antenna_repair | 0 | Writing netlist: outputs/heartbeat.vg
+| LOG      | job0 | route.antenna_repair | 0 | Writing LEC netlist: outputs/heartbeat.lec.vg
+| LOG      | job0 | route.antenna_repair | 0 | Writing SDC: outputs/heartbeat.sdc
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Timing scenarios
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Timing scenarios:
+| LOG      | job0 | route.antenna_repair | 0 |   fast:
+| LOG      | job0 | route.antenna_repair | 0 |     libcorner: fast generic
+| LOG      | job0 | route.antenna_repair | 0 |     pexcorner: typical
+| LOG      | job0 | route.antenna_repair | 0 |     mode:
+| LOG      | job0 | route.antenna_repair | 0 |     checks: hold
+| LOG      | job0 | route.antenna_repair | 0 |   slow:
+| LOG      | job0 | route.antenna_repair | 0 |     libcorner: slow generic
+| LOG      | job0 | route.antenna_repair | 0 |     pexcorner: typical
+| LOG      | job0 | route.antenna_repair | 0 |     mode:
+| LOG      | job0 | route.antenna_repair | 0 |     checks: setup
+| LOG      | job0 | route.antenna_repair | 0 |   typical:
+| LOG      | job0 | route.antenna_repair | 0 |     libcorner: typical generic
+| LOG      | job0 | route.antenna_repair | 0 |     pexcorner: typical
+| LOG      | job0 | route.antenna_repair | 0 |     mode:
+| LOG      | job0 | route.antenna_repair | 0 |     checks: power
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | SDC files loaded:
+| LOG      | job0 | route.antenna_repair | 0 |   (**sc_default_mode**) inputs/heartbeat.sdc
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Setup timing
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | route.antenna_repair | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.antenna_repair | 0 | Endpoint: counter_reg[7]$_DFF_PN0_
+| LOG      | job0 | route.antenna_repair | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.antenna_repair | 0 | Path Group: clk
+| LOG      | job0 | route.antenna_repair | 0 | Path Type: max
+| LOG      | job0 | route.antenna_repair | 0 | Corner: slow
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.35    0.36    0.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.35    0.00    0.36 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.48    0.65    1.01 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.48    0.00    1.01 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |      4    0.01    0.35    1.55    2.56 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.35    0.00    2.56 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.antenna_repair | 0 |      4    0.01    0.43    0.77    3.33 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          _01_ (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.43    0.00    3.33 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.antenna_repair | 0 |      4    0.01    0.42    0.83    4.16 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          _02_ (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.42    0.00    4.16 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.22    0.43    4.59 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          _06_ (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.22    0.00    4.59 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.09    0.43    5.02 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          _15_ (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.09    0.00    5.02 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                   5.02   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 |                          10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00   10.00   clock source latency
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00   10.00 ^ clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.35    0.36   10.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.35    0.00   10.36 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.48    0.65   11.01 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.48    0.00   11.01 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00   11.01   clock reconvergence pessimism
+| LOG      | job0 | route.antenna_repair | 0 |                          -0.63   10.38   library setup time
+| LOG      | job0 | route.antenna_repair | 0 |                                  10.38   data required time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                  10.38   data required time
+| LOG      | job0 | route.antenna_repair | 0 |                                  -5.02   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                   5.36   slack (MET)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | route.antenna_repair | 0 | Endpoint: counter_reg[6]$_DFF_PN0_
+| LOG      | job0 | route.antenna_repair | 0 |           (recovery check against rising-edge clock clk)
+| LOG      | job0 | route.antenna_repair | 0 | Path Group: asynchronous
+| LOG      | job0 | route.antenna_repair | 0 | Path Type: max
+| LOG      | job0 | route.antenna_repair | 0 | Corner: slow
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock network delay (propagated)
+| LOG      | job0 | route.antenna_repair | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          nreset (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    2.00 ^ hold1/A (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.antenna_repair | 0 |      9    0.03    1.05    2.56    4.56 ^ hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          net1 (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   1.05    0.00    4.56 ^ counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                   4.56   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 |                          10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00   10.00   clock source latency
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00   10.00 ^ clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.35    0.36   10.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.35    0.00   10.36 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.48    0.65   11.01 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.48    0.00   11.01 ^ counter_reg[6]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00   11.01   clock reconvergence pessimism
+| LOG      | job0 | route.antenna_repair | 0 |                           0.63   11.64   library recovery time
+| LOG      | job0 | route.antenna_repair | 0 |                                  11.64   data required time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                  11.64   data required time
+| LOG      | job0 | route.antenna_repair | 0 |                                  -4.56   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                   7.08   slack (MET)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | worst slack max 5.36
+| LOG      | job0 | route.antenna_repair | 0 | tns max 0.00
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Hold timing
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/hold.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/hold.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/hold.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/hold.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/worst_slack.hold.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/total_negative_slack.hold.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/hold.histogram.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/hold.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/hold.fast.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/hold.fast.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/hold.fast.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/worst_slack.hold.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.hold.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/hold.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/hold.slow.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/hold.slow.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/hold.slow.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/worst_slack.hold.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.hold.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/hold.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/hold.typical.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/hold.typical.failing.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/hold.typical.endpoints.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/worst_slack.hold.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.hold.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | route.antenna_repair | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.antenna_repair | 0 | Endpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | route.antenna_repair | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.antenna_repair | 0 | Path Group: clk
+| LOG      | job0 | route.antenna_repair | 0 | Path Type: min
+| LOG      | job0 | route.antenna_repair | 0 | Corner: fast
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.07    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.07    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.11    0.11    0.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.11    0.00    0.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |      4    0.01    0.09    0.28    0.46 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.09    0.00    0.46 ^ _16_/A (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.03    0.03    0.49 v _16_/Y (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          _08_ (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.03    0.00    0.49 v counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                   0.49   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.07    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.07    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.11    0.11    0.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.11    0.00    0.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.18   clock reconvergence pessimism
+| LOG      | job0 | route.antenna_repair | 0 |                          -0.01    0.17   library hold time
+| LOG      | job0 | route.antenna_repair | 0 |                                   0.17   data required time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                   0.17   data required time
+| LOG      | job0 | route.antenna_repair | 0 |                                  -0.49   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                   0.32   slack (MET)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | route.antenna_repair | 0 | Endpoint: counter_reg[2]$_DFF_PN0_ (removal check against rising-edge clock clk)
+| LOG      | job0 | route.antenna_repair | 0 | Path Group: asynchronous
+| LOG      | job0 | route.antenna_repair | 0 | Path Type: min
+| LOG      | job0 | route.antenna_repair | 0 | Corner: slow
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock network delay (propagated)
+| LOG      | job0 | route.antenna_repair | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          nreset (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    2.00 ^ hold1/A (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.antenna_repair | 0 |      9    0.03    1.05    2.56    4.56 ^ hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          net1 (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   1.05    0.00    4.56 ^ counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                   4.56   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.35    0.36    0.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.35    0.00    0.36 ^ clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.51    0.67    1.03 ^ clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_1__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.51    0.00    1.03 ^ counter_reg[2]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.antenna_repair | 0 |                           0.00    1.03   clock reconvergence pessimism
+| LOG      | job0 | route.antenna_repair | 0 |                           2.06    3.09   library removal time
+| LOG      | job0 | route.antenna_repair | 0 |                                   3.09   data required time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                   3.09   data required time
+| LOG      | job0 | route.antenna_repair | 0 |                                  -4.56   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |                                   1.47   slack (MET)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | worst slack min 0.32
+| LOG      | job0 | route.antenna_repair | 0 | tns min 0.00
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Unconstrained paths
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Startpoint: clk (clock source 'clk')
+| LOG      | job0 | route.antenna_repair | 0 | Endpoint: clkload0/Y (internal pin)
+| LOG      | job0 | route.antenna_repair | 0 | Path Group: unconstrained
+| LOG      | job0 | route.antenna_repair | 0 | Path Type: max
+| LOG      | job0 | route.antenna_repair | 0 | Corner: slow
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 |      1    0.00    0.00    0.00    5.00 v clk (in)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.00    0.00    5.00 v clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      2    0.01    0.11    0.29    5.29 v clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.11    0.00    5.29 v clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |      5    0.01    0.14    0.39    5.68 v clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          clknet_1_1__leaf_clk (net)
+| LOG      | job0 | route.antenna_repair | 0 |                   0.14    0.00    5.68 v clkload0/A (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.antenna_repair | 0 |      0    0.00    0.04    0.13    5.81 ^ clkload0/Y (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.antenna_repair | 0 |                                          (unconnected)
+| LOG      | job0 | route.antenna_repair | 0 |                                   5.81   data arrival time
+| LOG      | job0 | route.antenna_repair | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 | (Path is unconstrained)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Clock skew
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/clocks/skew.setup.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/clocks/skew.hold.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Clock clk
+| LOG      | job0 | route.antenna_repair | 0 |  1.0303 source latency counter_reg[5]$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.antenna_repair | 0 | -1.0126 target latency out$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.antenna_repair | 0 |  0.0000 CRPR
+| LOG      | job0 | route.antenna_repair | 0 | --------------
+| LOG      | job0 | route.antenna_repair | 0 |  0.0177 setup skew
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Clock clk
+| LOG      | job0 | route.antenna_repair | 0 |  1.0303 source latency counter_reg[5]$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.antenna_repair | 0 | -1.0126 target latency out$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.antenna_repair | 0 |  0.0000 CRPR
+| LOG      | job0 | route.antenna_repair | 0 | --------------
+| LOG      | job0 | route.antenna_repair | 0 |  0.0177 hold skew
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == DRV violators
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/checks/drv_violators.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Floating nets
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Overdriven nets
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Fmax
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/clocks/fmax.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | clk fmax = 215.69 MHz (registers: 9)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Clock properties
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Clock                   Period          Waveform
+| LOG      | job0 | route.antenna_repair | 0 | ----------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 | clk                      10.00        0.00      5.00
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Logic depth
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | [ 0,  1): ********* (2)
+| LOG      | job0 | route.antenna_repair | 0 | [ 1,  2): ************************************************** (11)
+| LOG      | job0 | route.antenna_repair | 0 | [ 2,  3): ********* (2)
+| LOG      | job0 | route.antenna_repair | 0 | [ 3,  4): ********* (2)
+| LOG      | job0 | route.antenna_repair | 0 | [ 4,  5): ************** (3)
+| LOG      | job0 | route.antenna_repair | 0 | [ 5,  6):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [ 6,  7):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [ 7,  8):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [ 8,  9):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [ 9, 10):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [10, 11):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [11, 12):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [12, 13):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [13, 14):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [14, 15):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [15, 16):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [16, 17):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [17, 18):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [18, 19):  (0)
+| LOG      | job0 | route.antenna_repair | 0 | [19, 20]:  (0)
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Power
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Power for scene: typical
+| LOG      | job0 | route.antenna_repair | 0 | report: reports/power/typical.rpt
+| LOG      | job0 | route.antenna_repair | 0 | [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| LOG      | job0 | route.antenna_repair | 0 | Group                  Internal  Switching    Leakage      Total
+| LOG      | job0 | route.antenna_repair | 0 |                           Power      Power      Power      Power (Watts)
+| LOG      | job0 | route.antenna_repair | 0 | ----------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 | Sequential             3.64e-05   0.00e+00   5.31e-08   3.64e-05  68.8%
+| LOG      | job0 | route.antenna_repair | 0 | Combinational          2.69e-07   6.15e-07   5.35e-11   8.84e-07   1.7%
+| LOG      | job0 | route.antenna_repair | 0 | Clock                  5.44e-06   1.02e-05   8.87e-12   1.57e-05  29.6%
+| LOG      | job0 | route.antenna_repair | 0 | Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | route.antenna_repair | 0 | Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | route.antenna_repair | 0 | ----------------------------------------------------------------
+| LOG      | job0 | route.antenna_repair | 0 | Total                  4.21e-05   1.08e-05   5.32e-08   5.30e-05 100.0%
+| LOG      | job0 | route.antenna_repair | 0 |                           79.4%      20.5%       0.1%
+| LOG      | job0 | route.antenna_repair | 0 | report: reports/power/activity_annotation.rpt
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Design area
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Design area 350 um^2 52% utilization.
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | == Cell usage
+| LOG      | job0 | route.antenna_repair | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | route.antenna_repair | 0 | ============================================================
+| LOG      | job0 | route.antenna_repair | 0 | Cell type report:                       Count       Area
+| LOG      | job0 | route.antenna_repair | 0 |   Fill cell                                60     325.31
+| LOG      | job0 | route.antenna_repair | 0 |   Tap cell                                  5       6.26
+| LOG      | job0 | route.antenna_repair | 0 |   Clock buffer                              3      11.26
+| LOG      | job0 | route.antenna_repair | 0 |   Timing Repair Buffer                      1      10.01
+| LOG      | job0 | route.antenna_repair | 0 |   Inverter                                  2       7.51
+| LOG      | job0 | route.antenna_repair | 0 |   Clock inverter                            1       3.75
+| LOG      | job0 | route.antenna_repair | 0 |   Sequential cell                           9     225.22
+| LOG      | job0 | route.antenna_repair | 0 |   Multi-Input combinational cell           14      86.33
+| LOG      | job0 | route.antenna_repair | 0 |   Total                                    95     675.65
+| LOG      | job0 | route.antenna_repair | 0 | 
+| LOG      | job0 | route.antenna_repair | 0 | Cell instance report:
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__a21oi_1                  2      10.01
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__and3_1                   2      12.51
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__clkbuf_1                 3      11.26
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__dfrtp_1                  9     225.22
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__dlygate4sd3_1            1      10.01
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__fill_1                  12      15.01
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__fill_2                  14      35.03
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__fill_4                  13      65.06
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__fill_8                  21     210.20
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__inv_1                    3      11.26
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__nand2_1                  1       3.75
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__nand3_1                  1       5.00
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__nor2_1                   3      11.26
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__xnor2_1                  2      17.52
+| LOG      | job0 | route.antenna_repair | 0 |   sky130_fd_sc_hd__xor2_1                   3      26.28
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "hold timing histogram" to reports/images/timing/hold.histogram.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "routing congestion heatmap" to reports/images/heatmap/routing_congestion.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "clocks" to reports/images/heartbeat.clocks.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "clk" clock tree for fast to reports/images/clocktree/clk.fast.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "clk" clock tree for slow to reports/images/clocktree/clk.slow.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "clk" clock tree for typical to reports/images/clocktree/clk.typical.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "clock - clk" to reports/images/clocks/heartbeat.clk.png
+| LOG      | job0 | route.antenna_repair | 0 | [INFO FLW-0001] Saving "optimizer" to reports/images/heartbeat.optimizer.png
+| WARNING  | job0 | route.antenna_repair | 0 | 442: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| INFO     | job0 | route.antenna_repair | 0 | Number of errors: 0
+| INFO     | job0 | route.antenna_repair | 0 | Number of warnings: 1
+| INFO     | job0 | route.antenna_repair | 0 | Finished task in 3.01s

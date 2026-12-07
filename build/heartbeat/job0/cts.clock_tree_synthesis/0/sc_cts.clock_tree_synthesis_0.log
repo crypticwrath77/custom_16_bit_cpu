@@ -1,0 +1,591 @@
+| INFO     | job0 | cts.clock_tree_sy... | 0 | Running in /sc_work/build/heartbeat/job0/cts.clock_tree_synthesis/0
+| INFO     | job0 | cts.clock_tree_sy... | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | cts.clock_tree_sy... | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_clock_tree_synthesis.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | cts.clock_tree_sy... | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | cts.clock_tree_sy... | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Reading ODB: inputs/heartbeat.odb.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Dont use report: reports/setup/dont_use.clock_tree_synthesis.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | clock_tree_synthesis siliconcompiler arguments: -sink_clustering_enable -sink_clustering_size 30 -sink_clustering_max_diameter 100 -distance_between_buffers 100 -balance_levels -obstruction_aware -buf_list {sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8 sky130_fd_sc_hd__clkbuf_16}
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [WARNING CTS-0132] -balance_levels is obsolete.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [WARNING CTS-0128] -obstruction_aware is obsolete.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_1.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_2.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0052] The following clock buffers will be used for CTS:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                     sky130_fd_sc_hd__clkbuf_1
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                     sky130_fd_sc_hd__clkbuf_2
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                     sky130_fd_sc_hd__clkbuf_4
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                     sky130_fd_sc_hd__clkbuf_8
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                     sky130_fd_sc_hd__clkbuf_16
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0007] Net "clk" found for clock "clk".
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0010]  Clock net "clk" has 9 sinks.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0008] TritonCTS found 1 clock nets.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0097] Characterization used 5 buffer(s) types.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0027] Generating H-Tree topology for net clk.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0028]  Total number of sinks: 9.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0029]  Register sinks will be clustered in groups of up to 30 and with maximum cluster diameter of 100.0 um.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0030]  Number of static layers: 0.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0021]  Distance between buffers: 3 units (100 um).
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0023]  Original sink region: [(3945, 6860), (20045, 23180)].
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0024]  Normalized sink region: [(0.290074, 0.504412), (1.4739, 1.70441)].
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0025]     Width:  1.1838.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0026]     Height: 1.2000.
+| LOG      | job0 | cts.clock_tree_sy... | 0 |  Level 1
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     Direction: Vertical
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     Sinks per sub-region: 5
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     Sub-region size: 1.1838 X 0.6000
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0034]     Segment length (rounded): 1.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (16769.775 um) and max number of sinks is 15.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0035]  Number of sinks covered: 9.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0018]     Created 3 clock buffers.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0015]     Created 3 clock nets.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 5:1..
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0017]     Max level of the clock tree: 1.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0098] Clock net "clk"
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0099]  Sinks 10
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0100]  Leaf buffers 0
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0101]  Average sink wire length 36.63 um
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0102]  Path depth 2 - 2
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0207]  Dummy loads inserted 1
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO CTS-0500] Runtime: 11.56s
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Total number of Clock Roots: 1.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Total number of Buffers Inserted: 3.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Total number of Clock Subnets: 3.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Total number of Sinks: 9.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Cells used:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__clkbuf_1: 3
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Dummys used:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__inv_1: 1
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO RSZ-0058] Using max wire length 16770um.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0006] Core area: 675.65 um^2
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0007] Movable instances area: 334.07 um^2
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0009] Utilization: 50.4%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-1102] Legalizing using negotiation legalizer.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 	Automatic search window extension enabled.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0393]   height 1 row(s): 34 cells
+| LOG      | job0 | cts.clock_tree_sy... | 0 |           |      Total |  Illegal |  Illegal
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Iteration | Violations |    Cells |    Sites
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ---------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |         0 |          8 |         2 |         6
+| LOG      | job0 | cts.clock_tree_sy... | 0 |         1 |          0 |         0 |         0
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Negotiation phase 1 converged at iteration 1.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO DPL-0500] Runtime: 0.01s
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Detailed Placement Analysis
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ---------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | legalizer            negotiation
+| LOG      | job0 | cts.clock_tree_sy... | 0 | total moves                  30
+| LOG      | job0 | cts.clock_tree_sy... | 0 | total displacement         33.4 u
+| LOG      | job0 | cts.clock_tree_sy... | 0 | average displacement        1.0 u
+| LOG      | job0 | cts.clock_tree_sy... | 0 | max displacement            6.2 u
+| LOG      | job0 | cts.clock_tree_sy... | 0 | original HPWL             308.4 u
+| LOG      | job0 | cts.clock_tree_sy... | 0 | legalized HPWL            313.2 u
+| LOG      | job0 | cts.clock_tree_sy... | 0 | delta HPWL                    2 %
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Writing database: outputs/heartbeat.odb.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Writing DEF: outputs/heartbeat.def.gz
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Writing netlist: outputs/heartbeat.vg
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Writing LEC netlist: outputs/heartbeat.lec.vg
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Writing SDC: outputs/heartbeat.sdc
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Timing scenarios
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Timing scenarios:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   fast:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     libcorner: fast generic
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     pexcorner: typical
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     mode:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     checks: hold
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   slow:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     libcorner: slow generic
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     pexcorner: typical
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     mode:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     checks: setup
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   typical:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     libcorner: typical generic
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     pexcorner: typical
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     mode:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |     checks: power
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | SDC files loaded:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   (**sc_default_mode**) inputs/heartbeat.sdc
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Setup timing
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | cts.clock_tree_sy... | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Endpoint: counter_reg[7]$_DFF_PN0_
+| LOG      | job0 | cts.clock_tree_sy... | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Group: clk
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Type: max
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Corner: slow
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.30    0.32    0.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.30    0.00    0.32 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.47    0.62    0.94 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.47    0.00    0.94 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      4    0.01    0.34    1.53    2.47 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.34    0.00    2.47 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      4    0.01    0.41    0.75    3.23 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          _01_ (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.41    0.00    3.23 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      4    0.01    0.41    0.81    4.04 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          _02_ (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.41    0.00    4.04 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.22    0.42    4.46 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          _06_ (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.22    0.00    4.46 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.08    0.42    4.88 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          _15_ (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.08    0.00    4.88 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   4.88   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                          10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00   10.00   clock source latency
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00   10.00 ^ clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.30    0.32   10.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.30    0.00   10.32 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.47    0.62   10.94 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.47    0.00   10.94 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00   10.94   clock reconvergence pessimism
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                          -0.63   10.31   library setup time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  10.31   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  10.31   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  -4.88   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   5.43   slack (MET)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Endpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | cts.clock_tree_sy... | 0 |           (recovery check against rising-edge clock clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Group: asynchronous
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Type: max
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Corner: fast
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock network delay (propagated)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      9    0.04    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          nreset (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    2.00 ^ counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   2.00   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                          10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00   10.00   clock source latency
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00   10.00 ^ clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.06    0.07   10.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.06    0.00   10.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.10    0.11   10.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.10    0.00   10.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00   10.18   clock reconvergence pessimism
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.16   10.34   library recovery time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  10.34   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  10.34   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  -2.00   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   8.34   slack (MET)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | worst slack max 5.43
+| LOG      | job0 | cts.clock_tree_sy... | 0 | tns max 0.00
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Hold timing
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/hold.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/hold.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/hold.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/hold.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/worst_slack.hold.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/total_negative_slack.hold.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/hold.histogram.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/hold.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/hold.fast.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/hold.fast.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/hold.fast.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/worst_slack.hold.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.hold.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/hold.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/hold.slow.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/hold.slow.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/hold.slow.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/worst_slack.hold.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.hold.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/hold.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/hold.typical.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/hold.typical.failing.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/hold.typical.endpoints.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/worst_slack.hold.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.hold.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Endpoint: counter_reg[2]$_DFF_PN0_ (removal check against rising-edge clock clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Group: asynchronous
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Type: min
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Corner: slow
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock network delay (propagated)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      9    0.03    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          nreset (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    2.00 ^ counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   2.00   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.30    0.32    0.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.30    0.00    0.32 ^ clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.49    0.64    0.96 ^ clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_1__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.49    0.00    0.96 ^ counter_reg[2]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.96   clock reconvergence pessimism
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           1.49    2.44   library removal time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   2.44   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   2.44   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  -2.00   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  -0.44   slack (VIOLATED)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | cts.clock_tree_sy... | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Endpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | cts.clock_tree_sy... | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Group: clk
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Type: min
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Corner: fast
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.06    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.06    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.10    0.11    0.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.10    0.00    0.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      4    0.01    0.09    0.27    0.45 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.09    0.00    0.45 ^ _16_/A (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.03    0.03    0.48 v _16_/Y (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          _08_ (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.03    0.00    0.48 v counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   0.48   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.06    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.06    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.10    0.11    0.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.10    0.00    0.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           0.00    0.18   clock reconvergence pessimism
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                          -0.01    0.16   library hold time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   0.16   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   0.16   data required time
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                  -0.48   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   0.31   slack (MET)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | worst slack min -0.44
+| LOG      | job0 | cts.clock_tree_sy... | 0 | tns min -3.83
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Unconstrained paths
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Startpoint: clk (clock source 'clk')
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Endpoint: clkload0/Y (internal pin)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Group: unconstrained
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Path Type: max
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Corner: slow
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      1    0.00    0.00    0.00    5.00 v clk (in)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.00    0.00    5.00 v clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      2    0.01    0.09    0.28    5.28 v clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.09    0.00    5.28 v clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      5    0.01    0.14    0.37    5.66 v clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          clknet_1_1__leaf_clk (net)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                   0.14    0.00    5.66 v clkload0/A (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |      0    0.00    0.04    0.13    5.78 ^ clkload0/Y (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                          (unconnected)
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                                   5.78   data arrival time
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | (Path is unconstrained)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Clock skew
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/clocks/skew.setup.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/clocks/skew.hold.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Clock clk
+| LOG      | job0 | cts.clock_tree_sy... | 0 |  0.9379 source latency counter_reg[0]$_DFF_PN0_/CLK ^
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -0.9563 target latency counter_reg[2]$_DFF_PN0_/CLK ^
+| LOG      | job0 | cts.clock_tree_sy... | 0 |  0.0000 CRPR
+| LOG      | job0 | cts.clock_tree_sy... | 0 | --------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -0.0184 setup skew
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Clock clk
+| LOG      | job0 | cts.clock_tree_sy... | 0 |  0.9379 source latency counter_reg[0]$_DFF_PN0_/CLK ^
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -0.9563 target latency counter_reg[2]$_DFF_PN0_/CLK ^
+| LOG      | job0 | cts.clock_tree_sy... | 0 |  0.0000 CRPR
+| LOG      | job0 | cts.clock_tree_sy... | 0 | --------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | -0.0184 hold skew
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == DRV violators
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/checks/drv_violators.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Floating nets
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Overdriven nets
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Fmax
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/clocks/fmax.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | clk fmax = 218.76 MHz (registers: 9)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Clock properties
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Clock                   Period          Waveform
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ----------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | clk                      10.00        0.00      5.00
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Logic depth
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 0,  1): ************************************************** (11)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 1,  2): ********* (2)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 2,  3): ********* (2)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 3,  4): ********* (2)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 4,  5): ************** (3)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 5,  6):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 6,  7):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 7,  8):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 8,  9):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [ 9, 10):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [10, 11):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [11, 12):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [12, 13):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [13, 14):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [14, 15):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [15, 16):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [16, 17):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [17, 18):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [18, 19):  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [19, 20]:  (0)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Power
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Power for scene: typical
+| LOG      | job0 | cts.clock_tree_sy... | 0 | report: reports/power/typical.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Group                  Internal  Switching    Leakage      Total
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           Power      Power      Power      Power (Watts)
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ----------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Sequential             3.64e-05   0.00e+00   5.31e-08   3.64e-05  70.7%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Combinational          0.00e+00   0.00e+00   4.93e-11   4.93e-11   0.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Clock                  5.46e-06   9.65e-06   8.87e-12   1.51e-05  29.3%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ----------------------------------------------------------------
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Total                  4.18e-05   9.65e-06   5.32e-08   5.15e-05 100.0%
+| LOG      | job0 | cts.clock_tree_sy... | 0 |                           81.2%      18.7%       0.1%
+| LOG      | job0 | cts.clock_tree_sy... | 0 | report: reports/power/activity_annotation.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Design area
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Design area 340 um^2 50% utilization.
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Design statistics
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/area.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/registers.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/high_fanout.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Registers: 9
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == Cell usage
+| LOG      | job0 | cts.clock_tree_sy... | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | cts.clock_tree_sy... | 0 | ============================================================
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Cell type report:                       Count       Area
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Tap cell                                  5       6.26
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Clock buffer                              3      11.26
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Inverter                                  2       7.51
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Clock inverter                            1       3.75
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Sequential cell                           9     225.22
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Multi-Input combinational cell           14      86.33
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   Total                                    34     340.33
+| LOG      | job0 | cts.clock_tree_sy... | 0 | 
+| LOG      | job0 | cts.clock_tree_sy... | 0 | Cell instance report:
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__a21oi_1                  2      10.01
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__and3_1                   2      12.51
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__clkbuf_1                 3      11.26
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__dfrtp_1                  9     225.22
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__inv_1                    3      11.26
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__nand2_1                  1       3.75
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__nand3_1                  1       5.00
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__nor2_1                   3      11.26
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__xnor2_1                  2      17.52
+| LOG      | job0 | cts.clock_tree_sy... | 0 |   sky130_fd_sc_hd__xor2_1                   3      26.28
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "hold timing histogram" to reports/images/timing/hold.histogram.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "clocks" to reports/images/heartbeat.clocks.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "clk" clock tree for fast to reports/images/clocktree/clk.fast.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "clk" clock tree for slow to reports/images/clocktree/clk.slow.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "clk" clock tree for typical to reports/images/clocktree/clk.typical.png
+| LOG      | job0 | cts.clock_tree_sy... | 0 | [INFO FLW-0001] Saving "clock - clk" to reports/images/clocks/heartbeat.clk.png
+| WARNING  | job0 | cts.clock_tree_sy... | 0 |  39: [WARNING CTS-0132] -balance_levels is obsolete.
+| WARNING  | job0 | cts.clock_tree_sy... | 0 |  40: [WARNING CTS-0128] -obstruction_aware is obsolete.
+| WARNING  | job0 | cts.clock_tree_sy... | 0 | 519: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| INFO     | job0 | cts.clock_tree_sy... | 0 | Number of errors: 0
+| INFO     | job0 | cts.clock_tree_sy... | 0 | Number of warnings: 3
+| INFO     | job0 | cts.clock_tree_sy... | 0 | Finished task in 14.48s

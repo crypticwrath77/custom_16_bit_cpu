@@ -1,0 +1,1897 @@
+OpenROAD 26Q4-3009-gd0bead1168 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 10 thread(s).
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading ODB: inputs/cpu.odb.gz
+Creating mode: **sc_default_mode**
+Reading SDC into mode (**sc_default_mode**): inputs/cpu.sdc
+[INFO FLW-0010] Creating scene: fast
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+[INFO FLW-0010] Creating scene: slow
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+[INFO FLW-0010] Creating scene: typical
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+[INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+[INFO FLW-0001] Setting parasitic estimation for default scenes
+[INFO FLW-0001] Setting parasitic estimation for fast
+[INFO FLW-0001] Setting parasitic estimation for slow
+[INFO FLW-0001] Setting parasitic estimation for typical
+[INFO FLW-0001] Using met5 for clock parasitics estimation
+[INFO FLW-0001] Using met3 for signal parasitics estimation
+[INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+[INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+detailed_route siliconcompiler arguments: -drc_report_iter_step 5 -save_guide_updates -output_drc reports/checks/cpu.drc.rpt -verbose 1
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     437
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   cpu
+Die area:                 ( 0 0 ) ( 654855 654855 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     56405
+Number of terminals:      100
+Number of snets:          2
+Number of nets:           13894
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 222.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete licon.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] licon shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 585848.
+[INFO DRT-0033] mcon shape region query size = 42614.
+[INFO DRT-0033] met1 shape region query size = 178619.
+[INFO DRT-0033] via shape region query size = 28800.
+[INFO DRT-0033] met2 shape region query size = 17289.
+[INFO DRT-0033] via2 shape region query size = 23040.
+[INFO DRT-0033] met3 shape region query size = 17369.
+[INFO DRT-0033] via3 shape region query size = 23040.
+[INFO DRT-0033] met4 shape region query size = 6960.
+[INFO DRT-0033] via4 shape region query size = 1152.
+[INFO DRT-0033] met5 shape region query size = 1248.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1271 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0081]   Complete 222 unique inst patterns.
+[INFO DRT-0084]   Complete 9020 groups.
+#scanned instances     = 56405
+#unique  instances     = 222
+#stdCellGenAp          = 6584
+#stdCellValidPlanarAp  = 70
+#stdCellValidViaAp     = 5035
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 50212
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:25, elapsed time = 00:00:09, memory = 334.74 (MB), peak = 371.04 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+
+[INFO DRT-0157] Number of guides:     119197
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 94 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 94 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete licon.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete licon (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] licon guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 41011.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 34570.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 18497.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 2059.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 917.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 55.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 381.50 (MB), peak = 381.09 (MB)
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 60425 vertical wires in 2 frboxes and 36684 horizontal wires in 2 frboxes.
+[INFO DRT-0186] Done with 6120 vertical wires in 2 frboxes and 13190 horizontal wires in 2 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:02, memory = 574.41 (MB), peak = 574.05 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 574.41 (MB), peak = 574.05 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:04, memory = 964.95 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:14, memory = 1130.08 (MB).
+    Completing 30% with 2347 violations.
+    elapsed time = 00:00:23, memory = 1176.16 (MB).
+    Completing 40% with 2347 violations.
+    elapsed time = 00:00:33, memory = 1218.18 (MB).
+    Completing 50% with 2347 violations.
+    elapsed time = 00:00:46, memory = 896.21 (MB).
+    Completing 60% with 4689 violations.
+    elapsed time = 00:00:54, memory = 1254.24 (MB).
+    Completing 70% with 4689 violations.
+    elapsed time = 00:01:04, memory = 1250.33 (MB).
+    Completing 80% with 7136 violations.
+    elapsed time = 00:01:13, memory = 1244.34 (MB).
+    Completing 90% with 7136 violations.
+    elapsed time = 00:01:25, memory = 1292.35 (MB).
+    Completing 100% with 9844 violations.
+    elapsed time = 00:01:39, memory = 960.35 (MB).
+[INFO DRT-0199]   Number of violations = 12037.
+Viol/Layer         li1   mcon   met1    via   met2   met3   met4   met5
+Cut Spacing          0     18      0      0      0      0      0      0
+Metal Spacing        0      0   3049      0    468     12      7      0
+Min Hole             0      0      5      0      2      0      0      0
+Recheck             24      0   1441      0    644     24     60      0
+Short                0      2   5727     21    504     13     10      6
+[INFO DRT-0267] cpu time = 00:13:57, elapsed time = 00:01:40, memory = 956.46 (MB), peak = 1348.16 (MB)
+Total wire length = 564297 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 242949 um.
+Total wire length on LAYER met2 = 232531 um.
+Total wire length on LAYER met3 = 48152 um.
+Total wire length on LAYER met4 = 39912 um.
+Total wire length on LAYER met5 = 751 um.
+Total number of vias = 112900.
+Up-via summary (total 112900):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50469
+           met1     57825
+           met2      2993
+           met3      1519
+           met4        94
+-------------------------
+               112900
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 12037 violations.
+    elapsed time = 00:00:05, memory = 1332.52 (MB).
+    Completing 20% with 12037 violations.
+    elapsed time = 00:00:17, memory = 1336.52 (MB).
+    Completing 30% with 10870 violations.
+    elapsed time = 00:00:21, memory = 1234.54 (MB).
+    Completing 40% with 10870 violations.
+    elapsed time = 00:00:31, memory = 1340.54 (MB).
+    Completing 50% with 10870 violations.
+    elapsed time = 00:00:42, memory = 970.55 (MB).
+    Completing 60% with 9566 violations.
+    elapsed time = 00:00:49, memory = 1368.55 (MB).
+    Completing 70% with 9566 violations.
+    elapsed time = 00:01:00, memory = 1302.55 (MB).
+    Completing 80% with 8081 violations.
+    elapsed time = 00:01:07, memory = 1254.55 (MB).
+    Completing 90% with 8081 violations.
+    elapsed time = 00:01:17, memory = 1346.55 (MB).
+    Completing 100% with 6243 violations.
+    elapsed time = 00:01:31, memory = 964.55 (MB).
+[INFO DRT-0199]   Number of violations = 6243.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          5      0      0      0      0
+Metal Spacing        0   2189     77      8      3
+Short                0   3790    170      0      1
+[INFO DRT-0267] cpu time = 00:13:29, elapsed time = 00:01:32, memory = 964.55 (MB), peak = 1422.37 (MB)
+Total wire length = 558505 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 239534 um.
+Total wire length on LAYER met2 = 230008 um.
+Total wire length on LAYER met3 = 48687 um.
+Total wire length on LAYER met4 = 39594 um.
+Total wire length on LAYER met5 = 680 um.
+Total number of vias = 110941.
+Up-via summary (total 110941):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50457
+           met1     55903
+           met2      3033
+           met3      1464
+           met4        84
+-------------------------
+               110941
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 6243 violations.
+    elapsed time = 00:00:03, memory = 1320.72 (MB).
+    Completing 20% with 6243 violations.
+    elapsed time = 00:00:11, memory = 1307.22 (MB).
+    Completing 30% with 5993 violations.
+    elapsed time = 00:00:20, memory = 965.22 (MB).
+    Completing 40% with 5993 violations.
+    elapsed time = 00:00:27, memory = 1457.22 (MB).
+    Completing 50% with 5993 violations.
+    elapsed time = 00:00:37, memory = 1291.22 (MB).
+    Completing 60% with 5811 violations.
+    elapsed time = 00:00:45, memory = 1353.22 (MB).
+    Completing 70% with 5811 violations.
+    elapsed time = 00:00:53, memory = 1357.23 (MB).
+    Completing 80% with 5658 violations.
+    elapsed time = 00:01:03, memory = 1041.23 (MB).
+    Completing 90% with 5658 violations.
+    elapsed time = 00:01:09, memory = 1355.23 (MB).
+    Completing 100% with 5457 violations.
+    elapsed time = 00:01:23, memory = 965.23 (MB).
+[INFO DRT-0199]   Number of violations = 5457.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          9      0      0      0      0
+Metal Spacing        0   1995     79      4      2
+Short                0   3217    145      4      2
+[INFO DRT-0267] cpu time = 00:12:18, elapsed time = 00:01:24, memory = 993.23 (MB), peak = 1465.04 (MB)
+Total wire length = 556775 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 238349 um.
+Total wire length on LAYER met2 = 229846 um.
+Total wire length on LAYER met3 = 48379 um.
+Total wire length on LAYER met4 = 39460 um.
+Total wire length on LAYER met5 = 739 um.
+Total number of vias = 110499.
+Up-via summary (total 110499):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50473
+           met1     55494
+           met2      3002
+           met3      1440
+           met4        90
+-------------------------
+               110499
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 5457 violations.
+    elapsed time = 00:00:03, memory = 1381.27 (MB).
+    Completing 20% with 5457 violations.
+    elapsed time = 00:00:11, memory = 1409.59 (MB).
+    Completing 30% with 4319 violations.
+    elapsed time = 00:00:19, memory = 1291.59 (MB).
+    Completing 40% with 4319 violations.
+    elapsed time = 00:00:27, memory = 1385.59 (MB).
+    Completing 50% with 4319 violations.
+    elapsed time = 00:00:37, memory = 969.59 (MB).
+    Completing 60% with 3163 violations.
+    elapsed time = 00:00:43, memory = 1343.59 (MB).
+    Completing 70% with 3163 violations.
+    elapsed time = 00:00:48, memory = 1361.59 (MB).
+    Completing 80% with 1991 violations.
+    elapsed time = 00:00:54, memory = 1301.59 (MB).
+    Completing 90% with 1991 violations.
+    elapsed time = 00:01:00, memory = 1425.59 (MB).
+    Completing 100% with 600 violations.
+    elapsed time = 00:01:10, memory = 985.59 (MB).
+[INFO DRT-0199]   Number of violations = 600.
+Viol/Layer        met1    via   met2   met3
+Cut Spacing          0      1      0      0
+Metal Spacing      256      0     39      5
+Min Hole             0      0      1      0
+Short              272      0     26      0
+[INFO DRT-0267] cpu time = 00:09:48, elapsed time = 00:01:10, memory = 993.59 (MB), peak = 1489.41 (MB)
+Total wire length = 555173 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 220934 um.
+Total wire length on LAYER met2 = 230829 um.
+Total wire length on LAYER met3 = 63496 um.
+Total wire length on LAYER met4 = 39195 um.
+Total wire length on LAYER met5 = 717 um.
+Total number of vias = 112466.
+Up-via summary (total 112466):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50488
+           met1     55472
+           met2      5001
+           met3      1419
+           met4        86
+-------------------------
+               112466
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+    Completing 10% with 600 violations.
+    elapsed time = 00:00:00, memory = 993.59 (MB).
+    Completing 20% with 600 violations.
+    elapsed time = 00:00:00, memory = 1305.59 (MB).
+    Completing 30% with 483 violations.
+    elapsed time = 00:00:02, memory = 1021.59 (MB).
+    Completing 40% with 483 violations.
+    elapsed time = 00:00:02, memory = 1339.59 (MB).
+    Completing 50% with 483 violations.
+    elapsed time = 00:00:05, memory = 1211.59 (MB).
+    Completing 60% with 367 violations.
+    elapsed time = 00:00:05, memory = 1211.59 (MB).
+    Completing 70% with 367 violations.
+    elapsed time = 00:00:05, memory = 1343.59 (MB).
+    Completing 80% with 196 violations.
+    elapsed time = 00:00:12, memory = 1023.59 (MB).
+    Completing 90% with 196 violations.
+    elapsed time = 00:00:12, memory = 1023.59 (MB).
+    Completing 100% with 6 violations.
+    elapsed time = 00:00:14, memory = 999.59 (MB).
+[INFO DRT-0199]   Number of violations = 6.
+Viol/Layer        met1
+Metal Spacing        4
+Short                2
+[INFO DRT-0267] cpu time = 00:01:01, elapsed time = 00:00:14, memory = 999.59 (MB), peak = 1489.41 (MB)
+Total wire length = 555061 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 220065 um.
+Total wire length on LAYER met2 = 230853 um.
+Total wire length on LAYER met3 = 64170 um.
+Total wire length on LAYER met4 = 39255 um.
+Total wire length on LAYER met5 = 717 um.
+Total number of vias = 112521.
+Up-via summary (total 112521):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50485
+           met1     55461
+           met2      5065
+           met3      1424
+           met4        86
+-------------------------
+               112521
+
+
+[INFO DRT-0195] Start 5th guides tiles iteration.
+    Completing 10% with 6 violations.
+    elapsed time = 00:00:00, memory = 999.60 (MB).
+    Completing 30% with 6 violations.
+    elapsed time = 00:00:00, memory = 999.60 (MB).
+    Completing 50% with 6 violations.
+    elapsed time = 00:00:00, memory = 999.60 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:00, memory = 999.60 (MB).
+    Completing 80% with 5 violations.
+    elapsed time = 00:00:00, memory = 999.60 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 999.60 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 999.66 (MB), peak = 1489.41 (MB)
+Total wire length = 555064 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 220078 um.
+Total wire length on LAYER met2 = 230853 um.
+Total wire length on LAYER met3 = 64156 um.
+Total wire length on LAYER met4 = 39259 um.
+Total wire length on LAYER met5 = 717 um.
+Total number of vias = 112517.
+Up-via summary (total 112517):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50485
+           met1     55460
+           met2      5062
+           met3      1424
+           met4        86
+-------------------------
+               112517
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 555064 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 220078 um.
+Total wire length on LAYER met2 = 230853 um.
+Total wire length on LAYER met3 = 64156 um.
+Total wire length on LAYER met4 = 39259 um.
+Total wire length on LAYER met5 = 717 um.
+Total number of vias = 112517.
+Up-via summary (total 112517):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1     50485
+           met1     55460
+           met2      5062
+           met3      1424
+           met4        86
+-------------------------
+               112517
+
+
+[INFO DRT-0267] cpu time = 00:50:37, elapsed time = 00:06:02, memory = 999.67 (MB), peak = 1489.41 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 374.95s
+[INFO FLW-0001] Deleted 0 routing obstructions
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[237\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[237\]\[9\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[237\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[237\]\[9\].
+[WARNING EST-0026] Missing route to pin _15250_/A in net _04240_.
+[WARNING EST-0026] Missing route to pin _15250_/A in net _04240_.
+[WARNING EST-0026] Missing route to pin _15250_/A in net _04240_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[237\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[237\]\[9\].
+[WARNING EST-0026] Missing route to pin _12340_/A1 in net _04247_.
+[WARNING EST-0026] Missing route to pin _12340_/A1 in net _04247_.
+[WARNING EST-0026] Missing route to pin _12340_/A1 in net _04247_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[2\].
+[WARNING EST-0026] Missing route to pin _11776_/B1 in net _07114_.
+[WARNING EST-0026] Missing route to pin _11776_/B1 in net _07114_.
+[WARNING EST-0026] Missing route to pin _11776_/B1 in net _07114_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[9\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[9\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[241\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[241\]\[9\].
+[WARNING EST-0026] Missing route to pin _11780_/B1 in net _07119_.
+[WARNING EST-0026] Missing route to pin _11780_/B1 in net _07119_.
+[WARNING EST-0026] Missing route to pin _11780_/B1 in net _07119_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[8\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[8\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[8\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[8\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[8\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[8\]\[8\].
+[WARNING EST-0026] Missing route to pin _12650_/B2 in net _04278_.
+[WARNING EST-0026] Missing route to pin _12650_/B2 in net _04278_.
+[WARNING EST-0026] Missing route to pin _12650_/B2 in net _04278_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[93\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[93\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[93\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[93\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[93\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[93\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[174\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[174\]\[9\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[174\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[174\]\[9\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[174\]\[9\]$_DFFE_PP_/Q in net data_memory\/mem\[174\]\[9\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[249\]\[5\]$_DFFE_PP_/Q in net data_memory\/mem\[249\]\[5\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[249\]\[5\]$_DFFE_PP_/Q in net data_memory\/mem\[249\]\[5\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[249\]\[5\]$_DFFE_PP_/Q in net data_memory\/mem\[249\]\[5\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[9\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[9\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[9\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[9\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[9\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[9\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[184\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[184\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[184\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[184\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[184\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[184\]\[8\].
+[WARNING EST-0026] Missing route to pin _14361_/B2 in net _04430_.
+[WARNING EST-0026] Missing route to pin _14361_/B2 in net _04430_.
+[WARNING EST-0026] Missing route to pin _14361_/B2 in net _04430_.
+[WARNING EST-0026] Missing route to pin _10645_/A in net data_memory\/mem\[2\]\[14\].
+[WARNING EST-0026] Missing route to pin _10645_/A in net data_memory\/mem\[2\]\[14\].
+[WARNING EST-0026] Missing route to pin _10645_/A in net data_memory\/mem\[2\]\[14\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[189\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[189\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[189\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[189\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[189\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[189\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[18\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[18\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[18\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[18\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[18\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[18\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[109\]\[12\]$_DFFE_PP_/Q in net data_memory\/mem\[109\]\[12\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[109\]\[12\]$_DFFE_PP_/Q in net data_memory\/mem\[109\]\[12\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[109\]\[12\]$_DFFE_PP_/Q in net data_memory\/mem\[109\]\[12\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[10\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[10\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[10\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[10\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[10\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[10\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[35\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[35\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[35\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[35\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[35\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[35\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[117\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[117\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[117\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[117\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[117\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[117\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[36\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[36\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[36\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[36\]\[2\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[36\]\[2\]$_DFFE_PP_/Q in net data_memory\/mem\[36\]\[2\].
+[WARNING EST-0026] Missing route to pin _17657_/B1 in net _03814_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[38\]\[10\]$_DFFE_PP_/Q in net data_memory\/mem\[38\]\[10\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[38\]\[10\]$_DFFE_PP_/Q in net data_memory\/mem\[38\]\[10\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[38\]\[10\]$_DFFE_PP_/Q in net data_memory\/mem\[38\]\[10\].
+[WARNING EST-0026] Missing route to pin _17657_/B1 in net _03814_.
+[WARNING EST-0026] Missing route to pin _17657_/B1 in net _03814_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[11\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[11\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[11\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[11\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[11\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[11\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[206\]\[14\]$_DFFE_PP_/Q in net data_memory\/mem\[206\]\[14\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[206\]\[14\]$_DFFE_PP_/Q in net data_memory\/mem\[206\]\[14\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[206\]\[14\]$_DFFE_PP_/Q in net data_memory\/mem\[206\]\[14\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[42\]\[0\]$_DFFE_PP_/Q in net data_memory\/mem\[42\]\[0\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[42\]\[0\]$_DFFE_PP_/Q in net data_memory\/mem\[42\]\[0\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[42\]\[0\]$_DFFE_PP_/Q in net data_memory\/mem\[42\]\[0\].
+[WARNING EST-0026] Missing route to pin _16817_/B2 in net _04634_.
+[WARNING EST-0026] Missing route to pin _16817_/B2 in net _04634_.
+[WARNING EST-0026] Missing route to pin _16817_/B2 in net _04634_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[220\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[220\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[220\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[220\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[220\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[220\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[56\]\[13\]$_DFFE_PP_/Q in net data_memory\/mem\[56\]\[13\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[56\]\[13\]$_DFFE_PP_/Q in net data_memory\/mem\[56\]\[13\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[56\]\[13\]$_DFFE_PP_/Q in net data_memory\/mem\[56\]\[13\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[58\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[58\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[58\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[58\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[58\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[58\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[224\]\[10\]$_DFFE_PP_/Q in net data_memory\/mem\[224\]\[10\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[224\]\[10\]$_DFFE_PP_/Q in net data_memory\/mem\[224\]\[10\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[224\]\[10\]$_DFFE_PP_/Q in net data_memory\/mem\[224\]\[10\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[224\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[224\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[224\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[224\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[224\]\[1\]$_DFFE_PP_/Q in net data_memory\/mem\[224\]\[1\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[61\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[61\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[61\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[61\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[61\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[61\]\[8\].
+[WARNING EST-0026] Missing route to pin _16429_/A2 in net _02710_.
+[WARNING EST-0026] Missing route to pin _16429_/A2 in net _02710_.
+[WARNING EST-0026] Missing route to pin _16429_/A2 in net _02710_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[228\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[228\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[228\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[228\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[228\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[228\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[229\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[229\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[229\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[229\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[229\]\[8\]$_DFFE_PP_/Q in net data_memory\/mem\[229\]\[8\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[134\]\[12\]$_DFFE_PP_/Q in net data_memory\/mem\[134\]\[12\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[22\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[22\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[22\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[22\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[22\]\[6\]$_DFFE_PP_/Q in net data_memory\/mem\[22\]\[6\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[134\]\[12\]$_DFFE_PP_/Q in net data_memory\/mem\[134\]\[12\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[134\]\[12\]$_DFFE_PP_/Q in net data_memory\/mem\[134\]\[12\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[134\]\[13\]$_DFFE_PP_/Q in net data_memory\/mem\[134\]\[13\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[134\]\[13\]$_DFFE_PP_/Q in net data_memory\/mem\[134\]\[13\].
+[WARNING EST-0026] Missing route to pin _12533_/B2 in net _07796_.
+[WARNING EST-0026] Missing route to pin _12533_/B2 in net _07796_.
+[WARNING EST-0026] Missing route to pin _12533_/B2 in net _07796_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[6\]\[11\]$_DFFE_PP_/Q in net data_memory\/mem\[6\]\[11\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[6\]\[11\]$_DFFE_PP_/Q in net data_memory\/mem\[6\]\[11\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[6\]\[11\]$_DFFE_PP_/Q in net data_memory\/mem\[6\]\[11\].
+[WARNING EST-0026] Missing route to pin _09141_/B2 in net _03971_.
+[WARNING EST-0026] Missing route to pin _09141_/B2 in net _03971_.
+[WARNING EST-0026] Missing route to pin _09141_/B2 in net _03971_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[134\]\[13\]$_DFFE_PP_/Q in net data_memory\/mem\[134\]\[13\].
+[WARNING EST-0026] Missing route to pin _17158_/A in net data_memory\/mem\[141\]\[0\].
+[WARNING EST-0026] Missing route to pin _17158_/A in net data_memory\/mem\[141\]\[0\].
+[WARNING EST-0026] Missing route to pin _17158_/A in net data_memory\/mem\[141\]\[0\].
+[WARNING EST-0026] Missing route to pin _09297_/B in net _04153_.
+[WARNING EST-0026] Missing route to pin _09297_/B in net _04153_.
+[WARNING EST-0026] Missing route to pin _09297_/B in net _04153_.
+[WARNING EST-0026] Missing route to pin _12843_/B1 in net _08073_.
+[WARNING EST-0026] Missing route to pin _12843_/B1 in net _08073_.
+[WARNING EST-0026] Missing route to pin _12843_/B1 in net _08073_.
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[148\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[148\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[148\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[148\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[148\]\[3\]$_DFFE_PP_/Q in net data_memory\/mem\[148\]\[3\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[14\]\[0\]$_DFFE_PP_/Q in net data_memory\/mem\[14\]\[0\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[14\]\[0\]$_DFFE_PP_/Q in net data_memory\/mem\[14\]\[0\].
+[WARNING EST-0026] Missing route to pin data_memory\/mem\[14\]\[0\]$_DFFE_PP_/Q in net data_memory\/mem\[14\]\[0\].
+[WARNING EST-0026] Missing route to pin _13042_/B2 in net _08253_.
+[WARNING EST-0026] Missing route to pin _13042_/B2 in net _08253_.
+[WARNING EST-0026] Missing route to pin _13042_/B2 in net _08253_.
+[WARNING EST-0026] Missing route to pin _10098_/B1 in net _05600_.
+[WARNING EST-0026] Missing route to pin _10098_/B1 in net _05600_.
+[WARNING EST-0026] Missing route to pin _10098_/B1 in net _05600_.
+[WARNING EST-0026] Missing route to pin _14098_/B1 in net _00618_.
+[WARNING EST-0026] Missing route to pin _14098_/B1 in net _00618_.
+[WARNING EST-0026] Missing route to pin _14098_/B1 in net _00618_.
+[WARNING EST-0026] Missing route to pin _14248_/B1 in net _00752_.
+[WARNING EST-0026] Missing route to pin _14248_/B1 in net _00752_.
+[WARNING EST-0026] Missing route to pin _14248_/B1 in net _00752_.
+[WARNING EST-0026] Missing route to pin _08901_/A2 in net net2380.
+[WARNING EST-0026] Missing route to pin _08901_/A2 in net net2380.
+[WARNING EST-0026] Missing route to pin _08901_/A2 in net net2380.
+[WARNING EST-0026] Missing route to pin _14270_/A1 in net net2225.
+[WARNING EST-0026] Missing route to pin _14270_/A1 in net net2225.
+[WARNING EST-0026] Missing route to pin _14270_/A1 in net net2225.
+Writing database: outputs/cpu.odb.gz
+Writing DEF: outputs/cpu.def.gz
+Writing netlist: outputs/cpu.vg
+Writing LEC netlist: outputs/cpu.lec.vg
+Writing SDC: outputs/cpu.sdc
+
+============================================================
+== Timing scenarios
+== report: reports/constraints/scenarios.rpt
+============================================================
+Timing scenarios:
+  fast:
+    libcorner: fast generic
+    pexcorner: typical
+    mode: 
+    checks: hold
+  slow:
+    libcorner: slow generic
+    pexcorner: typical
+    mode: 
+    checks: setup
+  typical:
+    libcorner: typical generic
+    pexcorner: typical
+    mode: 
+    checks: power
+
+SDC files loaded:
+  (**sc_default_mode**) inputs/cpu.sdc
+
+
+============================================================
+== Setup timing
+== report: reports/timing/setup.rpt
+== report: reports/timing/setup.topN.rpt
+== report: reports/timing/setup.failing.rpt
+== report: reports/timing/setup.endpoints.rpt
+== report: reports/timing/worst_slack.setup.rpt
+== report: reports/timing/total_negative_slack.setup.rpt
+== report: reports/timing/setup.histogram.rpt
+== report: reports/timing/scenarios/fast/setup.fast.rpt
+== report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+== report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+== report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+== report: reports/timing/scenarios/slow/setup.slow.rpt
+== report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+== report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+== report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+== report: reports/timing/scenarios/typical/setup.typical.rpt
+== report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+== report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+== report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+============================================================
+Startpoint: debug_pc[11]$_SDFFE_PP0P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: debug_pc[7]$_SDFFE_PP0P_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.06    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.03    0.01    0.01 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.13    0.31    0.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_clk (net)
+                  0.13    0.00    0.32 ^ clkbuf_1_1_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.17    0.40    0.73 ^ clkbuf_1_1_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_1_1_0_clk (net)
+                  0.17    0.00    0.73 ^ clkbuf_2_3_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.02    0.12    0.38    1.11 ^ clkbuf_2_3_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_0_clk (net)
+                  0.12    0.00    1.12 ^ clkbuf_2_3_1_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.15    0.39    1.51 ^ clkbuf_2_3_1_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_1_clk (net)
+                  0.15    0.00    1.51 ^ clkbuf_3_6_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.15    0.40    1.91 ^ clkbuf_3_6_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_3_6_0_clk (net)
+                  0.15    0.00    1.91 ^ clkbuf_4_13__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    10    0.11    0.43    0.62    2.53 ^ clkbuf_4_13__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_4_13__leaf_clk (net)
+                  0.43    0.01    2.53 ^ clkbuf_leaf_84_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    13    0.06    0.27    0.65    3.18 ^ clkbuf_leaf_84_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_leaf_84_clk (net)
+                  0.27    0.00    3.18 ^ debug_pc[11]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.01    0.12    1.14    4.32 v debug_pc[11]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                         net1725 (net)
+                  0.12    0.00    4.32 v _08883_/A (sky130_fd_sc_hd__nor3_4)
+     2    0.01    0.67    0.89    5.22 ^ _08883_/Y (sky130_fd_sc_hd__nor3_4)
+                                         _03850_ (net)
+                  0.67    0.00    5.22 ^ _11105_/B (sky130_fd_sc_hd__nand3_2)
+     2    0.01    0.21    0.50    5.72 v _11105_/Y (sky130_fd_sc_hd__nand3_2)
+                                         _03853_ (net)
+                  0.21    0.00    5.72 v _12216_/C (sky130_fd_sc_hd__or3_1)
+     2    0.01    0.28    1.84    7.55 v _12216_/X (sky130_fd_sc_hd__or3_1)
+                                         _03854_ (net)
+                  0.28    0.00    7.55 v _08996_/C (sky130_fd_sc_hd__nor3_2)
+     2    0.01    0.54    0.63    8.18 ^ _08996_/Y (sky130_fd_sc_hd__nor3_2)
+                                         _03861_ (net)
+                  0.54    0.00    8.19 ^ _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+     3    0.02    0.43    0.41    8.60 v _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+                                         _03866_ (net)
+                  0.43    0.00    8.60 v place3021/A (sky130_fd_sc_hd__buf_4)
+     4    0.02    0.11    0.76    9.36 v place3021/X (sky130_fd_sc_hd__buf_4)
+                                         net3016 (net)
+                  0.11    0.00    9.36 v _09773_/S (sky130_fd_sc_hd__mux2i_2)
+     4    0.01    0.77    0.86   10.22 ^ _09773_/Y (sky130_fd_sc_hd__mux2i_2)
+                                         _03868_ (net)
+                  0.77    0.00   10.22 ^ place3011/A (sky130_fd_sc_hd__buf_4)
+    31    0.08    0.88    1.22   11.44 ^ place3011/X (sky130_fd_sc_hd__buf_4)
+                                         net3006 (net)
+                  0.88    0.01   11.46 ^ _12105_/A2 (sky130_fd_sc_hd__o21ai_0)
+     1    0.00    0.14    0.54   11.99 v _12105_/Y (sky130_fd_sc_hd__o21ai_0)
+                                         _03889_ (net)
+                  0.14    0.00   11.99 v _12439_/A2 (sky130_fd_sc_hd__o22ai_1)
+     1    0.00    0.54    0.65   12.65 ^ _12439_/Y (sky130_fd_sc_hd__o22ai_1)
+                                         _03892_ (net)
+                  0.54    0.00   12.65 ^ _12661_/B1 (sky130_fd_sc_hd__a22oi_1)
+     2    0.01    0.27    0.50   13.15 v _12661_/Y (sky130_fd_sc_hd__a22oi_1)
+                                         _03894_ (net)
+                  0.27    0.00   13.15 v _12883_/A2 (sky130_fd_sc_hd__o21ai_4)
+     5    0.02    0.77    0.92   14.06 ^ _12883_/Y (sky130_fd_sc_hd__o21ai_4)
+                                         _03896_ (net)
+                  0.77    0.00   14.07 ^ _15750_/A (sky130_fd_sc_hd__nand2_1)
+     2    0.01    0.25    0.57   14.63 v _15750_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _04554_ (net)
+                  0.25    0.00   14.63 v place2772/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.07    0.58   15.21 v place2772/X (sky130_fd_sc_hd__buf_4)
+                                         net2767 (net)
+                  0.07    0.00   15.21 v _15773_/B1 (sky130_fd_sc_hd__o22ai_1)
+     2    0.01    1.34    1.16   16.37 ^ _15773_/Y (sky130_fd_sc_hd__o22ai_1)
+                                         _04556_ (net)
+                  1.34    0.00   16.37 ^ _17810_/A (sky130_fd_sc_hd__xnor2_2)
+     1    0.01    0.55    0.91   17.29 ^ _17810_/Y (sky130_fd_sc_hd__xnor2_2)
+                                         _04832_ (net)
+                  0.55    0.00   17.29 ^ _17811_/B (sky130_fd_sc_hd__xor2_2)
+     2    0.01    0.69    0.95   18.24 ^ _17811_/X (sky130_fd_sc_hd__xor2_2)
+                                         _04833_ (net)
+                  0.69    0.00   18.24 ^ _08898_/A (sky130_fd_sc_hd__xor2_2)
+     2    0.01    0.37    0.71   18.94 ^ _08898_/X (sky130_fd_sc_hd__xor2_2)
+                                         _04846_ (net)
+                  0.37    0.00   18.94 ^ _08899_/B (sky130_fd_sc_hd__nor2_1)
+     2    0.00    0.13    0.24   19.18 v _08899_/Y (sky130_fd_sc_hd__nor2_1)
+                                         _04847_ (net)
+                  0.13    0.00   19.18 v _08902_/C (sky130_fd_sc_hd__or3_1)
+     1    0.01    0.27    1.79   20.98 v _08902_/X (sky130_fd_sc_hd__or3_1)
+                                         _04850_ (net)
+                  0.27    0.00   20.98 v _08903_/B (sky130_fd_sc_hd__nand2_4)
+     2    0.01    0.21    0.38   21.36 ^ _08903_/Y (sky130_fd_sc_hd__nand2_4)
+                                         _04851_ (net)
+                  0.21    0.00   21.36 ^ _08915_/B (sky130_fd_sc_hd__xnor2_2)
+     2    0.01    0.53    0.40   21.76 ^ _08915_/Y (sky130_fd_sc_hd__xnor2_2)
+                                         _04862_ (net)
+                  0.53    0.00   21.76 ^ _08950_/A (sky130_fd_sc_hd__xor2_1)
+     2    0.01    0.56    0.77   22.53 ^ _08950_/X (sky130_fd_sc_hd__xor2_1)
+                                         _04894_ (net)
+                  0.56    0.00   22.53 ^ _08951_/C (sky130_fd_sc_hd__nor3_1)
+     2    0.00    0.11    0.33   22.86 v _08951_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _04895_ (net)
+                  0.11    0.00   22.86 v _08991_/B (sky130_fd_sc_hd__or3_1)
+     1    0.01    0.28    1.91   24.77 v _08991_/X (sky130_fd_sc_hd__or3_1)
+                                         _04931_ (net)
+                  0.28    0.00   24.77 v _08992_/B (sky130_fd_sc_hd__nand2_4)
+     2    0.01    0.19    0.37   25.15 ^ _08992_/Y (sky130_fd_sc_hd__nand2_4)
+                                         _04932_ (net)
+                  0.19    0.00   25.15 ^ _09084_/B (sky130_fd_sc_hd__xor2_2)
+     2    0.01    0.38    0.55   25.69 ^ _09084_/X (sky130_fd_sc_hd__xor2_2)
+                                         _05015_ (net)
+                  0.38    0.00   25.69 ^ _09086_/A (sky130_fd_sc_hd__and2_1)
+     2    0.01    0.24    0.56   26.25 ^ _09086_/X (sky130_fd_sc_hd__and2_1)
+                                         _05016_ (net)
+                  0.24    0.00   26.25 ^ _09088_/A2 (sky130_fd_sc_hd__o21a_2)
+     2    0.01    0.20    0.47   26.72 ^ _09088_/X (sky130_fd_sc_hd__o21a_2)
+                                         _05018_ (net)
+                  0.20    0.00   26.72 ^ _09090_/A2 (sky130_fd_sc_hd__o21a_4)
+     2    0.02    0.26    0.51   27.23 ^ _09090_/X (sky130_fd_sc_hd__o21a_4)
+                                         _05020_ (net)
+                  0.26    0.00   27.23 ^ _09091_/B (sky130_fd_sc_hd__nor2_8)
+     2    0.01    0.13    0.15   27.38 v _09091_/Y (sky130_fd_sc_hd__nor2_8)
+                                         _05021_ (net)
+                  0.13    0.00   27.38 v _09092_/C (sky130_fd_sc_hd__maj3_4)
+     1    0.01    0.26    1.72   29.10 v _09092_/X (sky130_fd_sc_hd__maj3_4)
+                                         _05022_ (net)
+                  0.26    0.00   29.10 v _09164_/A (sky130_fd_sc_hd__xnor2_4)
+     1    0.01    0.47    0.74   29.84 ^ _09164_/Y (sky130_fd_sc_hd__xnor2_4)
+                                         _05086_ (net)
+                  0.47    0.00   29.84 ^ _09165_/B (sky130_fd_sc_hd__nor2_4)
+     1    0.02    0.21    0.28   30.12 v _09165_/Y (sky130_fd_sc_hd__nor2_4)
+                                         _05087_ (net)
+                  0.21    0.00   30.12 v _09166_/B (sky130_fd_sc_hd__nor2_8)
+     2    0.01    0.30    0.43   30.55 ^ _09166_/Y (sky130_fd_sc_hd__nor2_8)
+                                         _05088_ (net)
+                  0.30    0.00   30.55 ^ _09293_/A (sky130_fd_sc_hd__nand4_4)
+     2    0.01    0.19    0.29   30.84 v _09293_/Y (sky130_fd_sc_hd__nand4_4)
+                                         _05199_ (net)
+                  0.19    0.00   30.84 v place1733/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.07    0.55   31.38 v place1733/X (sky130_fd_sc_hd__buf_4)
+                                         net1733 (net)
+                  0.07    0.00   31.39 v _09295_/A2 (sky130_fd_sc_hd__a21oi_2)
+     2    0.01    0.65    0.74   32.13 ^ _09295_/Y (sky130_fd_sc_hd__a21oi_2)
+                                         _05201_ (net)
+                  0.65    0.00   32.13 ^ _09794_/B (sky130_fd_sc_hd__nor2_4)
+     1    0.01    0.10    0.30   32.43 v _09794_/Y (sky130_fd_sc_hd__nor2_4)
+                                         _05396_ (net)
+                  0.10    0.00   32.43 v place1729/A (sky130_fd_sc_hd__buf_12)
+    10    0.03    0.09    0.49   32.93 v place1729/X (sky130_fd_sc_hd__buf_12)
+                                         net1729 (net)
+                  0.09    0.00   32.93 v _09859_/A (sky130_fd_sc_hd__nor2_1)
+     1    0.00    0.27    0.35   33.28 ^ _09859_/Y (sky130_fd_sc_hd__nor2_1)
+                                         _05449_ (net)
+                  0.27    0.00   33.28 ^ _09860_/B1 (sky130_fd_sc_hd__a21oi_1)
+     1    0.00    0.09    0.18   33.45 v _09860_/Y (sky130_fd_sc_hd__a21oi_1)
+                                         _05450_ (net)
+                  0.09    0.00   33.45 v _09861_/B2 (sky130_fd_sc_hd__a221oi_1)
+     1    0.00    0.83    1.06   34.52 ^ _09861_/Y (sky130_fd_sc_hd__a221oi_1)
+                                         _05451_ (net)
+                  0.83    0.00   34.52 ^ _09863_/B2 (sky130_fd_sc_hd__a221oi_1)
+     1    0.00    0.14    0.50   35.01 v _09863_/Y (sky130_fd_sc_hd__a221oi_1)
+                                         _00288_ (net)
+                  0.14    0.00   35.01 v debug_pc[7]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
+                                 35.01   data arrival time
+
+                         20.00   20.00   clock clk (rise edge)
+                          0.00   20.00   clock source latency
+     1    0.06    0.00    0.00   20.00 ^ clk (in)
+                                         clk (net)
+                  0.03    0.01   20.01 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.13    0.31   20.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_clk (net)
+                  0.13    0.00   20.32 ^ clkbuf_1_1_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.17    0.40   20.73 ^ clkbuf_1_1_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_1_1_0_clk (net)
+                  0.17    0.00   20.73 ^ clkbuf_2_3_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.02    0.12    0.38   21.11 ^ clkbuf_2_3_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_0_clk (net)
+                  0.12    0.00   21.12 ^ clkbuf_2_3_1_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.15    0.39   21.51 ^ clkbuf_2_3_1_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_1_clk (net)
+                  0.15    0.00   21.51 ^ clkbuf_3_6_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.15    0.40   21.91 ^ clkbuf_3_6_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_3_6_0_clk (net)
+                  0.15    0.00   21.91 ^ clkbuf_4_13__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    10    0.11    0.43    0.62   22.53 ^ clkbuf_4_13__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_4_13__leaf_clk (net)
+                  0.43    0.01   22.53 ^ clkbuf_leaf_85_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    18    0.07    0.29    0.67   23.20 ^ clkbuf_leaf_85_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_leaf_85_clk (net)
+                  0.29    0.00   23.21 ^ debug_pc[7]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                          0.00   23.21   clock reconvergence pessimism
+                         -0.74   22.47   library setup time
+                                 22.47   data required time
+-----------------------------------------------------------------------------
+                                 22.47   data required time
+                                -35.01   data arrival time
+-----------------------------------------------------------------------------
+                                -12.54   slack (VIOLATED)
+
+
+worst slack max -12.54
+tns max -43472.60
+
+============================================================
+== Hold timing
+== report: reports/timing/hold.rpt
+== report: reports/timing/hold.topN.rpt
+== report: reports/timing/hold.failing.rpt
+== report: reports/timing/hold.endpoints.rpt
+== report: reports/timing/worst_slack.hold.rpt
+== report: reports/timing/total_negative_slack.hold.rpt
+== report: reports/timing/hold.histogram.rpt
+== report: reports/timing/scenarios/fast/hold.fast.rpt
+== report: reports/timing/scenarios/fast/hold.fast.topN.rpt
+== report: reports/timing/scenarios/fast/hold.fast.failing.rpt
+== report: reports/timing/scenarios/fast/hold.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.hold.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.hold.fast.rpt
+== report: reports/timing/scenarios/slow/hold.slow.rpt
+== report: reports/timing/scenarios/slow/hold.slow.topN.rpt
+== report: reports/timing/scenarios/slow/hold.slow.failing.rpt
+== report: reports/timing/scenarios/slow/hold.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.hold.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.hold.slow.rpt
+== report: reports/timing/scenarios/typical/hold.typical.rpt
+== report: reports/timing/scenarios/typical/hold.typical.topN.rpt
+== report: reports/timing/scenarios/typical/hold.typical.failing.rpt
+== report: reports/timing/scenarios/typical/hold.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.hold.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.hold.typical.rpt
+============================================================
+Startpoint: load_rd[1]$_SDFFE_PP0P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: load_rd[1]$_SDFFE_PP0P_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+Corner: fast
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.06    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.03    0.01    0.01 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.03    0.09    0.10 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.10 ^ clkbuf_1_1_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.10    0.20 ^ clkbuf_1_1_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_1_1_0_clk (net)
+                  0.04    0.01    0.20 ^ clkbuf_2_3_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.02    0.03    0.09    0.29 ^ clkbuf_2_3_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_0_clk (net)
+                  0.03    0.00    0.30 ^ clkbuf_2_3_1_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.10    0.39 ^ clkbuf_2_3_1_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_1_clk (net)
+                  0.04    0.00    0.39 ^ clkbuf_3_6_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.10    0.49 ^ clkbuf_3_6_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_3_6_0_clk (net)
+                  0.04    0.00    0.49 ^ clkbuf_4_13__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    10    0.12    0.10    0.14    0.63 ^ clkbuf_4_13__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_4_13__leaf_clk (net)
+                  0.10    0.01    0.64 ^ clkbuf_leaf_85_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    18    0.08    0.07    0.14    0.78 ^ clkbuf_leaf_85_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_leaf_85_clk (net)
+                  0.07    0.01    0.78 ^ load_rd[1]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.01    0.05    0.21    1.00 ^ load_rd[1]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                         load_rd[1] (net)
+                  0.05    0.00    1.00 ^ _09912_/A0 (sky130_fd_sc_hd__mux2i_1)
+     1    0.00    0.04    0.04    1.03 v _09912_/Y (sky130_fd_sc_hd__mux2i_1)
+                                         _05487_ (net)
+                  0.04    0.00    1.03 v _09913_/B (sky130_fd_sc_hd__nor2_1)
+     1    0.00    0.04    0.04    1.08 ^ _09913_/Y (sky130_fd_sc_hd__nor2_1)
+                                         _00279_ (net)
+                  0.04    0.00    1.08 ^ load_rd[1]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
+                                  1.08   data arrival time
+
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.06    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.03    0.01    0.01 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.03    0.09    0.10 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_clk (net)
+                  0.03    0.00    0.10 ^ clkbuf_1_1_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.10    0.20 ^ clkbuf_1_1_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_1_1_0_clk (net)
+                  0.04    0.01    0.20 ^ clkbuf_2_3_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.02    0.03    0.09    0.29 ^ clkbuf_2_3_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_0_clk (net)
+                  0.03    0.00    0.30 ^ clkbuf_2_3_1_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.10    0.39 ^ clkbuf_2_3_1_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_1_clk (net)
+                  0.04    0.00    0.39 ^ clkbuf_3_6_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.10    0.49 ^ clkbuf_3_6_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_3_6_0_clk (net)
+                  0.04    0.00    0.49 ^ clkbuf_4_13__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    10    0.12    0.10    0.14    0.63 ^ clkbuf_4_13__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_4_13__leaf_clk (net)
+                  0.10    0.01    0.64 ^ clkbuf_leaf_85_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    18    0.08    0.07    0.14    0.78 ^ clkbuf_leaf_85_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_leaf_85_clk (net)
+                  0.07    0.01    0.78 ^ load_rd[1]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                          0.00    0.78   clock reconvergence pessimism
+                         -0.02    0.76   library hold time
+                                  0.76   data required time
+-----------------------------------------------------------------------------
+                                  0.76   data required time
+                                 -1.08   data arrival time
+-----------------------------------------------------------------------------
+                                  0.31   slack (MET)
+
+
+worst slack min 0.31
+tns min 0.00
+
+============================================================
+== Unconstrained paths
+== report: reports/timing/unconstrained.rpt
+== report: reports/timing/unconstrained.topN.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+============================================================
+Startpoint: debug_pc[11]$_SDFFE_PP0P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: debug_register_data[14] (output port)
+Path Group: unconstrained
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+     1    0.06    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.03    0.01    0.01 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.13    0.31    0.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_clk (net)
+                  0.13    0.00    0.32 ^ clkbuf_1_1_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.17    0.40    0.73 ^ clkbuf_1_1_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_1_1_0_clk (net)
+                  0.17    0.00    0.73 ^ clkbuf_2_3_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.02    0.12    0.38    1.11 ^ clkbuf_2_3_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_0_clk (net)
+                  0.12    0.00    1.12 ^ clkbuf_2_3_1_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.15    0.39    1.51 ^ clkbuf_2_3_1_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_3_1_clk (net)
+                  0.15    0.00    1.51 ^ clkbuf_3_6_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.15    0.40    1.91 ^ clkbuf_3_6_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_3_6_0_clk (net)
+                  0.15    0.00    1.91 ^ clkbuf_4_13__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    10    0.11    0.43    0.62    2.53 ^ clkbuf_4_13__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_4_13__leaf_clk (net)
+                  0.43    0.01    2.53 ^ clkbuf_leaf_84_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    13    0.06    0.27    0.65    3.18 ^ clkbuf_leaf_84_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_leaf_84_clk (net)
+                  0.27    0.00    3.18 ^ debug_pc[11]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     2    0.01    0.12    1.14    4.32 v debug_pc[11]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                         net1725 (net)
+                  0.12    0.00    4.32 v _08883_/A (sky130_fd_sc_hd__nor3_4)
+     2    0.01    0.67    0.89    5.22 ^ _08883_/Y (sky130_fd_sc_hd__nor3_4)
+                                         _03850_ (net)
+                  0.67    0.00    5.22 ^ _11105_/B (sky130_fd_sc_hd__nand3_2)
+     2    0.01    0.21    0.50    5.72 v _11105_/Y (sky130_fd_sc_hd__nand3_2)
+                                         _03853_ (net)
+                  0.21    0.00    5.72 v _12216_/C (sky130_fd_sc_hd__or3_1)
+     2    0.01    0.28    1.84    7.55 v _12216_/X (sky130_fd_sc_hd__or3_1)
+                                         _03854_ (net)
+                  0.28    0.00    7.55 v _08996_/C (sky130_fd_sc_hd__nor3_2)
+     2    0.01    0.54    0.63    8.18 ^ _08996_/Y (sky130_fd_sc_hd__nor3_2)
+                                         _03861_ (net)
+                  0.54    0.00    8.19 ^ _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+     3    0.02    0.43    0.41    8.60 v _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+                                         _03866_ (net)
+                  0.43    0.00    8.60 v place3021/A (sky130_fd_sc_hd__buf_4)
+     4    0.02    0.11    0.76    9.36 v place3021/X (sky130_fd_sc_hd__buf_4)
+                                         net3016 (net)
+                  0.11    0.00    9.36 v _09773_/S (sky130_fd_sc_hd__mux2i_2)
+     4    0.01    0.77    0.86   10.22 ^ _09773_/Y (sky130_fd_sc_hd__mux2i_2)
+                                         _03868_ (net)
+                  0.77    0.00   10.22 ^ place3011/A (sky130_fd_sc_hd__buf_4)
+    31    0.08    0.88    1.22   11.44 ^ place3011/X (sky130_fd_sc_hd__buf_4)
+                                         net3006 (net)
+                  0.88    0.01   11.46 ^ _12105_/A2 (sky130_fd_sc_hd__o21ai_0)
+     1    0.00    0.14    0.54   11.99 v _12105_/Y (sky130_fd_sc_hd__o21ai_0)
+                                         _03889_ (net)
+                  0.14    0.00   11.99 v _12439_/A2 (sky130_fd_sc_hd__o22ai_1)
+     1    0.00    0.54    0.65   12.65 ^ _12439_/Y (sky130_fd_sc_hd__o22ai_1)
+                                         _03892_ (net)
+                  0.54    0.00   12.65 ^ _12661_/B1 (sky130_fd_sc_hd__a22oi_1)
+     2    0.01    0.27    0.50   13.15 v _12661_/Y (sky130_fd_sc_hd__a22oi_1)
+                                         _03894_ (net)
+                  0.27    0.00   13.15 v _12883_/A2 (sky130_fd_sc_hd__o21ai_4)
+     5    0.02    0.77    0.92   14.06 ^ _12883_/Y (sky130_fd_sc_hd__o21ai_4)
+                                         _03896_ (net)
+                  0.77    0.00   14.07 ^ _15750_/A (sky130_fd_sc_hd__nand2_1)
+     2    0.01    0.25    0.57   14.63 v _15750_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _04554_ (net)
+                  0.25    0.00   14.63 v place2772/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.07    0.58   15.21 v place2772/X (sky130_fd_sc_hd__buf_4)
+                                         net2767 (net)
+                  0.07    0.00   15.21 v _15773_/B1 (sky130_fd_sc_hd__o22ai_1)
+     2    0.01    1.34    1.16   16.37 ^ _15773_/Y (sky130_fd_sc_hd__o22ai_1)
+                                         _04556_ (net)
+                  1.34    0.00   16.37 ^ _17810_/A (sky130_fd_sc_hd__xnor2_2)
+     1    0.01    0.55    0.91   17.29 ^ _17810_/Y (sky130_fd_sc_hd__xnor2_2)
+                                         _04832_ (net)
+                  0.55    0.00   17.29 ^ _17811_/B (sky130_fd_sc_hd__xor2_2)
+     2    0.01    0.69    0.95   18.24 ^ _17811_/X (sky130_fd_sc_hd__xor2_2)
+                                         _04833_ (net)
+                  0.69    0.00   18.24 ^ _08898_/A (sky130_fd_sc_hd__xor2_2)
+     2    0.01    0.37    0.71   18.94 ^ _08898_/X (sky130_fd_sc_hd__xor2_2)
+                                         _04846_ (net)
+                  0.37    0.00   18.94 ^ place2417/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.09    0.43   19.37 ^ place2417/X (sky130_fd_sc_hd__buf_4)
+                                         net2413 (net)
+                  0.09    0.00   19.37 ^ _08943_/B (sky130_fd_sc_hd__xor2_1)
+     2    0.01    1.05    1.00   20.37 ^ _08943_/X (sky130_fd_sc_hd__xor2_1)
+                                         _04887_ (net)
+                  1.05    0.00   20.37 ^ _08984_/B (sky130_fd_sc_hd__xor2_2)
+     1    0.02    0.79    1.21   21.58 ^ _08984_/X (sky130_fd_sc_hd__xor2_2)
+                                         _04925_ (net)
+                  0.79    0.01   21.59 ^ _08986_/B (sky130_fd_sc_hd__xnor2_4)
+     2    0.02    0.76    0.74   22.34 ^ _08986_/Y (sky130_fd_sc_hd__xnor2_4)
+                                         _04926_ (net)
+                  0.76    0.00   22.34 ^ _08994_/B (sky130_fd_sc_hd__xor2_4)
+     3    0.03    0.81    1.14   23.48 ^ _08994_/X (sky130_fd_sc_hd__xor2_4)
+                                         _04934_ (net)
+                  0.81    0.00   23.48 ^ _09029_/C (sky130_fd_sc_hd__nand3_2)
+     2    0.01    0.16    0.53   24.01 v _09029_/Y (sky130_fd_sc_hd__nand3_2)
+                                         _04965_ (net)
+                  0.16    0.00   24.01 v _09081_/A (sky130_fd_sc_hd__xnor2_1)
+     2    0.01    0.89    0.96   24.97 ^ _09081_/Y (sky130_fd_sc_hd__xnor2_1)
+                                         _05012_ (net)
+                  0.89    0.00   24.97 ^ _09082_/B1 (sky130_fd_sc_hd__a21o_4)
+     2    0.01    0.15    0.65   25.62 ^ _09082_/X (sky130_fd_sc_hd__a21o_4)
+                                         _05013_ (net)
+                  0.15    0.00   25.62 ^ _09083_/B1 (sky130_fd_sc_hd__o21ai_4)
+     2    0.01    0.07    0.15   25.77 v _09083_/Y (sky130_fd_sc_hd__o21ai_4)
+                                         _05014_ (net)
+                  0.07    0.00   25.77 v _09086_/B (sky130_fd_sc_hd__and2_1)
+     2    0.00    0.11    0.62   26.39 v _09086_/X (sky130_fd_sc_hd__and2_1)
+                                         _05016_ (net)
+                  0.11    0.00   26.39 v _09088_/A2 (sky130_fd_sc_hd__o21a_2)
+     2    0.01    0.13    0.92   27.31 v _09088_/X (sky130_fd_sc_hd__o21a_2)
+                                         _05018_ (net)
+                  0.13    0.00   27.31 v _09090_/A2 (sky130_fd_sc_hd__o21a_4)
+     2    0.02    0.14    0.98   28.29 v _09090_/X (sky130_fd_sc_hd__o21a_4)
+                                         _05020_ (net)
+                  0.14    0.00   28.29 v _09091_/B (sky130_fd_sc_hd__nor2_8)
+     2    0.01    0.26    0.36   28.65 ^ _09091_/Y (sky130_fd_sc_hd__nor2_8)
+                                         _05021_ (net)
+                  0.26    0.00   28.65 ^ place1743/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.09    0.37   29.02 ^ place1743/X (sky130_fd_sc_hd__buf_4)
+                                         net1743 (net)
+                  0.09    0.00   29.02 ^ _09168_/A (sky130_fd_sc_hd__xnor2_1)
+     1    0.01    1.13    0.51   29.52 ^ _09168_/Y (sky130_fd_sc_hd__xnor2_1)
+                                         _05090_ (net)
+                  1.13    0.00   29.52 ^ _09177_/A2 (sky130_fd_sc_hd__a21oi_2)
+     2    0.01    0.17    0.64   30.17 v _09177_/Y (sky130_fd_sc_hd__a21oi_2)
+                                         _05098_ (net)
+                  0.17    0.00   30.17 v place1736/A (sky130_fd_sc_hd__buf_4)
+     2    0.01    0.10    0.58   30.75 v place1736/X (sky130_fd_sc_hd__buf_4)
+                                         net1736 (net)
+                  0.10    0.00   30.75 v _09968_/A2 (sky130_fd_sc_hd__o21ai_0)
+     9    0.02    3.00    2.50   33.25 ^ _09968_/Y (sky130_fd_sc_hd__o21ai_0)
+                                         net338 (net)
+                  3.00    0.00   33.25 ^ place1734/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.10    1.56   34.81 ^ place1734/X (sky130_fd_sc_hd__buf_4)
+                                         net1734 (net)
+                  0.10    0.00   34.81 ^ place338/A (sky130_fd_sc_hd__buf_4)
+     1    0.00    0.05    0.24   35.05 ^ place338/X (sky130_fd_sc_hd__buf_4)
+                                         debug_register_data[14] (net)
+                  0.05    0.00   35.05 ^ debug_register_data[14] (out)
+                                 35.05   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+============================================================
+== Clock skew
+== report: reports/clocks/skew.setup.rpt
+== report: reports/clocks/skew.hold.rpt
+============================================================
+Clock clk
+ 3.2244 source latency rf0/registers[5][5]$_DFFE_PP_/CLK ^
+-3.0529 target latency data_memory/mem[192][0]$_DFFE_PP_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.1714 setup skew
+
+Clock clk
+ 3.2244 source latency rf0/registers[5][5]$_DFFE_PP_/CLK ^
+-3.0529 target latency data_memory/mem[192][0]$_DFFE_PP_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.1714 hold skew
+
+
+============================================================
+== DRV violators
+== report: reports/checks/drv_violators.rpt
+============================================================
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+data_memory/mem[242][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[243][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[251][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[241][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[248][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[249][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[240][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[250][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[255][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[252][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[254][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[253][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[245][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[247][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[246][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[244][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+place2876/A                             1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[183][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[180][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[187][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[185][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[186][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[177][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[184][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[176][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[178][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[179][15]$_DFFE_PP_/D    1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[52][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[54][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[60][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[62][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[63][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[55][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[58][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[48][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[51][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[50][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[49][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[56][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[57][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[59][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+place2875/A                             1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[19][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[26][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[27][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[18][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[53][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+data_memory/mem[61][15]$_DFFE_PP_/D     1.50    1.97   -0.47 (VIOLATED)
+place2877/X                             1.51    1.97   -0.47 (VIOLATED)
+data_memory/mem[86][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[94][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[95][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[93][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[92][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[84][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[85][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[87][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[90][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[91][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[82][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[81][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[83][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[80][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[88][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[89][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[125][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[117][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[116][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[118][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[124][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[119][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[127][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[126][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[113][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[112][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[120][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[121][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[122][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[123][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[114][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[115][8]$_DFFE_PP_/D     1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[46][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[47][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[44][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[39][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[45][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[36][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[38][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[37][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[33][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[43][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[32][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[42][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[40][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[35][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[41][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[34][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[12][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+data_memory/mem[13][8]$_DFFE_PP_/D      1.50    1.77   -0.27 (VIOLATED)
+place2883/X                             1.51    1.77   -0.26 (VIOLATED)
+data_memory/mem[37][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[46][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[38][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[39][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[47][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[36][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[44][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[45][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[61][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[53][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[60][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[62][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[63][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[55][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[52][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[54][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[48][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[50][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[49][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[51][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[56][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[59][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[57][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[58][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[40][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[33][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[4][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[12][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[5][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[13][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[35][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[32][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[34][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[42][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[41][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[43][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[14][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[7][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[6][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[15][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+place2899/A                             1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[8][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[9][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[3][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[1][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[0][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[11][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[2][6]$_DFFE_PP_/D       1.50    1.71   -0.21 (VIOLATED)
+data_memory/mem[10][6]$_DFFE_PP_/D      1.50    1.71   -0.21 (VIOLATED)
+place2897/A                             1.50    1.71   -0.21 (VIOLATED)
+place2900/X                             1.51    1.71   -0.21 (VIOLATED)
+place2911/A                             1.50    1.68   -0.18 (VIOLATED)
+place2909/A                             1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[24][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[19][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[30][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[31][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[18][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[26][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[27][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[11][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[10][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[2][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[3][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[9][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[0][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[1][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[8][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+place2906/A                             1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[12][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[13][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[15][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[14][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[6][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[7][10]$_DFFE_PP_/D      1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[59][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[57][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[58][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[56][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[61][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[60][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[50][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[53][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[55][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[52][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[48][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[51][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[54][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[63][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[62][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[49][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[116][10]$_DFFE_PP_/D    1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[126][10]$_DFFE_PP_/D    1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[127][10]$_DFFE_PP_/D    1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[20][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[21][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[22][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[23][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[28][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+data_memory/mem[29][10]$_DFFE_PP_/D     1.50    1.68   -0.18 (VIOLATED)
+place2908/A                             1.50    1.68   -0.18 (VIOLATED)
+place2912/X                             1.51    1.68   -0.17 (VIOLATED)
+data_memory/mem[136][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[128][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[129][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[137][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[131][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[130][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[138][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[139][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[135][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[133][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[132][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[142][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[143][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[141][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[140][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[134][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[99][12]$_DFFE_PP_/D     1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[106][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[107][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[98][12]$_DFFE_PP_/D     1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[96][12]$_DFFE_PP_/D     1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[97][12]$_DFFE_PP_/D     1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[105][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[104][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[163][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[161][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[168][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[162][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[160][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+place2913/A                             1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[166][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[173][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[167][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[172][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[165][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[164][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[175][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[101][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[174][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[100][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[110][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[111][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[103][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[108][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[102][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[109][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[169][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[170][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+data_memory/mem[171][12]$_DFFE_PP_/D    1.50    1.65   -0.15 (VIOLATED)
+place2914/X                             1.51    1.65   -0.15 (VIOLATED)
+data_memory/mem[54][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[62][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[55][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[53][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[63][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[52][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[61][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[60][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[47][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[44][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[46][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[45][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[38][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[39][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[37][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[36][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[34][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[35][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[40][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[33][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[32][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[41][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+place2923/A                             1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[2][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[11][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[10][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[14][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[7][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[6][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[3][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[15][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[4][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[5][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[13][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[12][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[1][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[0][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[9][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[8][7]$_DFFE_PP_/D       1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[21][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[28][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[20][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+data_memory/mem[29][7]$_DFFE_PP_/D      1.50    1.57   -0.07 (VIOLATED)
+place2924/X                             1.51    1.57   -0.06 (VIOLATED)
+data_memory/mem[181][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[188][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[189][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[180][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[182][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[183][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[190][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[191][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[186][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[187][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[184][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[185][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+place2866/A                             1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[176][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+place2867/A                             1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[179][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[178][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[242][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[243][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[241][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[240][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[248][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[250][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[249][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[251][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[18][14]$_DFFE_PP_/D     1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[19][14]$_DFFE_PP_/D     1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[255][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[254][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[252][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+place2870/A                             1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[253][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[245][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[246][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[244][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+data_memory/mem[247][14]$_DFFE_PP_/D    1.50    1.56   -0.06 (VIOLATED)
+_09991_/Y                               1.49    1.55   -0.05 (VIOLATED)
+place2871/X                             1.51    1.56   -0.05 (VIOLATED)
+data_memory/mem[144][7]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][6]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][5]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][8]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][3]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][13]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][0]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][2]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][4]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][9]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][15]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][11]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][14]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][10]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][12]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+data_memory/mem[144][1]$_DFFE_PP_/DE    1.50    1.55   -0.05 (VIOLATED)
+_09481_/Y                               1.49    1.50   -0.01 (VIOLATED)
+_09766_/Y                               1.49    1.50   -0.01 (VIOLATED)
+data_memory/mem[85][14]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][0]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][2]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][8]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][7]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][11]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][6]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][3]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][9]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][1]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][5]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][12]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][13]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][10]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][4]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[85][15]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][6]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][8]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][7]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][4]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][9]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][1]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][11]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][14]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][0]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][2]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][5]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][15]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][10]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][12]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][13]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[162][3]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+place2877/X                             0.13    0.17   -0.04 (VIOLATED)
+
+place2883/X                             0.13    0.15   -0.02 (VIOLATED)
+
+place2900/X                             0.13    0.15   -0.02 (VIOLATED)
+
+place2912/X                             0.13    0.15   -0.02 (VIOLATED)
+
+place2914/X                             0.13    0.14   -0.01 (VIOLATED)
+
+place2924/X                             0.13    0.14   -0.01 (VIOLATED)
+
+place2871/X                             0.13    0.14   -0.01 (VIOLATED)
+
+_09991_/Y                               0.09    0.09   -0.00 (VIOLATED)
+
+_09481_/Y                               0.09    0.09   -0.00 (VIOLATED)
+
+_09766_/Y                               0.09    0.09   -0.00 (VIOLATED)
+
+_09759_/Y                               0.09    0.09   -0.00 (VIOLATED)
+
+
+============================================================
+== Floating nets
+== report: reports/checks/floating_nets.rpt
+============================================================
+
+============================================================
+== Overdriven nets
+== report: reports/checks/overdriven_nets.rpt
+== report: reports/checks/overdriven_nets_with_parallel.rpt
+============================================================
+
+============================================================
+== Fmax
+== report: reports/clocks/fmax.rpt
+============================================================
+clk fmax = 30.73 MHz (registers: 4261)
+
+============================================================
+== Clock properties
+== report: reports/clocks/clocks.rpt
+============================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      20.00        0.00     10.00
+
+============================================================
+== Logic depth
+== report: reports/design/logic_depth.rpt
+== report: reports/design/logic_depth.histogram.rpt
+== report: reports/design/logic_depth.histogram.comboonly.rpt
+============================================================
+[ 0,  3): ** (138)
+[ 3,  6): * (1)
+[ 6,  9): * (100)
+[ 9, 12): * (16)
+[12, 15): **************** (1154)
+[15, 18): ****************************** (2130)
+[18, 21): *********** (812)
+[21, 24): * (24)
+[24, 27): * (8)
+[27, 30): * (24)
+[30, 33): * (32)
+[33, 36): ************************************************** (3604)
+[36, 39): ******* (539)
+[39, 42): * (9)
+[42, 45): * (7)
+[45, 48): * (9)
+[48, 51):  (0)
+[51, 54):  (0)
+[54, 57):  (0)
+[57, 60]:  (0)
+
+============================================================
+== Power
+============================================================
+Power for scene: typical
+report: reports/power/typical.rpt
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             9.96e-03   8.96e-06   3.97e-08   9.97e-03  60.5%
+Combinational          1.03e-03   1.68e-03   2.35e-08   2.72e-03  16.5%
+Clock                  1.72e-03   2.07e-03   2.60e-09   3.80e-03  23.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.27e-02   3.77e-03   6.58e-08   1.65e-02 100.0%
+                          77.1%      22.9%       0.0%
+report: reports/power/activity_annotation.rpt
+
+============================================================
+== Design area
+============================================================
+Design area 195920 um^2 46% utilization.
+
+============================================================
+== Design statistics
+== report: reports/design/area.rpt
+== report: reports/design/registers.rpt
+== report: reports/design/high_fanout.rpt
+============================================================
+Registers: 4261
+
+============================================================
+== Cell usage
+== report: reports/design/cell_usage.rpt
+============================================================
+Cell type report:                       Count        Area
+  Fill cell                             36808   228113.78
+  Tap cell                               5663     7085.55
+  Clock buffer                            188     4704.51
+  Timing Repair Buffer                   1403    11736.26
+  Inverter                                 51      203.95
+  Clock inverter                           51      410.39
+  Sequential cell                        4261   127582.36
+  Multi-Input combinational cell         7980    44197.39
+  Total                                 56405   424034.18
+
+Cell instance report:
+  sky130_fd_sc_hd__a2111oi_0                3       26.28
+  sky130_fd_sc_hd__a211o_1                  1        8.76
+  sky130_fd_sc_hd__a211oi_1                11       82.58
+  sky130_fd_sc_hd__a21boi_0                 1        7.51
+  sky130_fd_sc_hd__a21o_1                   5       37.54
+  sky130_fd_sc_hd__a21o_4                   1       15.01
+  sky130_fd_sc_hd__a21oi_1                553     2767.65
+  sky130_fd_sc_hd__a21oi_2                 13      113.86
+  sky130_fd_sc_hd__a21oi_4                  4       65.06
+  sky130_fd_sc_hd__a221o_1                 14      140.13
+  sky130_fd_sc_hd__a221oi_1               143     1252.45
+  sky130_fd_sc_hd__a221oi_2                 1       15.01
+  sky130_fd_sc_hd__a222oi_1                 1       10.01
+  sky130_fd_sc_hd__a22o_1                   1        8.76
+  sky130_fd_sc_hd__a22o_2                   1       10.01
+  sky130_fd_sc_hd__a22o_4                   3       52.55
+  sky130_fd_sc_hd__a22oi_1                 75      563.04
+  sky130_fd_sc_hd__a22oi_2                  1       12.51
+  sky130_fd_sc_hd__a22oi_4                  1       21.27
+  sky130_fd_sc_hd__a2bb2oi_1                1        8.76
+  sky130_fd_sc_hd__a2bb2oi_4                1       26.28
+  sky130_fd_sc_hd__a311o_1                  3       30.03
+  sky130_fd_sc_hd__a311oi_1                33      289.03
+  sky130_fd_sc_hd__a31o_1                   2       17.52
+  sky130_fd_sc_hd__a31oi_1                197     1232.43
+  sky130_fd_sc_hd__a31oi_4                  1       21.27
+  sky130_fd_sc_hd__a32o_1                  14      140.13
+  sky130_fd_sc_hd__a32oi_1                 55      481.71
+  sky130_fd_sc_hd__a41oi_1                  2       17.52
+  sky130_fd_sc_hd__and2_0                   6       37.54
+  sky130_fd_sc_hd__and2_1                  12       75.07
+  sky130_fd_sc_hd__and3_1                  21      131.38
+  sky130_fd_sc_hd__and3b_1                  1        8.76
+  sky130_fd_sc_hd__and4_1                   1        8.76
+  sky130_fd_sc_hd__and4_4                   1       11.26
+  sky130_fd_sc_hd__buf_1                   32      120.12
+  sky130_fd_sc_hd__buf_12                  97     1941.86
+  sky130_fd_sc_hd__buf_16                   2       55.05
+  sky130_fd_sc_hd__buf_2                   33      165.16
+  sky130_fd_sc_hd__buf_4                 1214     9113.74
+  sky130_fd_sc_hd__buf_6                   14      157.65
+  sky130_fd_sc_hd__buf_8                   10      150.14
+  sky130_fd_sc_hd__bufbuf_16                1       32.53
+  sky130_fd_sc_hd__clkbuf_16              188     4704.51
+  sky130_fd_sc_hd__clkinv_1                 2        7.51
+  sky130_fd_sc_hd__clkinv_16                2       60.06
+  sky130_fd_sc_hd__clkinv_2                 2       10.01
+  sky130_fd_sc_hd__clkinv_8                 3       48.80
+  sky130_fd_sc_hd__clkinvlp_2               2       10.01
+  sky130_fd_sc_hd__clkinvlp_4               2       15.01
+  sky130_fd_sc_hd__conb_1                  16       60.06
+  sky130_fd_sc_hd__dfxtp_1                 37      740.71
+  sky130_fd_sc_hd__diode_2                  3        7.51
+  sky130_fd_sc_hd__edfxtp_1              4224   126841.65
+  sky130_fd_sc_hd__fill_1                7402     9261.38
+  sky130_fd_sc_hd__fill_2                6827    17083.88
+  sky130_fd_sc_hd__fill_4                4843    24238.25
+  sky130_fd_sc_hd__fill_8               17736   177530.27
+  sky130_fd_sc_hd__inv_1                   73      274.01
+  sky130_fd_sc_hd__inv_12                   3       48.80
+  sky130_fd_sc_hd__inv_16                   3       60.06
+  sky130_fd_sc_hd__inv_2                    4       15.01
+  sky130_fd_sc_hd__inv_6                    1        8.76
+  sky130_fd_sc_hd__inv_8                    5       56.30
+  sky130_fd_sc_hd__maj3_1                  25      250.24
+  sky130_fd_sc_hd__maj3_2                   9      101.35
+  sky130_fd_sc_hd__maj3_4                   2       27.53
+  sky130_fd_sc_hd__mux2_2                   7       78.83
+  sky130_fd_sc_hd__mux2_4                   3       45.04
+  sky130_fd_sc_hd__mux2i_1                447     4474.29
+  sky130_fd_sc_hd__mux2i_2                  4       55.05
+  sky130_fd_sc_hd__mux4_2                   2       45.04
+  sky130_fd_sc_hd__nand2_1                905     3397.01
+  sky130_fd_sc_hd__nand2_2                  4       25.02
+  sky130_fd_sc_hd__nand2_4                 10      112.61
+  sky130_fd_sc_hd__nand2_8                  2       40.04
+  sky130_fd_sc_hd__nand2b_1                19      118.86
+  sky130_fd_sc_hd__nand2b_2                 1        8.76
+  sky130_fd_sc_hd__nand3_1                145      725.70
+  sky130_fd_sc_hd__nand3_2                  4       40.04
+  sky130_fd_sc_hd__nand3b_1                 3       22.52
+  sky130_fd_sc_hd__nand4_1                 51      319.06
+  sky130_fd_sc_hd__nand4_4                  1       21.27
+  sky130_fd_sc_hd__nand4b_1                 1        8.76
+  sky130_fd_sc_hd__nor2_1                2582     9691.80
+  sky130_fd_sc_hd__nor2_2                   4       25.02
+  sky130_fd_sc_hd__nor2_4                   5       56.30
+  sky130_fd_sc_hd__nor2_8                  21      420.40
+  sky130_fd_sc_hd__nor2b_1                 15       93.84
+  sky130_fd_sc_hd__nor2b_4                  2       27.53
+  sky130_fd_sc_hd__nor3_1                 312     1561.50
+  sky130_fd_sc_hd__nor3_2                   4       40.04
+  sky130_fd_sc_hd__nor3_4                   2       32.53
+  sky130_fd_sc_hd__nor3b_2                  1       12.51
+  sky130_fd_sc_hd__nor4_1                  54      337.82
+  sky130_fd_sc_hd__nor4_2                   1       12.51
+  sky130_fd_sc_hd__o2111ai_1                3       26.28
+  sky130_fd_sc_hd__o211a_1                  2       20.02
+  sky130_fd_sc_hd__o211ai_1                15      112.61
+  sky130_fd_sc_hd__o21a_1                   8       60.06
+  sky130_fd_sc_hd__o21a_2                   1        8.76
+  sky130_fd_sc_hd__o21a_4                   1       15.01
+  sky130_fd_sc_hd__o21ai_0               1230     6155.90
+  sky130_fd_sc_hd__o21ai_1                 28      140.13
+  sky130_fd_sc_hd__o21ai_2                 11       96.34
+  sky130_fd_sc_hd__o21ai_4                  7      113.86
+  sky130_fd_sc_hd__o21bai_1                 1        7.51
+  sky130_fd_sc_hd__o221ai_1               177     1550.24
+  sky130_fd_sc_hd__o22a_1                  23      201.44
+  sky130_fd_sc_hd__o22a_2                   1       10.01
+  sky130_fd_sc_hd__o22ai_1                162     1013.47
+  sky130_fd_sc_hd__o22ai_2                  2       25.02
+  sky130_fd_sc_hd__o311a_1                  1       10.01
+  sky130_fd_sc_hd__o311ai_0                22      192.68
+  sky130_fd_sc_hd__o31a_1                   1        8.76
+  sky130_fd_sc_hd__o31ai_1                  8       60.06
+  sky130_fd_sc_hd__o31ai_2                  1       12.51
+  sky130_fd_sc_hd__o32a_1                   9       90.09
+  sky130_fd_sc_hd__o32ai_1                127     1112.32
+  sky130_fd_sc_hd__o32ai_2                  1       16.27
+  sky130_fd_sc_hd__o41ai_1                  5       43.79
+  sky130_fd_sc_hd__or2_0                    3       18.77
+  sky130_fd_sc_hd__or2_1                    9       56.30
+  sky130_fd_sc_hd__or2_2                    1        6.26
+  sky130_fd_sc_hd__or2_4                    1        8.76
+  sky130_fd_sc_hd__or3_1                   17      106.35
+  sky130_fd_sc_hd__or4_1                    4       30.03
+  sky130_fd_sc_hd__tapvpwrvgnd_1         5663     7085.55
+  sky130_fd_sc_hd__xnor2_1                121     1059.77
+  sky130_fd_sc_hd__xnor2_2                 30      487.97
+  sky130_fd_sc_hd__xnor2_4                  9      247.74
+  sky130_fd_sc_hd__xor2_1                  62      543.02
+  sky130_fd_sc_hd__xor2_2                  18      292.78
+  sky130_fd_sc_hd__xor2_4                   7      192.68
+[INFO FLW-0001] Saving "snapshot" to reports/images/cpu.png
+[INFO FLW-0001] Saving "placement" to reports/images/cpu.placement.png
+[INFO FLW-0001] Saving "routing" to reports/images/cpu.routing.png
+[INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+[INFO FLW-0001] Saving "hold timing histogram" to reports/images/timing/hold.histogram.png
+[INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+[INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+[INFO FLW-0001] Saving "routing congestion heatmap" to reports/images/heatmap/routing_congestion.png
+[INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+[INFO FLW-0001] Saving "clocks" to reports/images/cpu.clocks.png
+[INFO FLW-0001] Saving "clk" clock tree for fast to reports/images/clocktree/clk.fast.png
+[INFO FLW-0001] Saving "clk" clock tree for slow to reports/images/clocktree/clk.slow.png
+[INFO FLW-0001] Saving "clk" clock tree for typical to reports/images/clocktree/clk.typical.png
+[INFO FLW-0001] Saving "clock - clk" to reports/images/clocks/cpu.clk.png
+[INFO FLW-0001] Saving "optimizer" to reports/images/cpu.optimizer.png

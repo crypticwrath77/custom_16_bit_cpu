@@ -1,0 +1,16 @@
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+debug_pc[8]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.15   67.19  -48.05 (VIOLATED)
+debug_pc[2]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.14   67.07  -47.93 (VIOLATED)
+debug_pc[11]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.15   66.99  -47.85 (VIOLATED)
+debug_pc[9]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.15   66.99  -47.85 (VIOLATED)
+debug_pc[7]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.12   66.96  -47.84 (VIOLATED)
+debug_pc[10]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.15   66.91  -47.77 (VIOLATED)
+debug_pc[1]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.14   66.83  -47.69 (VIOLATED)
+debug_pc[3]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.12   66.77  -47.65 (VIOLATED)
+debug_pc[5]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.12   66.77  -47.65 (VIOLATED)
+debug_pc[6]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   19.12   66.77  -47.65 (VIOLATED)
+

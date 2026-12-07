@@ -1,0 +1,31 @@
+Voltage domain: Core
+  Power net: VDD
+  Ground net: VSS
+Grid name: grid
+Type: Core
+Straps:
+  Type: Followpin
+    Layer: met1
+    Width: 0.4800
+    Spacing: 0.0000
+    Pitch: 5.4400
+    Offset: 0.0000
+    Snap to grid: false
+  Type: Strap
+    Layer: met4
+    Width: 1.6000
+    Spacing: 5.3000
+    Pitch: 13.8000
+    Offset: 3.4500
+    Snap to grid: false
+  Type: Strap
+    Layer: met5
+    Width: 1.6000
+    Spacing: 4.5200
+    Pitch: 12.2400
+    Offset: 3.0600
+    Snap to grid: false
+Connect:
+  Connect layers met1 -> met4
+  Connect layers met4 -> met5
+Pin layers: met5

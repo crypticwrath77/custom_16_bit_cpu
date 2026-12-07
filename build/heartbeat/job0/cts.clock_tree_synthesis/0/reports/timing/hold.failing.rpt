@@ -1,0 +1,63 @@
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[2]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[5]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[4]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[3]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[6]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[7]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[0]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[1]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: out$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+

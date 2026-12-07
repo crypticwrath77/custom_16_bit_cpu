@@ -1,0 +1,23 @@
+Cell type report:                       Count       Area
+  Tap cell                                  5       6.26
+  Clock buffer                              3      11.26
+  Timing Repair Buffer                      1      10.01
+  Inverter                                  2       7.51
+  Clock inverter                            1       3.75
+  Sequential cell                           9     225.22
+  Multi-Input combinational cell           14      86.33
+  Total                                    35     350.34
+
+Cell instance report:
+  sky130_fd_sc_hd__a21oi_1                  2      10.01
+  sky130_fd_sc_hd__and3_1                   2      12.51
+  sky130_fd_sc_hd__clkbuf_1                 3      11.26
+  sky130_fd_sc_hd__dfrtp_1                  9     225.22
+  sky130_fd_sc_hd__dlygate4sd3_1            1      10.01
+  sky130_fd_sc_hd__inv_1                    3      11.26
+  sky130_fd_sc_hd__nand2_1                  1       3.75
+  sky130_fd_sc_hd__nand3_1                  1       5.00
+  sky130_fd_sc_hd__nor2_1                   3      11.26
+  sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+  sky130_fd_sc_hd__xnor2_1                  2      17.52
+  sky130_fd_sc_hd__xor2_1                   3      26.28

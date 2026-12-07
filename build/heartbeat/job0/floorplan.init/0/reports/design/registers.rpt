@@ -1,0 +1,9 @@
+counter_reg[0]$_DFF_PN0_
+counter_reg[1]$_DFF_PN0_
+counter_reg[2]$_DFF_PN0_
+counter_reg[3]$_DFF_PN0_
+counter_reg[4]$_DFF_PN0_
+counter_reg[5]$_DFF_PN0_
+counter_reg[6]$_DFF_PN0_
+counter_reg[7]$_DFF_PN0_
+out$_DFF_PN0_

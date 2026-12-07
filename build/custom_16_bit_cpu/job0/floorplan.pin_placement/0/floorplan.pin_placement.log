@@ -1,0 +1,529 @@
+OpenROAD 26Q4-3009-gd0bead1168 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 10 thread(s).
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading ODB: inputs/cpu.odb.gz
+Creating mode: **sc_default_mode**
+Reading SDC into mode (**sc_default_mode**): inputs/cpu.sdc
+[INFO FLW-0010] Creating scene: fast
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+[INFO FLW-0010] Creating scene: slow
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+[INFO FLW-0010] Creating scene: typical
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+[INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+[INFO FLW-0001] Setting parasitic estimation for default scenes
+[INFO FLW-0001] Setting parasitic estimation for fast
+[INFO FLW-0001] Setting parasitic estimation for slow
+[INFO FLW-0001] Setting parasitic estimation for typical
+[INFO FLW-0001] Using met5 for clock parasitics estimation
+[INFO FLW-0001] Using met3 for signal parasitics estimation
+[INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+[INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+[INFO FLW-0001] Performing global placement without considering IO
+[INFO GPL-0022] Initialize gpl and calculate uniform density.
+global_placement siliconcompiler arguments: -routability_driven -timing_driven -skip_io -density 0.6 -pad_left 0 -pad_right 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  1.380  2.720 ) ( 653.660 652.800 ) um
+[INFO GPL-0016] Core area:                  424034.182 um^2
+[INFO GPL-0036] Movable instances area:     170491.014 um^2
+[INFO GPL-0037] Total instances area:       177576.560 um^2
+[INFO GPL-0035] Pin density area adjust:      5724.587 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             17937
+[INFO GPL-0007] Movable instances:               12274
+[INFO GPL-0008] Fixed instances:                  5663
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  12292
+[INFO GPL-0011] Number of pins:                  46965
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 654.855 654.855 ) um
+[INFO GPL-0013] Placement BBox: (  1.380  2.720 ) ( 653.660 652.800 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                424034.182 um^2
+[INFO GPL-0017] Fixed instances area:         7085.546 um^2
+[INFO GPL-0018] Movable instances area:     176215.601 um^2
+[INFO GPL-0019] Utilization:                    42.263 %
+[INFO GPL-0020] Standard cells area:        176215.601 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 12274	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:     14.357 um^2
+[INFO GPL-0025] Ideal bin area:                 23.928 um^2
+[INFO GPL-0026] Ideal bin count:                 17721
+[INFO GPL-0027] Total bin area:             424034.182 um^2
+[INFO GPL-0028] Bin count (X, Y):         128 ,    128
+[INFO GPL-0029] Bin size (W * H):       5.096 *  5.079 um
+[INFO GPL-0030] Number of bins:                  16384
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9992 |  2.399126e+04 |   +0.00% |  1.54e-15 |      
+       10 |   0.9992 |  5.250375e+03 |  -78.12% |  2.51e-15 |      
+       20 |   0.9992 |  5.222526e+03 |   -0.53% |  4.09e-15 |      
+       30 |   0.9992 |  5.215265e+03 |   -0.14% |  6.66e-15 |      
+       40 |   0.9992 |  5.216851e+03 |   +0.03% |  1.08e-14 |      
+       50 |   0.9992 |  5.207522e+03 |   -0.18% |  1.77e-14 |      
+       60 |   0.9990 |  5.212059e+03 |   +0.09% |  2.88e-14 |      
+       70 |   0.9989 |  5.249922e+03 |   +0.73% |  4.69e-14 |      
+       80 |   0.9988 |  5.407675e+03 |   +3.00% |  7.63e-14 |      
+       90 |   0.9986 |  5.922819e+03 |   +9.53% |  1.24e-13 |      
+      100 |   0.9980 |  7.471399e+03 |  +26.15% |  2.03e-13 |      
+      110 |   0.9967 |  1.210404e+04 |  +62.00% |  3.30e-13 |      
+      120 |   0.9931 |  2.106374e+04 |  +74.02% |  5.37e-13 |      
+      130 |   0.9878 |  3.012363e+04 |  +43.01% |  8.73e-13 |      
+      140 |   0.9809 |  3.737799e+04 |  +24.08% |  1.42e-12 |      
+      150 |   0.9751 |  4.358428e+04 |  +16.60% |  2.31e-12 |      
+      160 |   0.9676 |  5.183853e+04 |  +18.94% |  3.76e-12 |      
+      170 |   0.9550 |  6.376607e+04 |  +23.01% |  6.12e-12 |      
+      180 |   0.9362 |  7.837933e+04 |  +22.92% |  9.96e-12 |      
+      190 |   0.9126 |  9.376733e+04 |  +19.63% |  1.62e-11 |      
+      200 |   0.8879 |  1.098233e+05 |  +17.12% |  2.63e-11 |      
+      210 |   0.8592 |  1.271136e+05 |  +15.74% |  4.28e-11 |      
+      220 |   0.8250 |  1.453298e+05 |  +14.33% |  6.96e-11 |      
+      230 |   0.7880 |  1.616175e+05 |  +11.21% |  1.13e-10 |      
+      240 |   0.7474 |  1.760210e+05 |   +8.91% |  1.84e-10 |      
+      250 |   0.7046 |  1.870411e+05 |   +6.26% |  2.99e-10 |      
+      260 |   0.6613 |  1.964402e+05 |   +5.03% |  4.87e-10 |      
+      270 |   0.6128 |  2.021186e+05 |   +2.89% |  7.93e-10 |      
+      280 |   0.5664 |  2.053117e+05 |   +1.58% |  1.29e-09 |      
+      290 |   0.5139 |  2.066162e+05 |   +0.64% |  2.10e-09 |      
+      300 |   0.4654 |  2.076896e+05 |   +0.52% |  3.43e-09 |      
+      310 |   0.4192 |  2.090027e+05 |   +0.63% |  5.58e-09 |      
+      320 |   0.3775 |  2.098162e+05 |   +0.39% |  9.09e-09 |      
+      330 |   0.3373 |  2.108875e+05 |   +0.51% |  1.47e-08 |      
+      340 |   0.3080 |  2.105732e+05 |   -0.15% |  2.16e-08 |      
+      350 |   0.2760 |  2.105013e+05 |   -0.03% |  3.18e-08 |      
+      360 |   0.2453 |  2.108265e+05 |   +0.15% |  4.68e-08 |      
+      370 |   0.2208 |  2.111444e+05 |   +0.15% |  6.90e-08 |      
+      380 |   0.1936 |  2.118037e+05 |   +0.31% |  1.02e-07 |      
+      390 |   0.1684 |  2.124803e+05 |   +0.32% |  1.50e-07 |      
+      400 |   0.1469 |  2.131014e+05 |   +0.29% |  2.21e-07 |      
+      410 |   0.1287 |  2.137568e+05 |   +0.31% |  3.25e-07 |      
+      420 |   0.1099 |  2.145528e+05 |   +0.37% |  4.79e-07 |      
+      427 |   0.0989 |  2.150901e+05 |          |  6.52e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 427
+[INFO GPL-1002] Placed Cell Area            176215.6015
+[INFO GPL-1003] Available Free Area         416948.6368
+[INFO GPL-1004] Minimum Feasible Density        0.4300 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4696
+[INFO GPL-1008]     - For 80% usage of free space: 0.5283
+[INFO GPL-1009]     - For 50% usage of free space: 0.8453
+[INFO GPL-1014] Final placement area: 176215.60 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 215219.04
+place_pins siliconcompiler arguments: -hor_layers met3 -ver_layers met2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 2376
+[INFO PPL-0002] Number of I/O             98
+[INFO PPL-0003] Number of I/O w/sink      98
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 25623.16 um.
+Writing database: outputs/cpu.odb.gz
+Writing DEF: outputs/cpu.def.gz
+Writing netlist: outputs/cpu.vg
+Writing LEC netlist: outputs/cpu.lec.vg
+Writing SDC: outputs/cpu.sdc
+
+============================================================
+== Timing scenarios
+== report: reports/constraints/scenarios.rpt
+============================================================
+Timing scenarios:
+  fast:
+    libcorner: fast generic
+    pexcorner: typical
+    mode: 
+    checks: hold
+  slow:
+    libcorner: slow generic
+    pexcorner: typical
+    mode: 
+    checks: setup
+  typical:
+    libcorner: typical generic
+    pexcorner: typical
+    mode: 
+    checks: power
+
+SDC files loaded:
+  (**sc_default_mode**) inputs/cpu.sdc
+
+
+============================================================
+== Setup timing
+== report: reports/timing/setup.rpt
+== report: reports/timing/setup.topN.rpt
+== report: reports/timing/setup.failing.rpt
+== report: reports/timing/setup.endpoints.rpt
+== report: reports/timing/worst_slack.setup.rpt
+== report: reports/timing/total_negative_slack.setup.rpt
+== report: reports/timing/setup.histogram.rpt
+== report: reports/timing/scenarios/fast/setup.fast.rpt
+== report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+== report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+== report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+== report: reports/timing/scenarios/slow/setup.slow.rpt
+== report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+== report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+== report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+== report: reports/timing/scenarios/typical/setup.typical.rpt
+== report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+== report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+== report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+============================================================
+Startpoint: debug_pc[9]$_SDFFE_PP0P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: data_memory/read_data[6]$_DFF_P_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ debug_pc[9]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     9    0.04    1.18    1.96    1.96 ^ debug_pc[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                         debug_pc[9] (net)
+                  1.18    0.00    1.96 ^ _09995_/B (sky130_fd_sc_hd__nor3_1)
+     1    0.00    0.17    0.56    2.52 v _09995_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _03852_ (net)
+                  0.17    0.00    2.52 v _11105_/C (sky130_fd_sc_hd__nand3_1)
+     4    0.01    0.58    0.54    3.06 ^ _11105_/Y (sky130_fd_sc_hd__nand3_1)
+                                         _03853_ (net)
+                  0.58    0.00    3.06 ^ _12216_/C (sky130_fd_sc_hd__or3_1)
+     8    0.02    0.74    0.98    4.04 ^ _12216_/X (sky130_fd_sc_hd__or3_1)
+                                         _03854_ (net)
+                  0.74    0.00    4.04 ^ _08996_/A (sky130_fd_sc_hd__nor3_2)
+     3    0.01    0.12    0.40    4.44 v _08996_/Y (sky130_fd_sc_hd__nor3_2)
+                                         _03861_ (net)
+                  0.12    0.00    4.44 v _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+    12    0.06    5.13    4.17    8.61 ^ _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+                                         _03866_ (net)
+                  5.13    0.00    8.61 ^ _09996_/S (sky130_fd_sc_hd__mux2i_1)
+    33    0.09    9.01    9.11   17.73 ^ _09996_/Y (sky130_fd_sc_hd__mux2i_1)
+                                         _03870_ (net)
+                  9.01    0.00   17.73 ^ _09296_/A1 (sky130_fd_sc_hd__o21ai_1)
+     1    0.00    0.63    2.95   20.68 v _09296_/Y (sky130_fd_sc_hd__o21ai_1)
+                                         _03986_ (net)
+                  0.63    0.00   20.68 v _09307_/B1 (sky130_fd_sc_hd__a21oi_1)
+   257    0.67   52.85   40.15   60.83 ^ _09307_/Y (sky130_fd_sc_hd__a21oi_1)
+                                         data_memory/write_data[0] (net)
+                 52.85    0.02   60.84 ^ _09318_/B2 (sky130_fd_sc_hd__a22o_1)
+    19    0.06    2.15   19.27   80.11 ^ _09318_/X (sky130_fd_sc_hd__a22o_1)
+                                         _03987_ (net)
+                  2.15    0.00   80.12 ^ _09529_/B (sky130_fd_sc_hd__and2_1)
+     6    0.01    0.53    1.54   81.66 ^ _09529_/X (sky130_fd_sc_hd__and2_1)
+                                         _04006_ (net)
+                  0.53    0.00   81.66 ^ _09540_/B (sky130_fd_sc_hd__nand2_1)
+     3    0.01    0.23    0.40   82.06 v _09540_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _04007_ (net)
+                  0.23    0.00   82.06 v _10784_/A (sky130_fd_sc_hd__nand2_1)
+     1    0.00    0.11    0.24   82.30 ^ _10784_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _04115_ (net)
+                  0.11    0.00   82.30 ^ _10806_/A2 (sky130_fd_sc_hd__o21ai_0)
+     1    0.00    0.14    0.18   82.48 v _10806_/Y (sky130_fd_sc_hd__o21ai_0)
+                                         _04117_ (net)
+                  0.14    0.00   82.48 v _10839_/B (sky130_fd_sc_hd__nor3_1)
+   612    2.07  242.72  192.82  275.30 ^ _10839_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _04120_ (net)
+                242.72    0.09  275.39 ^ _10850_/A (sky130_fd_sc_hd__inv_2)
+   477    1.60    0.00  201.90  477.29 v _10850_/Y (sky130_fd_sc_hd__inv_2)
+                                         debug_alu_result[1] (net)
+                  0.00    0.05  477.34 v _14240_/B (sky130_fd_sc_hd__nand2_1)
+     1    0.00    0.13    0.13  477.47 ^ _14240_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _00746_ (net)
+                  0.13    0.00  477.47 ^ _14242_/A1 (sky130_fd_sc_hd__a21oi_1)
+     1    0.00   18.05    0.14  477.61 v _14242_/Y (sky130_fd_sc_hd__a21oi_1)
+                                         _00748_ (net)
+                 18.05    0.00  477.61 v _14243_/A2 (sky130_fd_sc_hd__o21ai_0)
+     1    0.00    2.62   10.70  488.31 ^ _14243_/Y (sky130_fd_sc_hd__o21ai_0)
+                                         _00749_ (net)
+                  2.62    0.00  488.31 ^ _14262_/A2 (sky130_fd_sc_hd__a311oi_1)
+     1    0.01    2.89    1.53  489.84 v _14262_/Y (sky130_fd_sc_hd__a311oi_1)
+                                         _00766_ (net)
+                  2.89    0.00  489.84 v _14312_/A2 (sky130_fd_sc_hd__a221oi_1)
+     1    0.01    2.03    3.68  493.51 ^ _14312_/Y (sky130_fd_sc_hd__a221oi_1)
+                                         _00812_ (net)
+                  2.03    0.00  493.52 ^ _14651_/A1 (sky130_fd_sc_hd__o211ai_1)
+     1    0.01    0.60    1.27  494.79 v _14651_/Y (sky130_fd_sc_hd__o211ai_1)
+                                         _00012_ (net)
+                  0.60    0.00  494.79 v data_memory/read_data[6]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)
+                                494.79   data arrival time
+
+                  0.00   20.00   20.00   clock clk (rise edge)
+                          0.00   20.00   clock network delay (ideal)
+                          0.00   20.00   clock reconvergence pessimism
+                                 20.00 ^ data_memory/read_data[6]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                         -1.15   18.85   library setup time
+                                 18.85   data required time
+-----------------------------------------------------------------------------
+                                 18.85   data required time
+                               -494.79   data arrival time
+-----------------------------------------------------------------------------
+                               -475.94   slack (VIOLATED)
+
+
+worst slack max -475.94
+tns max -1927620.38
+
+============================================================
+== Unconstrained paths
+== report: reports/timing/unconstrained.rpt
+== report: reports/timing/unconstrained.topN.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+============================================================
+Startpoint: debug_pc[9]$_SDFFE_PP0P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: debug_alu_result[1] (output port)
+Path Group: unconstrained
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00 ^ debug_pc[9]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+     9    0.04    1.18    1.96    1.96 ^ debug_pc[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+                                         debug_pc[9] (net)
+                  1.18    0.00    1.96 ^ _09995_/B (sky130_fd_sc_hd__nor3_1)
+     1    0.00    0.17    0.56    2.52 v _09995_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _03852_ (net)
+                  0.17    0.00    2.52 v _11105_/C (sky130_fd_sc_hd__nand3_1)
+     4    0.01    0.58    0.54    3.06 ^ _11105_/Y (sky130_fd_sc_hd__nand3_1)
+                                         _03853_ (net)
+                  0.58    0.00    3.06 ^ _12216_/C (sky130_fd_sc_hd__or3_1)
+     8    0.02    0.74    0.98    4.04 ^ _12216_/X (sky130_fd_sc_hd__or3_1)
+                                         _03854_ (net)
+                  0.74    0.00    4.04 ^ _08996_/A (sky130_fd_sc_hd__nor3_2)
+     3    0.01    0.12    0.40    4.44 v _08996_/Y (sky130_fd_sc_hd__nor3_2)
+                                         _03861_ (net)
+                  0.12    0.00    4.44 v _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+    12    0.06    5.13    4.17    8.61 ^ _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+                                         _03866_ (net)
+                  5.13    0.00    8.61 ^ _09996_/S (sky130_fd_sc_hd__mux2i_1)
+    33    0.09    9.01    9.11   17.73 ^ _09996_/Y (sky130_fd_sc_hd__mux2i_1)
+                                         _03870_ (net)
+                  9.01    0.00   17.73 ^ _09296_/A1 (sky130_fd_sc_hd__o21ai_1)
+     1    0.00    0.63    2.95   20.68 v _09296_/Y (sky130_fd_sc_hd__o21ai_1)
+                                         _03986_ (net)
+                  0.63    0.00   20.68 v _09307_/B1 (sky130_fd_sc_hd__a21oi_1)
+   257    0.67   52.85   40.15   60.83 ^ _09307_/Y (sky130_fd_sc_hd__a21oi_1)
+                                         data_memory/write_data[0] (net)
+                 52.85    0.02   60.84 ^ _09318_/B2 (sky130_fd_sc_hd__a22o_1)
+    19    0.06    2.15   19.27   80.11 ^ _09318_/X (sky130_fd_sc_hd__a22o_1)
+                                         _03987_ (net)
+                  2.15    0.00   80.12 ^ _09529_/B (sky130_fd_sc_hd__and2_1)
+     6    0.01    0.53    1.54   81.66 ^ _09529_/X (sky130_fd_sc_hd__and2_1)
+                                         _04006_ (net)
+                  0.53    0.00   81.66 ^ _09540_/B (sky130_fd_sc_hd__nand2_1)
+     3    0.01    0.23    0.40   82.06 v _09540_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _04007_ (net)
+                  0.23    0.00   82.06 v _10784_/A (sky130_fd_sc_hd__nand2_1)
+     1    0.00    0.11    0.24   82.30 ^ _10784_/Y (sky130_fd_sc_hd__nand2_1)
+                                         _04115_ (net)
+                  0.11    0.00   82.30 ^ _10806_/A2 (sky130_fd_sc_hd__o21ai_0)
+     1    0.00    0.14    0.18   82.48 v _10806_/Y (sky130_fd_sc_hd__o21ai_0)
+                                         _04117_ (net)
+                  0.14    0.00   82.48 v _10839_/B (sky130_fd_sc_hd__nor3_1)
+   612    2.07  242.72  192.82  275.30 ^ _10839_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _04120_ (net)
+                242.72    0.09  275.39 ^ _10850_/A (sky130_fd_sc_hd__inv_2)
+   477    1.60    0.00  201.90  477.29 v _10850_/Y (sky130_fd_sc_hd__inv_2)
+                                         debug_alu_result[1] (net)
+                  0.00    0.05  477.33 v debug_alu_result[1] (out)
+                                477.33   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+============================================================
+== Floating nets
+== report: reports/checks/floating_nets.rpt
+============================================================
+
+============================================================
+== Overdriven nets
+== report: reports/checks/overdriven_nets.rpt
+== report: reports/checks/overdriven_nets_with_parallel.rpt
+============================================================
+
+============================================================
+== Clock properties
+== report: reports/clocks/clocks.rpt
+============================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      20.00        0.00     10.00
+
+============================================================
+== Logic depth
+== report: reports/design/logic_depth.rpt
+== report: reports/design/logic_depth.histogram.rpt
+== report: reports/design/logic_depth.histogram.comboonly.rpt
+============================================================
+[ 0,  2): ** (80)
+[ 2,  4):  (0)
+[ 4,  6): ** (114)
+[ 6,  8): * (3)
+[ 8, 10): ************************************************** (2304)
+[10, 12): *************************************** (1792)
+[12, 14): * (8)
+[14, 16): * (8)
+[16, 18): ********************************************* (2072)
+[18, 20): ******************************************** (2049)
+[20, 22): * (14)
+[22, 24): * (25)
+[24, 26): * (7)
+[26, 28): * (41)
+[28, 30): * (8)
+[30, 32): * (16)
+[32, 34): * (8)
+[34, 36):  (0)
+[36, 38):  (0)
+[38, 40]:  (0)
+
+============================================================
+== Design area
+============================================================
+Design area 177577 um^2 42% utilization.
+
+============================================================
+== Cell usage
+== report: reports/design/cell_usage.rpt
+============================================================
+Cell type report:                       Count        Area
+  Tap cell                               5663     7085.55
+  Inverter                                 51      191.43
+  Sequential cell                        4261   127582.36
+  Multi-Input combinational cell         7962    42717.22
+  Total                                 17937   177576.56
+
+Cell instance report:
+  sky130_fd_sc_hd__a2111oi_0                3       26.28
+  sky130_fd_sc_hd__a211o_1                  1        8.76
+  sky130_fd_sc_hd__a211oi_1                11       82.58
+  sky130_fd_sc_hd__a21boi_0                 1        7.51
+  sky130_fd_sc_hd__a21o_1                   6       45.04
+  sky130_fd_sc_hd__a21oi_1                565     2827.71
+  sky130_fd_sc_hd__a21oi_2                  5       43.79
+  sky130_fd_sc_hd__a221o_1                 14      140.13
+  sky130_fd_sc_hd__a221oi_1               143     1252.45
+  sky130_fd_sc_hd__a221oi_2                 1       15.01
+  sky130_fd_sc_hd__a222oi_1                 1       10.01
+  sky130_fd_sc_hd__a22o_1                   5       43.79
+  sky130_fd_sc_hd__a22oi_1                 77      578.05
+  sky130_fd_sc_hd__a2bb2oi_1                2       17.52
+  sky130_fd_sc_hd__a311o_1                  3       30.03
+  sky130_fd_sc_hd__a311oi_1                33      289.03
+  sky130_fd_sc_hd__a31o_1                   2       17.52
+  sky130_fd_sc_hd__a31oi_1                198     1238.69
+  sky130_fd_sc_hd__a32o_1                  14      140.13
+  sky130_fd_sc_hd__a32oi_1                 55      481.71
+  sky130_fd_sc_hd__a41oi_1                  2       17.52
+  sky130_fd_sc_hd__and2_0                   6       37.54
+  sky130_fd_sc_hd__and2_1                  12       75.07
+  sky130_fd_sc_hd__and3_1                  21      131.38
+  sky130_fd_sc_hd__and3b_1                  1        8.76
+  sky130_fd_sc_hd__and4_1                   2       17.52
+  sky130_fd_sc_hd__clkinv_1                 3       11.26
+  sky130_fd_sc_hd__conb_1                   1        3.75
+  sky130_fd_sc_hd__dfxtp_1                 37      740.71
+  sky130_fd_sc_hd__edfxtp_1              4224   126841.65
+  sky130_fd_sc_hd__inv_1                   44      165.16
+  sky130_fd_sc_hd__inv_2                    4       15.01
+  sky130_fd_sc_hd__maj3_1                  34      340.33
+  sky130_fd_sc_hd__maj3_2                   2       22.52
+  sky130_fd_sc_hd__mux2_2                   8       90.09
+  sky130_fd_sc_hd__mux2_4                   2       30.03
+  sky130_fd_sc_hd__mux2i_1                447     4474.29
+  sky130_fd_sc_hd__mux2i_2                  4       55.05
+  sky130_fd_sc_hd__mux4_2                   2       45.04
+  sky130_fd_sc_hd__nand2_1                921     3457.07
+  sky130_fd_sc_hd__nand2b_1                20      125.12
+  sky130_fd_sc_hd__nand3_1                149      745.72
+  sky130_fd_sc_hd__nand3b_1                 3       22.52
+  sky130_fd_sc_hd__nand4_1                 51      319.06
+  sky130_fd_sc_hd__nand4_2                  1       12.51
+  sky130_fd_sc_hd__nand4b_1                 1        8.76
+  sky130_fd_sc_hd__nor2_1                2607     9785.64
+  sky130_fd_sc_hd__nor2_2                   4       25.02
+  sky130_fd_sc_hd__nor2_4                   1       11.26
+  sky130_fd_sc_hd__nor2b_1                 17      106.35
+  sky130_fd_sc_hd__nor3_1                 314     1571.51
+  sky130_fd_sc_hd__nor3_2                   4       40.04
+  sky130_fd_sc_hd__nor3b_2                  1       12.51
+  sky130_fd_sc_hd__nor4_1                  55      344.08
+  sky130_fd_sc_hd__o2111ai_1                3       26.28
+  sky130_fd_sc_hd__o211a_1                  2       20.02
+  sky130_fd_sc_hd__o211ai_1                15      112.61
+  sky130_fd_sc_hd__o21a_1                  10       75.07
+  sky130_fd_sc_hd__o21ai_0               1240     6205.95
+  sky130_fd_sc_hd__o21ai_1                 32      160.15
+  sky130_fd_sc_hd__o21ai_2                  3       26.28
+  sky130_fd_sc_hd__o21ai_4                  1       16.27
+  sky130_fd_sc_hd__o21bai_1                 1        7.51
+  sky130_fd_sc_hd__o221ai_1               177     1550.24
+  sky130_fd_sc_hd__o22a_1                  24      210.20
+  sky130_fd_sc_hd__o22ai_1                164     1025.98
+  sky130_fd_sc_hd__o311a_1                  1       10.01
+  sky130_fd_sc_hd__o311ai_0                22      192.68
+  sky130_fd_sc_hd__o31a_1                   1        8.76
+  sky130_fd_sc_hd__o31ai_1                  9       67.56
+  sky130_fd_sc_hd__o32a_1                   9       90.09
+  sky130_fd_sc_hd__o32ai_1                128     1121.08
+  sky130_fd_sc_hd__o41ai_1                  5       43.79
+  sky130_fd_sc_hd__or2_0                    3       18.77
+  sky130_fd_sc_hd__or2_1                   10       62.56
+  sky130_fd_sc_hd__or2_2                    1        6.26
+  sky130_fd_sc_hd__or3_1                   17      106.35
+  sky130_fd_sc_hd__or4_1                    4       30.03
+  sky130_fd_sc_hd__tapvpwrvgnd_1         5663     7085.55
+  sky130_fd_sc_hd__xnor2_1                144     1261.21
+  sky130_fd_sc_hd__xnor2_2                 16      260.25
+  sky130_fd_sc_hd__xor2_1                  86      753.22
+  sky130_fd_sc_hd__xor2_2                   1       16.27
+[INFO FLW-0001] Saving "snapshot" to reports/images/cpu.png
+[INFO FLW-0001] Saving "placement" to reports/images/cpu.placement.png
+[INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+[INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+[WARNING GRT-0281] Net _04048_ has a large fanout of 1584 terminals.
+[WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+[WARNING GRT-0281] Net debug_alu_result[0] has a large fanout of 2022 terminals.
+[INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png

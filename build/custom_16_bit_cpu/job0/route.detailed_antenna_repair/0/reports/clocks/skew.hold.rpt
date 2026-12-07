@@ -1,0 +1,7 @@
+Clock clk
+ 3.2460 source latency data_memory/mem[148][13]$_DFFE_PP_/CLK ^
+-2.9189 target latency data_memory/read_data[13]$_DFF_P_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.3271 hold skew
+
