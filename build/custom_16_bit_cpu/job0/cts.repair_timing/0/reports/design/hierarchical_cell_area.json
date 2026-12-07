@@ -1,0 +1,11 @@
+{
+    "cpu": {
+        "module": "cpu",
+        "cellarea": 195913,
+        "cellcount": 19594,
+        "macroarea": null,
+        "macrocount": null,
+        "stdcellarea": 188827.05,
+        "stdcellcount": 13931
+    }
+}

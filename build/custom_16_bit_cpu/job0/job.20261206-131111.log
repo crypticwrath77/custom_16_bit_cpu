@@ -1,0 +1,41 @@
+| WARNING  | Adding sky130hd to [asic,asiclib]
+| INFO     | Checking manifest before running.
+| WARNING  | Environment variable $DISPLAY or $WAYLAND_DISPLAY not set
+| WARNING  | Setting [option,nodisplay] to True
+| INFO     | Setting up node elaborate/0 with slang/elaborate
+| INFO     | Setting up node synthesis/0 with yosys/syn_asic
+| INFO     | Setting up node cleanup.clean/0 with openroad/cleanup_synth
+| INFO     | Setting up node synthesis.timing/0 with opensta/timing
+| INFO     | Setting up node floorplan.init/0 with openroad/init_floorplan
+| INFO     | Setting up node floorplan.macro_placement/0 with openroad/macro_placement
+| INFO     | Setting up node floorplan.tapcell/0 with openroad/endcap_tapcell_insertion
+| INFO     | Setting up node floorplan.power_grid/0 with openroad/power_grid
+| INFO     | Setting up node floorplan.pin_placement/0 with openroad/pin_placement
+| INFO     | Setting up node place.global/0 with openroad/global_placement
+| INFO     | Setting up node place.repair_design/0 with openroad/repair_design
+| INFO     | Setting up node place.detailed/0 with openroad/detailed_placement
+| INFO     | Setting up node cts.clock_tree_synthesis/0 with openroad/clock_tree_synthesis
+| INFO     | Setting up node cts.repair_timing/0 with openroad/repair_timing
+| INFO     | Setting up node cts.fillcell/0 with openroad/fillercell_insertion
+| INFO     | Setting up node route.global/0 with openroad/global_route
+| INFO     | Setting up node route.repair_timing/0 with openroad/post_route_repair_timing
+| WARNING  | Removing route.repair_timing/0 due to post route timing repair is disabled
+| INFO     | Setting up node route.antenna_repair/0 with openroad/antenna_repair
+| INFO     | Setting up node route.detailed/0 with openroad/detailed_route
+| INFO     | Setting up node route.detailed_antenna_repair/0 with openroad/detailed_route_antenna_repair
+| INFO     | Setting up node dfm.metal_fill/0 with openroad/fillmetal_insertion
+| WARNING  | Removing dfm.metal_fill/0 due to metal fill is disabled
+| INFO     | Setting up node write.gds/0 with klayout/export
+| INFO     | Setting up node write.views/0 with openroad/write_data
+| INFO     | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | Tool 'yosys' found with version '0.71' in directory '/sc_tools/bin'
+| INFO     | Tool 'sta' found with version '3.2.0' in directory '/sc_tools/bin'
+| INFO     | Tool 'klayout' found with version '0.30.14' in directory '/usr/bin'
+| INFO     | Downloading lambdapdk [library,sky130hd] data from https://github.com/siliconcompiler/lambdapdk/archive/v0.2.23.tar.gz
+| INFO     | Saved lambdapdk [library,sky130hd] data to /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc
+| INFO     | Found openroad-ref [tool,openroad,task,cleanup_synth] data at /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad
+| INFO     | Found siliconcompiler [tool,openroad,task,cleanup_synth] data at /venv/lib/python3.12/site-packages/siliconcompiler
+| ERROR    | Cannot resolve path rtl/cpu_top.v in required file keypath [library,custom_16_bit_cpu,fileset,rtl,file,verilog] for elaborate/0.
+| INFO     | Found siliconcompiler-yosys [tool,yosys,task,syn_asic] data at /venv/lib/python3.12/site-packages/siliconcompiler/tools/yosys
+| INFO     | Found refdir-root [tool,opensta,task,timing] data at /venv/lib/python3.12/site-packages/siliconcompiler/tools/opensta
+| INFO     | Found refdir [tool,klayout,task,export] data at /venv/lib/python3.12/site-packages/siliconcompiler/tools/klayout

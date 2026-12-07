@@ -1,0 +1,5 @@
+| INFO     | job0 | elaborate            | 0 | Running in /sc_work/build/custom_16_bit_cpu/job0/elaborate/0
+| INFO     | job0 | elaborate            | 0 | runtime arguments: --single-unit --threads 10 /sc_work/rtl/cpu.v /sc_work/rtl/alu.v /sc_work/rtl/regfile.v /sc_work/rtl/dmem.v /sc_work/rtl/instruction_memory.v --top cpu --allow-use-before-declare --ignore-unknown-modules -Weverything
+| INFO     | job0 | elaborate            | 0 | Number of errors: 0
+| INFO     | job0 | elaborate            | 0 | Number of warnings: 0
+| INFO     | job0 | elaborate            | 0 | Finished task in 0.09s

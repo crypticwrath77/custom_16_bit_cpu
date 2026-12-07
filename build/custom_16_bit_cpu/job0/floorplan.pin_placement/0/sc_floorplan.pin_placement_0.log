@@ -1,0 +1,538 @@
+| INFO     | job0 | floorplan.pin_pla... | 0 | Running in /sc_work/build/custom_16_bit_cpu/job0/floorplan.pin_placement/0
+| INFO     | job0 | floorplan.pin_pla... | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | floorplan.pin_pla... | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_pin_placement.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | floorplan.pin_pla... | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | floorplan.pin_pla... | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | floorplan.pin_pla... | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | floorplan.pin_pla... | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | floorplan.pin_pla... | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | Reading ODB: inputs/cpu.odb.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | floorplan.pin_pla... | 0 | Reading SDC into mode (**sc_default_mode**): inputs/cpu.sdc
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Performing global placement without considering IO
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0022] Initialize gpl and calculate uniform density.
+| LOG      | job0 | floorplan.pin_pla... | 0 | global_placement siliconcompiler arguments: -routability_driven -timing_driven -skip_io -density 0.6 -pad_left 0 -pad_right 0
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0001] ---- Initialize GPL Main Data Structures
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0002] DBU: 1000
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0004] CoreBBox: (  1.380  2.720 ) ( 653.660 652.800 ) um
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0016] Core area:                  424034.182 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0036] Movable instances area:     170491.014 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0037] Total instances area:       177576.560 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0035] Pin density area adjust:      5724.587 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0032] ---- Initialize Region: Top-level
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0006] Number of instances:             17937
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0007] Movable instances:               12274
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0008] Fixed instances:                  5663
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0009] Dummy instances:                     0
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0010] Number of nets:                  12292
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0011] Number of pins:                  46965
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 654.855 654.855 ) um
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0013] Placement BBox: (  1.380  2.720 ) ( 653.660 652.800 ) um
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0014] Region name: top-level.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0015] Region area:                424034.182 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0017] Fixed instances area:         7085.546 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0018] Movable instances area:     176215.601 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0019] Utilization:                    42.263 %
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0020] Standard cells area:        176215.601 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0021] Large instances area:            0.000 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0051] Source of initial instance position counters:
+| LOG      | job0 | floorplan.pin_pla... | 0 | 	Odb location = 0	Core center = 12274	Region center = 0
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0023] Placement target density:       0.6000
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0024] Movable insts average area:     14.357 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0025] Ideal bin area:                 23.928 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0026] Ideal bin count:                 17721
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0027] Total bin area:             424034.182 um^2
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0028] Bin count (X, Y):         128 ,    128
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0029] Bin size (W * H):       5.096 *  5.079 um
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0030] Number of bins:                  16384
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0084] ---- Execute Nesterov Global Placement.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+| LOG      | job0 | floorplan.pin_pla... | 0 | Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+| LOG      | job0 | floorplan.pin_pla... | 0 | ---------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 |         0 |   0.9992 |  2.399126e+04 |   +0.00% |  1.54e-15 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        10 |   0.9992 |  5.250375e+03 |  -78.12% |  2.51e-15 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        20 |   0.9992 |  5.222526e+03 |   -0.53% |  4.09e-15 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        30 |   0.9992 |  5.215265e+03 |   -0.14% |  6.66e-15 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        40 |   0.9992 |  5.216851e+03 |   +0.03% |  1.08e-14 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        50 |   0.9992 |  5.207522e+03 |   -0.18% |  1.77e-14 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        60 |   0.9990 |  5.212059e+03 |   +0.09% |  2.88e-14 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        70 |   0.9989 |  5.249922e+03 |   +0.73% |  4.69e-14 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        80 |   0.9988 |  5.407675e+03 |   +3.00% |  7.63e-14 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |        90 |   0.9986 |  5.922819e+03 |   +9.53% |  1.24e-13 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       100 |   0.9980 |  7.471399e+03 |  +26.15% |  2.03e-13 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       110 |   0.9967 |  1.210404e+04 |  +62.00% |  3.30e-13 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       120 |   0.9931 |  2.106374e+04 |  +74.02% |  5.37e-13 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       130 |   0.9878 |  3.012363e+04 |  +43.01% |  8.73e-13 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       140 |   0.9809 |  3.737799e+04 |  +24.08% |  1.42e-12 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       150 |   0.9751 |  4.358428e+04 |  +16.60% |  2.31e-12 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       160 |   0.9676 |  5.183853e+04 |  +18.94% |  3.76e-12 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       170 |   0.9550 |  6.376607e+04 |  +23.01% |  6.12e-12 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       180 |   0.9362 |  7.837933e+04 |  +22.92% |  9.96e-12 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       190 |   0.9126 |  9.376733e+04 |  +19.63% |  1.62e-11 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       200 |   0.8879 |  1.098233e+05 |  +17.12% |  2.63e-11 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       210 |   0.8592 |  1.271136e+05 |  +15.74% |  4.28e-11 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       220 |   0.8250 |  1.453298e+05 |  +14.33% |  6.96e-11 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       230 |   0.7880 |  1.616175e+05 |  +11.21% |  1.13e-10 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       240 |   0.7474 |  1.760210e+05 |   +8.91% |  1.84e-10 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       250 |   0.7046 |  1.870411e+05 |   +6.26% |  2.99e-10 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       260 |   0.6613 |  1.964402e+05 |   +5.03% |  4.87e-10 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       270 |   0.6128 |  2.021186e+05 |   +2.89% |  7.93e-10 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       280 |   0.5664 |  2.053117e+05 |   +1.58% |  1.29e-09 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       290 |   0.5139 |  2.066162e+05 |   +0.64% |  2.10e-09 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       300 |   0.4654 |  2.076896e+05 |   +0.52% |  3.43e-09 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       310 |   0.4192 |  2.090027e+05 |   +0.63% |  5.58e-09 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       320 |   0.3775 |  2.098162e+05 |   +0.39% |  9.09e-09 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       330 |   0.3373 |  2.108875e+05 |   +0.51% |  1.47e-08 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       340 |   0.3080 |  2.105732e+05 |   -0.15% |  2.16e-08 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       350 |   0.2760 |  2.105013e+05 |   -0.03% |  3.18e-08 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       360 |   0.2453 |  2.108265e+05 |   +0.15% |  4.68e-08 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       370 |   0.2208 |  2.111444e+05 |   +0.15% |  6.90e-08 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       380 |   0.1936 |  2.118037e+05 |   +0.31% |  1.02e-07 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       390 |   0.1684 |  2.124803e+05 |   +0.32% |  1.50e-07 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       400 |   0.1469 |  2.131014e+05 |   +0.29% |  2.21e-07 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       410 |   0.1287 |  2.137568e+05 |   +0.31% |  3.25e-07 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       420 |   0.1099 |  2.145528e+05 |   +0.37% |  4.79e-07 |
+| LOG      | job0 | floorplan.pin_pla... | 0 |       427 |   0.0989 |  2.150901e+05 |          |  6.52e-07 |
+| LOG      | job0 | floorplan.pin_pla... | 0 | ---------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1001] Global placement finished at iteration 427
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1002] Placed Cell Area            176215.6015
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1003] Available Free Area         416948.6368
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1004] Minimum Feasible Density        0.4300 (cell_area / free_area)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1006]   Suggested Target Densities:
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1007]     - For 90% usage of free space: 0.4696
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1008]     - For 80% usage of free space: 0.5283
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1009]     - For 50% usage of free space: 0.8453
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1014] Final placement area: 176215.60 (+0.00%)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO GPL-1018] Final HPWL (um): 215219.04
+| LOG      | job0 | floorplan.pin_pla... | 0 | place_pins siliconcompiler arguments: -hor_layers met3 -ver_layers met2
+| LOG      | job0 | floorplan.pin_pla... | 0 | Found 0 macro blocks.
+| LOG      | job0 | floorplan.pin_pla... | 0 | Using 2 tracks default min distance between IO pins.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0001] Number of available slots 2376
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0002] Number of I/O             98
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0003] Number of I/O w/sink      98
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0004] Number of I/O w/o sink    0
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0005] Slots per section         200
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0008] Successfully assigned pins to sections.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO PPL-0012] I/O nets HPWL: 25623.16 um.
+| LOG      | job0 | floorplan.pin_pla... | 0 | Writing database: outputs/cpu.odb.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | Writing DEF: outputs/cpu.def.gz
+| LOG      | job0 | floorplan.pin_pla... | 0 | Writing netlist: outputs/cpu.vg
+| LOG      | job0 | floorplan.pin_pla... | 0 | Writing LEC netlist: outputs/cpu.lec.vg
+| LOG      | job0 | floorplan.pin_pla... | 0 | Writing SDC: outputs/cpu.sdc
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Timing scenarios
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | Timing scenarios:
+| LOG      | job0 | floorplan.pin_pla... | 0 |   fast:
+| LOG      | job0 | floorplan.pin_pla... | 0 |     libcorner: fast generic
+| LOG      | job0 | floorplan.pin_pla... | 0 |     pexcorner: typical
+| LOG      | job0 | floorplan.pin_pla... | 0 |     mode:
+| LOG      | job0 | floorplan.pin_pla... | 0 |     checks: hold
+| LOG      | job0 | floorplan.pin_pla... | 0 |   slow:
+| LOG      | job0 | floorplan.pin_pla... | 0 |     libcorner: slow generic
+| LOG      | job0 | floorplan.pin_pla... | 0 |     pexcorner: typical
+| LOG      | job0 | floorplan.pin_pla... | 0 |     mode:
+| LOG      | job0 | floorplan.pin_pla... | 0 |     checks: setup
+| LOG      | job0 | floorplan.pin_pla... | 0 |   typical:
+| LOG      | job0 | floorplan.pin_pla... | 0 |     libcorner: typical generic
+| LOG      | job0 | floorplan.pin_pla... | 0 |     pexcorner: typical
+| LOG      | job0 | floorplan.pin_pla... | 0 |     mode:
+| LOG      | job0 | floorplan.pin_pla... | 0 |     checks: power
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | SDC files loaded:
+| LOG      | job0 | floorplan.pin_pla... | 0 |   (**sc_default_mode**) inputs/cpu.sdc
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Setup timing
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | Startpoint: debug_pc[9]$_SDFFE_PP0P_
+| LOG      | job0 | floorplan.pin_pla... | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | floorplan.pin_pla... | 0 | Endpoint: data_memory/read_data[6]$_DFF_P_
+| LOG      | job0 | floorplan.pin_pla... | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | floorplan.pin_pla... | 0 | Path Group: clk
+| LOG      | job0 | floorplan.pin_pla... | 0 | Path Type: max
+| LOG      | job0 | floorplan.pin_pla... | 0 | Corner: slow
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | floorplan.pin_pla... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.00    0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                           0.00    0.00   clock network delay (ideal)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.00    0.00    0.00 ^ debug_pc[9]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      9    0.04    1.18    1.96    1.96 ^ debug_pc[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          debug_pc[9] (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   1.18    0.00    1.96 ^ _09995_/B (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.17    0.56    2.52 v _09995_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03852_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.17    0.00    2.52 v _11105_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      4    0.01    0.58    0.54    3.06 ^ _11105_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03853_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.58    0.00    3.06 ^ _12216_/C (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      8    0.02    0.74    0.98    4.04 ^ _12216_/X (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03854_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.74    0.00    4.04 ^ _08996_/A (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      3    0.01    0.12    0.40    4.44 v _08996_/Y (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03861_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.12    0.00    4.44 v _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |     12    0.06    5.13    4.17    8.61 ^ _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03866_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   5.13    0.00    8.61 ^ _09996_/S (sky130_fd_sc_hd__mux2i_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |     33    0.09    9.01    9.11   17.73 ^ _09996_/Y (sky130_fd_sc_hd__mux2i_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03870_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   9.01    0.00   17.73 ^ _09296_/A1 (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.63    2.95   20.68 v _09296_/Y (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03986_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.63    0.00   20.68 v _09307_/B1 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |    257    0.67   52.85   40.15   60.83 ^ _09307_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          data_memory/write_data[0] (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                  52.85    0.02   60.84 ^ _09318_/B2 (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |     19    0.06    2.15   19.27   80.11 ^ _09318_/X (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03987_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   2.15    0.00   80.12 ^ _09529_/B (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      6    0.01    0.53    1.54   81.66 ^ _09529_/X (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04006_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.53    0.00   81.66 ^ _09540_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      3    0.01    0.23    0.40   82.06 v _09540_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04007_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.23    0.00   82.06 v _10784_/A (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.11    0.24   82.30 ^ _10784_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04115_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.11    0.00   82.30 ^ _10806_/A2 (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.14    0.18   82.48 v _10806_/Y (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04117_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.14    0.00   82.48 v _10839_/B (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |    612    2.07  242.72  192.82  275.30 ^ _10839_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04120_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                 242.72    0.09  275.39 ^ _10850_/A (sky130_fd_sc_hd__inv_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |    477    1.60    0.00  201.90  477.29 v _10850_/Y (sky130_fd_sc_hd__inv_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          debug_alu_result[1] (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.00    0.05  477.34 v _14240_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.13    0.13  477.47 ^ _14240_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _00746_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.13    0.00  477.47 ^ _14242_/A1 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00   18.05    0.14  477.61 v _14242_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _00748_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                  18.05    0.00  477.61 v _14243_/A2 (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    2.62   10.70  488.31 ^ _14243_/Y (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _00749_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   2.62    0.00  488.31 ^ _14262_/A2 (sky130_fd_sc_hd__a311oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.01    2.89    1.53  489.84 v _14262_/Y (sky130_fd_sc_hd__a311oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _00766_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   2.89    0.00  489.84 v _14312_/A2 (sky130_fd_sc_hd__a221oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.01    2.03    3.68  493.51 ^ _14312_/Y (sky130_fd_sc_hd__a221oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _00812_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   2.03    0.00  493.52 ^ _14651_/A1 (sky130_fd_sc_hd__o211ai_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.01    0.60    1.27  494.79 v _14651_/Y (sky130_fd_sc_hd__o211ai_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _00012_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.60    0.00  494.79 v data_memory/read_data[6]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                 494.79   data arrival time
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.00   20.00   20.00   clock clk (rise edge)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                           0.00   20.00   clock network delay (ideal)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                           0.00   20.00   clock reconvergence pessimism
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                  20.00 ^ data_memory/read_data[6]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                          -1.15   18.85   library setup time
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                  18.85   data required time
+| LOG      | job0 | floorplan.pin_pla... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                  18.85   data required time
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                -494.79   data arrival time
+| LOG      | job0 | floorplan.pin_pla... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                -475.94   slack (VIOLATED)
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | worst slack max -475.94
+| LOG      | job0 | floorplan.pin_pla... | 0 | tns max -1927620.38
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Unconstrained paths
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | Startpoint: debug_pc[9]$_SDFFE_PP0P_
+| LOG      | job0 | floorplan.pin_pla... | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | floorplan.pin_pla... | 0 | Endpoint: debug_alu_result[1] (output port)
+| LOG      | job0 | floorplan.pin_pla... | 0 | Path Group: unconstrained
+| LOG      | job0 | floorplan.pin_pla... | 0 | Path Type: max
+| LOG      | job0 | floorplan.pin_pla... | 0 | Corner: slow
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | floorplan.pin_pla... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.00    0.00    0.00 ^ debug_pc[9]$_SDFFE_PP0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      9    0.04    1.18    1.96    1.96 ^ debug_pc[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          debug_pc[9] (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   1.18    0.00    1.96 ^ _09995_/B (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.17    0.56    2.52 v _09995_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03852_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.17    0.00    2.52 v _11105_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      4    0.01    0.58    0.54    3.06 ^ _11105_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03853_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.58    0.00    3.06 ^ _12216_/C (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      8    0.02    0.74    0.98    4.04 ^ _12216_/X (sky130_fd_sc_hd__or3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03854_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.74    0.00    4.04 ^ _08996_/A (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      3    0.01    0.12    0.40    4.44 v _08996_/Y (sky130_fd_sc_hd__nor3_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03861_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.12    0.00    4.44 v _09551_/B1 (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |     12    0.06    5.13    4.17    8.61 ^ _09551_/Y (sky130_fd_sc_hd__a31oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03866_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   5.13    0.00    8.61 ^ _09996_/S (sky130_fd_sc_hd__mux2i_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |     33    0.09    9.01    9.11   17.73 ^ _09996_/Y (sky130_fd_sc_hd__mux2i_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03870_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   9.01    0.00   17.73 ^ _09296_/A1 (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.63    2.95   20.68 v _09296_/Y (sky130_fd_sc_hd__o21ai_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03986_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.63    0.00   20.68 v _09307_/B1 (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |    257    0.67   52.85   40.15   60.83 ^ _09307_/Y (sky130_fd_sc_hd__a21oi_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          data_memory/write_data[0] (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                  52.85    0.02   60.84 ^ _09318_/B2 (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |     19    0.06    2.15   19.27   80.11 ^ _09318_/X (sky130_fd_sc_hd__a22o_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _03987_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   2.15    0.00   80.12 ^ _09529_/B (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      6    0.01    0.53    1.54   81.66 ^ _09529_/X (sky130_fd_sc_hd__and2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04006_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.53    0.00   81.66 ^ _09540_/B (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      3    0.01    0.23    0.40   82.06 v _09540_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04007_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.23    0.00   82.06 v _10784_/A (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.11    0.24   82.30 ^ _10784_/Y (sky130_fd_sc_hd__nand2_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04115_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.11    0.00   82.30 ^ _10806_/A2 (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | floorplan.pin_pla... | 0 |      1    0.00    0.14    0.18   82.48 v _10806_/Y (sky130_fd_sc_hd__o21ai_0)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04117_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.14    0.00   82.48 v _10839_/B (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |    612    2.07  242.72  192.82  275.30 ^ _10839_/Y (sky130_fd_sc_hd__nor3_1)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          _04120_ (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                 242.72    0.09  275.39 ^ _10850_/A (sky130_fd_sc_hd__inv_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |    477    1.60    0.00  201.90  477.29 v _10850_/Y (sky130_fd_sc_hd__inv_2)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                          debug_alu_result[1] (net)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                   0.00    0.05  477.33 v debug_alu_result[1] (out)
+| LOG      | job0 | floorplan.pin_pla... | 0 |                                 477.33   data arrival time
+| LOG      | job0 | floorplan.pin_pla... | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 | (Path is unconstrained)
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Floating nets
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Overdriven nets
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Clock properties
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | Clock                   Period          Waveform
+| LOG      | job0 | floorplan.pin_pla... | 0 | ----------------------------------------------------
+| LOG      | job0 | floorplan.pin_pla... | 0 | clk                      20.00        0.00     10.00
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Logic depth
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | [ 0,  2): ** (80)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [ 2,  4):  (0)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [ 4,  6): ** (114)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [ 6,  8): * (3)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [ 8, 10): ************************************************** (2304)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [10, 12): *************************************** (1792)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [12, 14): * (8)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [14, 16): * (8)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [16, 18): ********************************************* (2072)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [18, 20): ******************************************** (2049)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [20, 22): * (14)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [22, 24): * (25)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [24, 26): * (7)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [26, 28): * (41)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [28, 30): * (8)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [30, 32): * (16)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [32, 34): * (8)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [34, 36):  (0)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [36, 38):  (0)
+| LOG      | job0 | floorplan.pin_pla... | 0 | [38, 40]:  (0)
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Design area
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | Design area 177577 um^2 42% utilization.
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | == Cell usage
+| LOG      | job0 | floorplan.pin_pla... | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | floorplan.pin_pla... | 0 | ============================================================
+| LOG      | job0 | floorplan.pin_pla... | 0 | Cell type report:                       Count        Area
+| LOG      | job0 | floorplan.pin_pla... | 0 |   Tap cell                               5663     7085.55
+| LOG      | job0 | floorplan.pin_pla... | 0 |   Inverter                                 51      191.43
+| LOG      | job0 | floorplan.pin_pla... | 0 |   Sequential cell                        4261   127582.36
+| LOG      | job0 | floorplan.pin_pla... | 0 |   Multi-Input combinational cell         7962    42717.22
+| LOG      | job0 | floorplan.pin_pla... | 0 |   Total                                 17937   177576.56
+| LOG      | job0 | floorplan.pin_pla... | 0 | 
+| LOG      | job0 | floorplan.pin_pla... | 0 | Cell instance report:
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a2111oi_0                3       26.28
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a211o_1                  1        8.76
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a211oi_1                11       82.58
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a21boi_0                 1        7.51
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a21o_1                   6       45.04
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a21oi_1                565     2827.71
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a21oi_2                  5       43.79
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a221o_1                 14      140.13
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a221oi_1               143     1252.45
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a221oi_2                 1       15.01
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a222oi_1                 1       10.01
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a22o_1                   5       43.79
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a22oi_1                 77      578.05
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a2bb2oi_1                2       17.52
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a311o_1                  3       30.03
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a311oi_1                33      289.03
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a31o_1                   2       17.52
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a31oi_1                198     1238.69
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a32o_1                  14      140.13
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a32oi_1                 55      481.71
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__a41oi_1                  2       17.52
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__and2_0                   6       37.54
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__and2_1                  12       75.07
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__and3_1                  21      131.38
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__and3b_1                  1        8.76
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__and4_1                   2       17.52
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__clkinv_1                 3       11.26
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__conb_1                   1        3.75
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__dfxtp_1                 37      740.71
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__edfxtp_1              4224   126841.65
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__inv_1                   44      165.16
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__inv_2                    4       15.01
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__maj3_1                  34      340.33
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__maj3_2                   2       22.52
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__mux2_2                   8       90.09
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__mux2_4                   2       30.03
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__mux2i_1                447     4474.29
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__mux2i_2                  4       55.05
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__mux4_2                   2       45.04
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand2_1                921     3457.07
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand2b_1                20      125.12
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand3_1                149      745.72
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand3b_1                 3       22.52
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand4_1                 51      319.06
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand4_2                  1       12.51
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nand4b_1                 1        8.76
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor2_1                2607     9785.64
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor2_2                   4       25.02
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor2_4                   1       11.26
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor2b_1                 17      106.35
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor3_1                 314     1571.51
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor3_2                   4       40.04
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor3b_2                  1       12.51
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__nor4_1                  55      344.08
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o2111ai_1                3       26.28
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o211a_1                  2       20.02
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o211ai_1                15      112.61
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o21a_1                  10       75.07
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o21ai_0               1240     6205.95
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o21ai_1                 32      160.15
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o21ai_2                  3       26.28
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o21ai_4                  1       16.27
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o21bai_1                 1        7.51
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o221ai_1               177     1550.24
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o22a_1                  24      210.20
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o22ai_1                164     1025.98
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o311a_1                  1       10.01
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o311ai_0                22      192.68
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o31a_1                   1        8.76
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o31ai_1                  9       67.56
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o32a_1                   9       90.09
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o32ai_1                128     1121.08
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__o41ai_1                  5       43.79
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__or2_0                    3       18.77
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__or2_1                   10       62.56
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__or2_2                    1        6.26
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__or3_1                   17      106.35
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__or4_1                    4       30.03
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1         5663     7085.55
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__xnor2_1                144     1261.21
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__xnor2_2                 16      260.25
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__xor2_1                  86      753.22
+| LOG      | job0 | floorplan.pin_pla... | 0 |   sky130_fd_sc_hd__xor2_2                   1       16.27
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/cpu.png
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Saving "placement" to reports/images/cpu.placement.png
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | floorplan.pin_pla... | 0 | [WARNING GRT-0281] Net _04048_ has a large fanout of 1584 terminals.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [WARNING GRT-0281] Net debug_alu_result[0] has a large fanout of 2022 terminals.
+| LOG      | job0 | floorplan.pin_pla... | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| WARNING  | job0 | floorplan.pin_pla... | 0 | 526: [WARNING GRT-0281] Net _04048_ has a large fanout of 1584 terminals.
+| WARNING  | job0 | floorplan.pin_pla... | 0 | 527: [WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+| WARNING  | job0 | floorplan.pin_pla... | 0 | 528: [WARNING GRT-0281] Net debug_alu_result[0] has a large fanout of 2022 terminals.
+| INFO     | job0 | floorplan.pin_pla... | 0 | Number of errors: 0
+| INFO     | job0 | floorplan.pin_pla... | 0 | Number of warnings: 3
+| INFO     | job0 | floorplan.pin_pla... | 0 | Finished task in 6.77s

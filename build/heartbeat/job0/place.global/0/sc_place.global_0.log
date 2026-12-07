@@ -1,0 +1,476 @@
+| INFO     | job0 | place.global         | 0 | Running in /sc_work/build/heartbeat/job0/place.global/0
+| INFO     | job0 | place.global         | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | place.global         | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_global_placement.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | place.global         | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | place.global         | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | place.global         | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | place.global         | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | place.global         | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | place.global         | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | place.global         | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | place.global         | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | place.global         | 0 | Reading ODB: inputs/heartbeat.odb.gz
+| LOG      | job0 | place.global         | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | place.global         | 0 | Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing signal routing layers to: met1-met5
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Setting global routing clock routing layers to: met1-met5
+| LOG      | job0 | place.global         | 0 | Dont use report: reports/setup/dont_use.global_placement.rpt
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0022] Initialize gpl and calculate uniform density.
+| LOG      | job0 | place.global         | 0 | global_placement siliconcompiler arguments: -routability_driven -timing_driven -density 0.6 -pad_left 0 -pad_right 0
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0001] ---- Initialize GPL Main Data Structures
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0002] DBU: 1000
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0004] CoreBBox: (  1.380  2.720 ) ( 28.980 27.200 ) um
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0016] Core area:                     675.648 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0036] Movable instances area:        319.056 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0037] Total instances area:          325.312 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0035] Pin density area adjust:         7.953 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0032] ---- Initialize Region: Top-level
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0006] Number of instances:                30
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0007] Movable instances:                  25
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0008] Fixed instances:                     5
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0009] Dummy instances:                     0
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0010] Number of nets:                     27
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0011] Number of pins:                     90
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 30.240 30.240 ) um
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0013] Placement BBox: (  1.380  2.720 ) ( 28.980 27.200 ) um
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0014] Region name: top-level.
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0015] Region area:                   675.648 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0017] Fixed instances area:            6.256 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0018] Movable instances area:        327.009 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0019] Utilization:                    48.852 %
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0020] Standard cells area:           327.009 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0021] Large instances area:            0.000 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0051] Source of initial instance position counters:
+| LOG      | job0 | place.global         | 0 | 	Odb location = 25	Core center = 0	Region center = 0
+| LOG      | job0 | place.global         | 0 | [InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000001 HPWL: 379968
+| LOG      | job0 | place.global         | 0 | [InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000001 HPWL: 331740
+| LOG      | job0 | place.global         | 0 | [InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000001 HPWL: 319219
+| LOG      | job0 | place.global         | 0 | [InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000000 HPWL: 315898
+| LOG      | job0 | place.global         | 0 | [InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000000 HPWL: 314898
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0023] Placement target density:       0.6000
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0024] Movable insts average area:     13.080 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0025] Ideal bin area:                 21.801 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0026] Ideal bin count:                    30
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0027] Total bin area:                675.648 um^2
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0028] Bin count (X, Y):           4 ,      4
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0029] Bin size (W * H):       6.900 *  6.120 um
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0030] Number of bins:                     16
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0084] ---- Execute Nesterov Global Placement.
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+| LOG      | job0 | place.global         | 0 | Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |         0 |   0.5835 |  1.213460e+02 |   +0.00% |  1.46e-13 |
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0101]    Iter: 1, overflow: 0.583, keep resizer changes at: 1, HPWL: 121346
+| LOG      | job0 | place.global         | 0 | Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |         0 |     +0.0% |       0 |       0 |             0 |        27
+| LOG      | job0 | place.global         | 0 |     final |     +0.0% |       0 |       0 |             0 |         0
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |    Iter   |    Area   | Removed | Inserted |   Pins
+| LOG      | job0 | place.global         | 0 |           |           | Buffers | Buffers  | Remaining
+| LOG      | job0 | place.global         | 0 | -------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |         0 |     +0.0% |       0 |        0 |        25
+| LOG      | job0 | place.global         | 0 |         2 |     +0.0% |       0 |        0 |        23
+| LOG      | job0 | place.global         | 0 |         4 |     +0.0% |       0 |        0 |        21
+| LOG      | job0 | place.global         | 0 |         6 |     +0.0% |       0 |        0 |        19
+| LOG      | job0 | place.global         | 0 |         8 |     +0.0% |       0 |        0 |        17
+| LOG      | job0 | place.global         | 0 |        10 |     +0.0% |       0 |        0 |        15
+| LOG      | job0 | place.global         | 0 |        12 |     +0.0% |       0 |        0 |        13
+| LOG      | job0 | place.global         | 0 |        14 |     +0.0% |       0 |        0 |        11
+| LOG      | job0 | place.global         | 0 |        16 |     +0.0% |       0 |        0 |         9
+| LOG      | job0 | place.global         | 0 |        18 |     +0.0% |       0 |        0 |         7
+| LOG      | job0 | place.global         | 0 |        20 |     +0.0% |       0 |        0 |         5
+| LOG      | job0 | place.global         | 0 |        22 |     +0.0% |       0 |        0 |         3
+| LOG      | job0 | place.global         | 0 |        24 |     +0.0% |       0 |        0 |         1
+| LOG      | job0 | place.global         | 0 |     final |     +0.0% |       0 |        0 |         0
+| LOG      | job0 | place.global         | 0 | -------------------------------------------------------
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0106] Timing-driven: worst slack 5.6083627e-09
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0107] Timing-driven: repair_design delta area: 0.000 um^2 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 0 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0109] Timing-driven: repair_design, gcells created: 0, deleted: 0
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0110] Timing-driven: new target density: 0.6
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0038] Routability snapshot saved at iter = 1
+| LOG      | job0 | place.global         | 0 |         0 |   0.5835 |  1.213460e+02 |          |           |
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+| LOG      | job0 | place.global         | 0 | Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |        10 |   0.5746 |  1.239710e+02 |   +0.00% |  2.38e-13 |
+| LOG      | job0 | place.global         | 0 |        20 |   0.6018 |  1.244570e+02 |   +0.39% |  3.88e-13 |
+| LOG      | job0 | place.global         | 0 |        30 |   0.6292 |  1.251400e+02 |   +0.55% |  6.32e-13 |
+| LOG      | job0 | place.global         | 0 |        40 |   0.6367 |  1.258930e+02 |   +0.60% |  1.03e-12 |
+| LOG      | job0 | place.global         | 0 |        50 |   0.6254 |  1.264850e+02 |   +0.47% |  1.68e-12 |
+| LOG      | job0 | place.global         | 0 |        60 |   0.6155 |  1.267990e+02 |   +0.25% |  2.73e-12 |
+| LOG      | job0 | place.global         | 0 |        70 |   0.6137 |  1.268660e+02 |   +0.05% |  4.45e-12 |
+| LOG      | job0 | place.global         | 0 |        80 |   0.6196 |  1.267320e+02 |   -0.11% |  7.25e-12 |
+| LOG      | job0 | place.global         | 0 |        90 |   0.6254 |  1.265670e+02 |   -0.13% |  1.18e-11 |
+| LOG      | job0 | place.global         | 0 |       100 |   0.6279 |  1.264620e+02 |   -0.08% |  1.92e-11 |
+| LOG      | job0 | place.global         | 0 |       110 |   0.6274 |  1.264920e+02 |   +0.02% |  3.13e-11 |
+| LOG      | job0 | place.global         | 0 |       120 |   0.6235 |  1.266520e+02 |   +0.13% |  5.10e-11 |
+| LOG      | job0 | place.global         | 0 |       130 |   0.6151 |  1.269240e+02 |   +0.21% |  8.31e-11 |
+| LOG      | job0 | place.global         | 0 |       140 |   0.6013 |  1.272640e+02 |   +0.27% |  1.35e-10 |
+| LOG      | job0 | place.global         | 0 |       150 |   0.5913 |  1.277790e+02 |   +0.40% |  2.20e-10 |
+| LOG      | job0 | place.global         | 0 |       160 |   0.5904 |  1.283700e+02 |   +0.46% |  3.59e-10 |
+| LOG      | job0 | place.global         | 0 |       170 |   0.5870 |  1.291760e+02 |   +0.63% |  5.85e-10 |
+| LOG      | job0 | place.global         | 0 |       180 |   0.5846 |  1.299560e+02 |   +0.60% |  9.53e-10 |
+| LOG      | job0 | place.global         | 0 |       190 |   0.5799 |  1.299910e+02 |   +0.03% |  1.55e-09 |
+| LOG      | job0 | place.global         | 0 |       200 |   0.5904 |  1.314380e+02 |   +1.11% |  2.53e-09 |
+| LOG      | job0 | place.global         | 0 |       210 |   0.6116 |  1.336520e+02 |   +1.68% |  4.12e-09 |
+| LOG      | job0 | place.global         | 0 |       220 |   0.5989 |  1.363190e+02 |   +2.00% |  6.71e-09 |
+| LOG      | job0 | place.global         | 0 |       230 |   0.5385 |  1.429320e+02 |   +4.85% |  1.09e-08 |
+| LOG      | job0 | place.global         | 0 |       240 |   0.4587 |  1.476820e+02 |   +3.32% |  1.78e-08 |
+| LOG      | job0 | place.global         | 0 |       250 |   0.3785 |  1.616630e+02 |   +9.47% |  2.90e-08 |
+| LOG      | job0 | place.global         | 0 |       260 |   0.3447 |  1.667420e+02 |   +3.14% |  4.72e-08 |
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0040] Routability pass 1: weighted congestion 0.3758 (target 1.0100), 0 of 6 actionable tiles overflowed (0.0%).
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+| LOG      | job0 | place.global         | 0 | Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |       270 |   0.2866 |  1.674760e+02 |   +0.44% |  7.03e-08 |
+| LOG      | job0 | place.global         | 0 |       280 |   0.2431 |  1.709870e+02 |   +2.10% |  1.04e-07 |
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0101]    Iter: 289, overflow: 0.191, keep resizer changes at: 1, HPWL: 172694
+| LOG      | job0 | place.global         | 0 | Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |         0 |     +0.0% |       0 |       0 |             0 |        27
+| LOG      | job0 | place.global         | 0 |     final |     +0.0% |       0 |       0 |             0 |         0
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |    Iter   |    Area   | Removed | Inserted |   Pins
+| LOG      | job0 | place.global         | 0 |           |           | Buffers | Buffers  | Remaining
+| LOG      | job0 | place.global         | 0 | -------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |         0 |     +0.0% |       0 |        0 |        25
+| LOG      | job0 | place.global         | 0 |         2 |     +0.0% |       0 |        0 |        23
+| LOG      | job0 | place.global         | 0 |         4 |     +0.0% |       0 |        0 |        21
+| LOG      | job0 | place.global         | 0 |         6 |     +0.0% |       0 |        0 |        19
+| LOG      | job0 | place.global         | 0 |         8 |     +0.0% |       0 |        0 |        17
+| LOG      | job0 | place.global         | 0 |        10 |     +0.0% |       0 |        0 |        15
+| LOG      | job0 | place.global         | 0 |        12 |     +0.0% |       0 |        0 |        13
+| LOG      | job0 | place.global         | 0 |        14 |     +0.0% |       0 |        0 |        11
+| LOG      | job0 | place.global         | 0 |        16 |     +0.0% |       0 |        0 |         9
+| LOG      | job0 | place.global         | 0 |        18 |     +0.0% |       0 |        0 |         7
+| LOG      | job0 | place.global         | 0 |        20 |     +0.0% |       0 |        0 |         5
+| LOG      | job0 | place.global         | 0 |        22 |     +0.0% |       0 |        0 |         3
+| LOG      | job0 | place.global         | 0 |        24 |     +0.0% |       0 |        0 |         1
+| LOG      | job0 | place.global         | 0 |     final |     +0.0% |       0 |        0 |         0
+| LOG      | job0 | place.global         | 0 | -------------------------------------------------------
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0106] Timing-driven: worst slack 5.5636837e-09
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0107] Timing-driven: repair_design delta area: 0.000 um^2 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 0 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0109] Timing-driven: repair_design, gcells created: 0, deleted: 0
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0110] Timing-driven: new target density: 0.6
+| LOG      | job0 | place.global         | 0 | [INFO GPL-0111] Timing-driven: restarting Nesterov momentum.
+| LOG      | job0 | place.global         | 0 | Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |       290 |   0.2012 |  1.782190e+02 |   +0.00% |  1.52e-07 |
+| LOG      | job0 | place.global         | 0 |       300 |   0.1689 |  1.835950e+02 |   +3.02% |  2.25e-07 |
+| LOG      | job0 | place.global         | 0 |       310 |   0.1315 |  1.873910e+02 |   +2.07% |  3.31e-07 |
+| LOG      | job0 | place.global         | 0 |       320 |   0.1021 |  1.903990e+02 |   +1.61% |  4.87e-07 |
+| LOG      | job0 | place.global         | 0 |       321 |   0.0980 |  1.907240e+02 |          |  5.27e-07 |
+| LOG      | job0 | place.global         | 0 | ---------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1001] Global placement finished at iteration 321
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1017] Routability mode iteration count: 267
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1005] Routability final weighted congestion: 0.3629
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1002] Placed Cell Area              327.0093
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1003] Available Free Area           669.3920
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1004] Minimum Feasible Density        0.4900 (cell_area / free_area)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1006]   Suggested Target Densities:
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1007]     - For 90% usage of free space: 0.5428
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1008]     - For 80% usage of free space: 0.6106
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1009]     - For 50% usage of free space: 0.9770
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1011] Original area (um^2): 327.01
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1013] Total timing-driven delta area: 0.00 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1014] Final placement area: 327.01 (+0.00%)
+| LOG      | job0 | place.global         | 0 | [INFO GPL-1018] Final HPWL (um): 192.05
+| LOG      | job0 | place.global         | 0 | Writing database: outputs/heartbeat.odb.gz
+| LOG      | job0 | place.global         | 0 | Writing DEF: outputs/heartbeat.def.gz
+| LOG      | job0 | place.global         | 0 | Writing netlist: outputs/heartbeat.vg
+| LOG      | job0 | place.global         | 0 | Writing LEC netlist: outputs/heartbeat.lec.vg
+| LOG      | job0 | place.global         | 0 | Writing SDC: outputs/heartbeat.sdc
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Timing scenarios
+| LOG      | job0 | place.global         | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Timing scenarios:
+| LOG      | job0 | place.global         | 0 |   fast:
+| LOG      | job0 | place.global         | 0 |     libcorner: fast generic
+| LOG      | job0 | place.global         | 0 |     pexcorner: typical
+| LOG      | job0 | place.global         | 0 |     mode:
+| LOG      | job0 | place.global         | 0 |     checks: hold
+| LOG      | job0 | place.global         | 0 |   slow:
+| LOG      | job0 | place.global         | 0 |     libcorner: slow generic
+| LOG      | job0 | place.global         | 0 |     pexcorner: typical
+| LOG      | job0 | place.global         | 0 |     mode:
+| LOG      | job0 | place.global         | 0 |     checks: setup
+| LOG      | job0 | place.global         | 0 |   typical:
+| LOG      | job0 | place.global         | 0 |     libcorner: typical generic
+| LOG      | job0 | place.global         | 0 |     pexcorner: typical
+| LOG      | job0 | place.global         | 0 |     mode:
+| LOG      | job0 | place.global         | 0 |     checks: power
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | SDC files loaded:
+| LOG      | job0 | place.global         | 0 |   (**sc_default_mode**) inputs/heartbeat.sdc
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Setup timing
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | place.global         | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.global         | 0 | Endpoint: counter_reg[7]$_DFF_PN0_
+| LOG      | job0 | place.global         | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | place.global         | 0 | Path Group: clk
+| LOG      | job0 | place.global         | 0 | Path Type: max
+| LOG      | job0 | place.global         | 0 | Corner: slow
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | place.global         | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |                   0.00    0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | place.global         | 0 |                           0.00    0.00   clock network delay (ideal)
+| LOG      | job0 | place.global         | 0 |                   0.00    0.00    0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.global         | 0 |      4    0.01    0.32    1.25    1.25 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.global         | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | place.global         | 0 |                   0.32    0.00    1.25 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.global         | 0 |      4    0.01    0.40    0.74    1.99 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.global         | 0 |                                          _01_ (net)
+| LOG      | job0 | place.global         | 0 |                   0.40    0.00    1.99 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.global         | 0 |      4    0.01    0.39    0.79    2.78 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | place.global         | 0 |                                          _02_ (net)
+| LOG      | job0 | place.global         | 0 |                   0.39    0.00    2.78 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.global         | 0 |      2    0.01    0.22    0.42    3.20 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | place.global         | 0 |                                          _06_ (net)
+| LOG      | job0 | place.global         | 0 |                   0.22    0.00    3.20 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.global         | 0 |      1    0.00    0.08    0.41    3.61 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | place.global         | 0 |                                          _15_ (net)
+| LOG      | job0 | place.global         | 0 |                   0.08    0.00    3.61 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.global         | 0 |                                   3.61   data arrival time
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 |                   0.00   10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | place.global         | 0 |                           0.00   10.00   clock network delay (ideal)
+| LOG      | job0 | place.global         | 0 |                           0.00   10.00   clock reconvergence pessimism
+| LOG      | job0 | place.global         | 0 |                                  10.00 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.global         | 0 |                          -0.83    9.17   library setup time
+| LOG      | job0 | place.global         | 0 |                                   9.17   data required time
+| LOG      | job0 | place.global         | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |                                   9.17   data required time
+| LOG      | job0 | place.global         | 0 |                                  -3.61   data arrival time
+| LOG      | job0 | place.global         | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |                                   5.56   slack (MET)
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | place.global         | 0 | Endpoint: counter_reg[3]$_DFF_PN0_
+| LOG      | job0 | place.global         | 0 |           (recovery check against rising-edge clock clk)
+| LOG      | job0 | place.global         | 0 | Path Group: asynchronous
+| LOG      | job0 | place.global         | 0 | Path Type: max
+| LOG      | job0 | place.global         | 0 | Corner: fast
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | place.global         | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |                   0.00    0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | place.global         | 0 |                           0.00    0.00   clock network delay (ideal)
+| LOG      | job0 | place.global         | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | place.global         | 0 |      9    0.04    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | place.global         | 0 |                                          nreset (net)
+| LOG      | job0 | place.global         | 0 |                   0.00    0.00    2.00 ^ counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.global         | 0 |                                   2.00   data arrival time
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 |                   0.00   10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | place.global         | 0 |                           0.00   10.00   clock network delay (ideal)
+| LOG      | job0 | place.global         | 0 |                           0.00   10.00   clock reconvergence pessimism
+| LOG      | job0 | place.global         | 0 |                                  10.00 ^ counter_reg[3]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | place.global         | 0 |                           0.15   10.15   library recovery time
+| LOG      | job0 | place.global         | 0 |                                  10.15   data required time
+| LOG      | job0 | place.global         | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |                                  10.15   data required time
+| LOG      | job0 | place.global         | 0 |                                  -2.00   data arrival time
+| LOG      | job0 | place.global         | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 |                                   8.15   slack (MET)
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | worst slack max 5.56
+| LOG      | job0 | place.global         | 0 | tns max 0.00
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Unconstrained paths
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | No paths found.
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Floating nets
+| LOG      | job0 | place.global         | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Overdriven nets
+| LOG      | job0 | place.global         | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Fmax
+| LOG      | job0 | place.global         | 0 | == report: reports/clocks/fmax.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | clk fmax = 225.11 MHz (registers: 9)
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Clock properties
+| LOG      | job0 | place.global         | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Clock                   Period          Waveform
+| LOG      | job0 | place.global         | 0 | ----------------------------------------------------
+| LOG      | job0 | place.global         | 0 | clk                      10.00        0.00      5.00
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Logic depth
+| LOG      | job0 | place.global         | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | [ 0,  1): ************************************************** (10)
+| LOG      | job0 | place.global         | 0 | [ 1,  2): ********** (2)
+| LOG      | job0 | place.global         | 0 | [ 2,  3): ********** (2)
+| LOG      | job0 | place.global         | 0 | [ 3,  4): ********** (2)
+| LOG      | job0 | place.global         | 0 | [ 4,  5): *************** (3)
+| LOG      | job0 | place.global         | 0 | [ 5,  6):  (0)
+| LOG      | job0 | place.global         | 0 | [ 6,  7):  (0)
+| LOG      | job0 | place.global         | 0 | [ 7,  8):  (0)
+| LOG      | job0 | place.global         | 0 | [ 8,  9):  (0)
+| LOG      | job0 | place.global         | 0 | [ 9, 10):  (0)
+| LOG      | job0 | place.global         | 0 | [10, 11):  (0)
+| LOG      | job0 | place.global         | 0 | [11, 12):  (0)
+| LOG      | job0 | place.global         | 0 | [12, 13):  (0)
+| LOG      | job0 | place.global         | 0 | [13, 14):  (0)
+| LOG      | job0 | place.global         | 0 | [14, 15):  (0)
+| LOG      | job0 | place.global         | 0 | [15, 16):  (0)
+| LOG      | job0 | place.global         | 0 | [16, 17):  (0)
+| LOG      | job0 | place.global         | 0 | [17, 18):  (0)
+| LOG      | job0 | place.global         | 0 | [18, 19):  (0)
+| LOG      | job0 | place.global         | 0 | [19, 20]:  (0)
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Power
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Power for scene: typical
+| LOG      | job0 | place.global         | 0 | report: reports/power/typical.rpt
+| LOG      | job0 | place.global         | 0 | [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| LOG      | job0 | place.global         | 0 | Group                  Internal  Switching    Leakage      Total
+| LOG      | job0 | place.global         | 0 |                           Power      Power      Power      Power (Watts)
+| LOG      | job0 | place.global         | 0 | ----------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 | Sequential             3.71e-05   0.00e+00   5.31e-08   3.71e-05 100.0%
+| LOG      | job0 | place.global         | 0 | Combinational          0.00e+00   0.00e+00   4.93e-11   4.93e-11   0.0%
+| LOG      | job0 | place.global         | 0 | Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.global         | 0 | Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.global         | 0 | Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | place.global         | 0 | ----------------------------------------------------------------
+| LOG      | job0 | place.global         | 0 | Total                  3.71e-05   0.00e+00   5.32e-08   3.71e-05 100.0%
+| LOG      | job0 | place.global         | 0 |                           99.9%       0.0%       0.1%
+| LOG      | job0 | place.global         | 0 | report: reports/power/activity_annotation.rpt
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Design area
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Design area 325 um^2 48% utilization.
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Design statistics
+| LOG      | job0 | place.global         | 0 | == report: reports/design/area.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/design/registers.rpt
+| LOG      | job0 | place.global         | 0 | == report: reports/design/high_fanout.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Registers: 9
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | == Cell usage
+| LOG      | job0 | place.global         | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | place.global         | 0 | ============================================================
+| LOG      | job0 | place.global         | 0 | Cell type report:                       Count       Area
+| LOG      | job0 | place.global         | 0 |   Tap cell                                  5       6.26
+| LOG      | job0 | place.global         | 0 |   Inverter                                  2       7.51
+| LOG      | job0 | place.global         | 0 |   Sequential cell                           9     225.22
+| LOG      | job0 | place.global         | 0 |   Multi-Input combinational cell           14      86.33
+| LOG      | job0 | place.global         | 0 |   Total                                    30     325.31
+| LOG      | job0 | place.global         | 0 | 
+| LOG      | job0 | place.global         | 0 | Cell instance report:
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__a21oi_1                  2      10.01
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__and3_1                   2      12.51
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__dfrtp_1                  9     225.22
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__inv_1                    2       7.51
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__nand2_1                  1       3.75
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__nand3_1                  1       5.00
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__nor2_1                   3      11.26
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__xnor2_1                  2      17.52
+| LOG      | job0 | place.global         | 0 |   sky130_fd_sc_hd__xor2_1                   3      26.28
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| LOG      | job0 | place.global         | 0 | [INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+| WARNING  | job0 | place.global         | 0 | 415: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| INFO     | job0 | place.global         | 0 | Number of errors: 0
+| INFO     | job0 | place.global         | 0 | Number of warnings: 1
+| INFO     | job0 | place.global         | 0 | Finished task in 3.29s

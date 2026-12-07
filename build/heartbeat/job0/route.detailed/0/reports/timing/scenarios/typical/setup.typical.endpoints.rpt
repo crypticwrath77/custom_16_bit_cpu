@@ -1,0 +1,37 @@
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+out (output)                            8.00    0.65    7.35 (MET)
+
+max_delay/setup group asynchronous
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.45    2.76    7.69 (MET)
+counter_reg[4]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.45    2.76    7.69 (MET)
+counter_reg[5]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.45    2.76    7.69 (MET)
+counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.45    2.76    7.69 (MET)
+counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.46    2.76    7.69 (MET)
+counter_reg[7]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.46    2.76    7.69 (MET)
+out$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.46    2.76    7.69 (MET)
+counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.46    2.76    7.69 (MET)
+counter_reg[1]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)   10.46    2.76    7.69 (MET)
+
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.19    1.44    8.75 (MET)
+counter_reg[6]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.19    1.37    8.82 (MET)
+out$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.23    1.39    8.83 (MET)
+counter_reg[5]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.18    1.31    8.87 (MET)
+counter_reg[4]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.19    1.24    8.95 (MET)
+counter_reg[3]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.18    1.07    9.11 (MET)
+counter_reg[2]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.19    0.99    9.19 (MET)
+counter_reg[1]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.19    0.88    9.31 (MET)
+counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   10.19    0.74    9.45 (MET)
+

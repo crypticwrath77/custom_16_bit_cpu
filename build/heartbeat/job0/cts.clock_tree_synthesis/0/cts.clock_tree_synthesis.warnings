@@ -1,0 +1,3 @@
+ 39: [WARNING CTS-0132] -balance_levels is obsolete.
+ 40: [WARNING CTS-0128] -obstruction_aware is obsolete.
+519: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.

@@ -1,0 +1,365 @@
+OpenSTA 3.2.0 d5af9d0162 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading netlist verilog: inputs/heartbeat.vg
+Defining timing scene: fast
+Defining timing scene: slow
+Defining timing scene: typical
+Reading SDC: /venv/lib/python3.12/site-packages/siliconcompiler/data/heartbeat/heartbeat.sdc
+Warning 441: heartbeat.sdc line 3, set_input_delay relative to a clock defined on the same port/pin not allowed.
+Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+SC_METRIC: timeunit
+n
+
+============================================================
+== Timing scenarios
+== report: reports/constraints/scenarios.rpt
+============================================================
+Timing scenarios:
+  fast:
+    libcorner: fast generic
+    pexcorner: typical
+    mode: 
+    checks: hold
+  slow:
+    libcorner: slow generic
+    pexcorner: typical
+    mode: 
+    checks: setup
+  typical:
+    libcorner: typical generic
+    pexcorner: typical
+    mode: 
+    checks: power
+
+SDC files loaded:
+  /venv/lib/python3.12/site-packages/siliconcompiler/data/heartbeat/heartbeat.sdc
+
+
+============================================================
+== Check timing setup
+============================================================
+report: reports/constraints/check_timing/generated_clocks.rpt
+report: reports/constraints/check_timing/loops.rpt
+report: reports/constraints/check_timing/multiple_clock.rpt
+report: reports/constraints/check_timing/no_clock.rpt
+report: reports/constraints/check_timing/no_input_delay.rpt
+report: reports/constraints/check_timing/no_output_delay.rpt
+report: reports/constraints/check_timing/unconstrained_endpoints.rpt
+
+============================================================
+== Setup timing
+== report: reports/timing/setup.rpt
+== report: reports/timing/setup.topN.rpt
+== report: reports/timing/setup.failing.rpt
+== report: reports/timing/setup.endpoints.rpt
+== report: reports/timing/worst_slack.setup.rpt
+== report: reports/timing/total_negative_slack.setup.rpt
+== report: reports/timing/scenarios/fast/setup.fast.rpt
+== report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+== report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+== report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+== report: reports/timing/scenarios/slow/setup.slow.rpt
+== report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+== report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+== report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+== report: reports/timing/scenarios/typical/setup.typical.rpt
+== report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+== report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+== report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+============================================================
+SC_METRIC: report_checks -path_delay max
+Startpoint: counter_reg[1]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: counter_reg[7]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ counter_reg[1]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     3    0.01    0.15    1.31    1.31 v counter_reg[1]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         counter_reg[1] (net)
+                  0.15    0.00    1.31 v _17_/B (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.16    0.76    2.07 v _17_/X (sky130_fd_sc_hd__and3_1)
+                                         _01_ (net)
+                  0.16    0.00    2.07 v _24_/C (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.16    0.83    2.90 v _24_/X (sky130_fd_sc_hd__and3_1)
+                                         _02_ (net)
+                  0.16    0.00    2.90 v _20_/C (sky130_fd_sc_hd__nand3_1)
+     2    0.01    0.35    0.39    3.29 ^ _20_/Y (sky130_fd_sc_hd__nand3_1)
+                                         _06_ (net)
+                  0.35    0.00    3.29 ^ _21_/B (sky130_fd_sc_hd__xnor2_1)
+     1    0.00    0.08    0.26    3.54 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+                                         _15_ (net)
+                  0.08    0.00    3.54 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  3.54   data arrival time
+
+                  0.00   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                          0.00   10.00   clock reconvergence pessimism
+                                 10.00 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                         -0.83    9.17   library setup time
+                                  9.17   data required time
+-----------------------------------------------------------------------------
+                                  9.17   data required time
+                                 -3.54   data arrival time
+-----------------------------------------------------------------------------
+                                  5.62   slack (MET)
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[0]$_DFF_PN0_
+          (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+Corner: fast
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+     9    0.03    0.00    0.00    2.00 ^ nreset (in)
+                                         nreset (net)
+                  0.00    0.00    2.00 ^ counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                  2.00   data arrival time
+
+                  0.00   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                          0.00   10.00   clock reconvergence pessimism
+                                 10.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.15   10.15   library recovery time
+                                 10.15   data required time
+-----------------------------------------------------------------------------
+                                 10.15   data required time
+                                 -2.00   data arrival time
+-----------------------------------------------------------------------------
+                                  8.15   slack (MET)
+
+
+
+SC_METRIC: setupslack
+worst slack max 5.62
+
+SC_METRIC: setuppaths
+0
+SC_METRIC: setuptns
+tns max 0.00
+
+
+============================================================
+== Hold timing
+== report: reports/timing/hold.rpt
+== report: reports/timing/hold.topN.rpt
+== report: reports/timing/hold.failing.rpt
+== report: reports/timing/hold.endpoints.rpt
+== report: reports/timing/worst_slack.hold.rpt
+== report: reports/timing/total_negative_slack.hold.rpt
+== report: reports/timing/scenarios/fast/hold.fast.rpt
+== report: reports/timing/scenarios/fast/hold.fast.topN.rpt
+== report: reports/timing/scenarios/fast/hold.fast.failing.rpt
+== report: reports/timing/scenarios/fast/hold.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.hold.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.hold.fast.rpt
+== report: reports/timing/scenarios/slow/hold.slow.rpt
+== report: reports/timing/scenarios/slow/hold.slow.topN.rpt
+== report: reports/timing/scenarios/slow/hold.slow.failing.rpt
+== report: reports/timing/scenarios/slow/hold.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.hold.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.hold.slow.rpt
+== report: reports/timing/scenarios/typical/hold.typical.rpt
+== report: reports/timing/scenarios/typical/hold.typical.topN.rpt
+== report: reports/timing/scenarios/typical/hold.typical.failing.rpt
+== report: reports/timing/scenarios/typical/hold.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.hold.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.hold.typical.rpt
+============================================================
+SC_METRIC: report_checks -path_delay min
+Startpoint: counter_reg[0]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: counter_reg[0]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+Corner: fast
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     4    0.01    0.08    0.24    0.24 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         counter_reg[0] (net)
+                  0.08    0.00    0.24 ^ _16_/A (sky130_fd_sc_hd__inv_1)
+     1    0.00    0.03    0.03    0.27 v _16_/Y (sky130_fd_sc_hd__inv_1)
+                                         _08_ (net)
+                  0.03    0.00    0.27 v counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  0.27   data arrival time
+
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                         -0.03   -0.03   library hold time
+                                 -0.03   data required time
+-----------------------------------------------------------------------------
+                                 -0.03   data required time
+                                 -0.27   data arrival time
+-----------------------------------------------------------------------------
+                                  0.29   slack (MET)
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[0]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+     9    0.03    0.00    0.00    2.00 ^ nreset (in)
+                                         nreset (net)
+                  0.00    0.00    2.00 ^ counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                  2.00   data arrival time
+
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          1.27    1.27   library removal time
+                                  1.27   data required time
+-----------------------------------------------------------------------------
+                                  1.27   data required time
+                                 -2.00   data arrival time
+-----------------------------------------------------------------------------
+                                  0.73   slack (MET)
+
+
+
+SC_METRIC: holdslack
+worst slack min 0.29
+
+SC_METRIC: holdpaths
+0
+SC_METRIC: holdtns
+tns min 0.00
+
+
+============================================================
+== Unconstrained paths
+== report: reports/timing/unconstrained.rpt
+== report: reports/timing/unconstrained.topN.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+============================================================
+No paths found.
+
+
+============================================================
+== Clock skew
+== report: reports/clocks/skew.setup.rpt
+== report: reports/clocks/skew.hold.rpt
+============================================================
+SC_METRIC: setupskew
+Clock clk
+ 0.0000 source latency counter_reg[0]$_DFF_PN0_/CLK ^
+ 0.0000 target latency counter_reg[0]$_DFF_PN0_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.0000 setup skew
+
+
+SC_METRIC: holdskew
+Clock clk
+ 0.0000 source latency counter_reg[0]$_DFF_PN0_/CLK ^
+ 0.0000 target latency counter_reg[0]$_DFF_PN0_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.0000 hold skew
+
+
+
+============================================================
+== DRV violators
+== report: reports/checks/drv_violators.rpt
+============================================================
+SC_METRIC: drvs
+
+
+============================================================
+== Fmax
+== report: reports/clocks/fmax.rpt
+============================================================
+SC_METRIC: fmax
+clk fmax = 228.57 MHz
+fmax = 228.57 MHz
+SC_METRIC: logicdepth
+5
+
+============================================================
+== Power
+============================================================
+SC_METRIC: power
+Power for scene: typical
+report: reports/power/typical.rpt
+Warning 2402: power activity propagation through registers did not converge after 50 passes.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.71e-05   0.00e+00   5.31e-08   3.71e-05 100.0%
+Combinational          0.00e+00   0.00e+00   4.93e-11   4.93e-11   0.0%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.71e-05   0.00e+00   5.32e-08   3.71e-05 100.0%
+                          99.9%       0.0%       0.1%
+
+
+============================================================
+== Design statistics
+== report: reports/design/area.rpt
+== report: reports/design/registers.rpt
+== report: reports/design/high_fanout.rpt
+== report: reports/design/logic_depth.rpt
+============================================================
+SC_METRIC: cells
+25
+SC_METRIC: cellarea
+319.05600000000004
+SC_METRIC: nets
+27
+SC_METRIC: registers
+9
+SC_METRIC: buffers
+0
+SC_METRIC: inverters
+2
+SC_METRIC: pins
+3
+SC_METRIC: unconstrained
+0

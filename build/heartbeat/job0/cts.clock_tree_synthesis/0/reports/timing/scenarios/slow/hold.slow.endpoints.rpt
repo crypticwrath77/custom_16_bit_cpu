@@ -1,0 +1,31 @@
+min_delay/hold group asynchronous
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.44    2.00   -0.44 (VIOLATED)
+counter_reg[5]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.44    2.00   -0.44 (VIOLATED)
+counter_reg[4]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.44    2.00   -0.44 (VIOLATED)
+counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.44    2.00   -0.44 (VIOLATED)
+counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.41    2.00   -0.41 (VIOLATED)
+counter_reg[7]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.41    2.00   -0.41 (VIOLATED)
+counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.41    2.00   -0.41 (VIOLATED)
+counter_reg[1]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.41    2.00   -0.41 (VIOLATED)
+out$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    2.41    2.00   -0.41 (VIOLATED)
+
+min_delay/hold group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.90    2.61    1.70 (MET)
+counter_reg[6]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.91    2.61    1.71 (MET)
+counter_reg[1]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.90    2.67    1.77 (MET)
+counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.96    2.73    1.77 (MET)
+counter_reg[5]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.92    2.70    1.78 (MET)
+counter_reg[3]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.92    2.71    1.78 (MET)
+counter_reg[4]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.93    2.75    1.83 (MET)
+counter_reg[2]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.93    2.76    1.83 (MET)
+out$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)    0.92    2.76    1.84 (MET)
+out (output)                           -2.00    2.24    4.24 (MET)
+

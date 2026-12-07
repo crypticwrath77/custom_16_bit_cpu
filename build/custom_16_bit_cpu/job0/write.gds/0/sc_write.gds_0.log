@@ -1,0 +1,155 @@
+| INFO     | job0 | write.gds            | 0 | Running in /sc_work/build/custom_16_bit_cpu/job0/write.gds/0
+| INFO     | job0 | write.gds            | 0 | Tool 'klayout' found with version '0.30.14' in directory '/usr/bin'
+| INFO     | job0 | write.gds            | 0 | klayout -z -nc -rx -r /venv/lib/python3.12/site-packages/siliconcompiler/tools/klayout/scripts/klayout_export.py -rd SC_KLAYOUT_ROOT=/venv/lib/python3.12/site-packages/siliconcompiler/tools/klayout/scripts -rd SC_TOOLS_ROOT=/venv/lib/python3.12/site-packages/siliconcompiler/tools -rd SC_ROOT=/venv/lib/python3.12/site-packages/siliconcompiler
+| LOG      | job0 | write.gds            | 0 | [INFO] Loading technology file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/base/setup/klayout/skywater130.lyt
+| LOG      | job0 | write.gds            | 0 | [INFO] Technology database units are: 0.001um
+| LOG      | job0 | write.gds            | 0 | [INFO] LEF file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+| LOG      | job0 | write.gds            | 0 | [INFO] LEF file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/base/apr/sky130_fd_sc.tlef
+| LOG      | job0 | write.gds            | 0 | [INFO] Layout file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/gds/sky130_fd_sc_hd.gds
+| LOG      | job0 | write.gds            | 0 | [INFO] Layer properties: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/base/setup/klayout/sky130A.lyp
+| LOG      | job0 | write.gds            | 0 | [INFO] Read in 134 cells from DEF file
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a2111oi_0
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a211o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a211oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21boi_0
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21o_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21oi_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21oi_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a221o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a221oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a221oi_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a222oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a22o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a22o_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a22o_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a22oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a22oi_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a22oi_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a2bb2oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a2bb2oi_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a311o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a311oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a31o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a31oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a31oi_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a32o_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a32oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a41oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and2_0
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and3b_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and4_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and4_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_12
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_16
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_6
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__buf_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__bufbuf_16
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkbuf_16
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkinv_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkinv_16
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkinv_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkinv_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkinvlp_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkinvlp_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__conb_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__dfxtp_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__diode_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__edfxtp_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_12
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_16
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_6
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__maj3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__maj3_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__maj3_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__mux2_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__mux2_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__mux2i_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__mux2i_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__mux4_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2b_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2b_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand3_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand3b_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand4_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand4_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand4b_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2b_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2b_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor3_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor3_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor3b_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor4_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor4_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o2111ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o211a_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o211ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21a_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21a_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21a_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21ai_0
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21ai_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21ai_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o21bai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o221ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o22a_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o22a_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o22ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o22ai_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o311a_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o311ai_0
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o31a_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o31ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o31ai_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o32a_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o32ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o32ai_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__o41ai_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__or2_0
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__or2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__or2_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__or2_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__or3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__or4_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__tapvpwrvgnd_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xnor2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xnor2_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xnor2_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xor2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xor2_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xor2_4
+| LOG      | job0 | write.gds            | 0 | [INFO] Copying toplevel cell 'cpu'
+| LOG      | job0 | write.gds            | 0 | [INFO] Checking for missing GDS/OAS...
+| LOG      | job0 | write.gds            | 0 | [INFO] All LEF cells have matching GDS/OAS cells
+| LOG      | job0 | write.gds            | 0 | [INFO] Checking for orphan cell in the final layout...
+| LOG      | job0 | write.gds            | 0 | [INFO] Writing out GDS/OAS 'outputs/cpu.gds.gz'
+| LOG      | job0 | write.gds            | 0 | [INFO] Opening outputs/cpu.gds.gz
+| LOG      | job0 | write.gds            | 0 | [INFO] Turning off layer: areaid.standardc - 81/4 : 81/4
+| LOG      | job0 | write.gds            | 0 | [INFO] Saving screenshot ((-6.5486, -6.5486), (661.4035, 661.4035)) to outputs/cpu.png
+| INFO     | job0 | write.gds            | 0 | Number of errors: 0
+| INFO     | job0 | write.gds            | 0 | Number of warnings: 0
+| INFO     | job0 | write.gds            | 0 | Finished task in 12.20s

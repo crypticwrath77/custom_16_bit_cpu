@@ -1,0 +1,131 @@
+| INFO     | job0 | floorplan.power_grid | 0 | Running in /sc_work/build/heartbeat/job0/floorplan.power_grid/0
+| INFO     | job0 | floorplan.power_grid | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | floorplan.power_grid | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_power_grid.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | floorplan.power_grid | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | floorplan.power_grid | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | floorplan.power_grid | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | floorplan.power_grid | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | floorplan.power_grid | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | floorplan.power_grid | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | floorplan.power_grid | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | floorplan.power_grid | 0 | Reading ODB: inputs/heartbeat.odb.gz
+| LOG      | job0 | floorplan.power_grid | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | floorplan.power_grid | 0 | Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | floorplan.power_grid | 0 | Sourcing PDNGEN configuration: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/apr/openroad/pdngen.tcl
+| LOG      | job0 | floorplan.power_grid | 0 | pdngen siliconcompiler arguments: -failed_via_report reports/checks/heartbeat.pdngen_failed_vias.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO PDN-0001] Inserting grid: grid
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO PDN-0500] Runtime: 0.03s
+| LOG      | job0 | floorplan.power_grid | 0 | Check supply net: VDD
+| LOG      | job0 | floorplan.power_grid | 0 | check_power_grid siliconcompiler arguments: -floorplanning -error_file reports/checks/check_power_grid_VDD.rpt -net VDD
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO PSM-0040] All shapes on net VDD are connected.
+| LOG      | job0 | floorplan.power_grid | 0 | Check supply net: VSS
+| LOG      | job0 | floorplan.power_grid | 0 | check_power_grid siliconcompiler arguments: -floorplanning -error_file reports/checks/check_power_grid_VSS.rpt -net VSS
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO PSM-0040] All shapes on net VSS are connected.
+| LOG      | job0 | floorplan.power_grid | 0 | Writing database: outputs/heartbeat.odb.gz
+| LOG      | job0 | floorplan.power_grid | 0 | Writing DEF: outputs/heartbeat.def.gz
+| LOG      | job0 | floorplan.power_grid | 0 | Writing netlist: outputs/heartbeat.vg
+| LOG      | job0 | floorplan.power_grid | 0 | Writing LEC netlist: outputs/heartbeat.lec.vg
+| LOG      | job0 | floorplan.power_grid | 0 | Writing SDC: outputs/heartbeat.sdc
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | == Timing scenarios
+| LOG      | job0 | floorplan.power_grid | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | Timing scenarios:
+| LOG      | job0 | floorplan.power_grid | 0 |   fast:
+| LOG      | job0 | floorplan.power_grid | 0 |     libcorner: fast generic
+| LOG      | job0 | floorplan.power_grid | 0 |     pexcorner: typical
+| LOG      | job0 | floorplan.power_grid | 0 |     mode:
+| LOG      | job0 | floorplan.power_grid | 0 |     checks: hold
+| LOG      | job0 | floorplan.power_grid | 0 |   slow:
+| LOG      | job0 | floorplan.power_grid | 0 |     libcorner: slow generic
+| LOG      | job0 | floorplan.power_grid | 0 |     pexcorner: typical
+| LOG      | job0 | floorplan.power_grid | 0 |     mode:
+| LOG      | job0 | floorplan.power_grid | 0 |     checks: setup
+| LOG      | job0 | floorplan.power_grid | 0 |   typical:
+| LOG      | job0 | floorplan.power_grid | 0 |     libcorner: typical generic
+| LOG      | job0 | floorplan.power_grid | 0 |     pexcorner: typical
+| LOG      | job0 | floorplan.power_grid | 0 |     mode:
+| LOG      | job0 | floorplan.power_grid | 0 |     checks: power
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | SDC files loaded:
+| LOG      | job0 | floorplan.power_grid | 0 |   (**sc_default_mode**) inputs/heartbeat.sdc
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | == Floating nets
+| LOG      | job0 | floorplan.power_grid | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | == Overdriven nets
+| LOG      | job0 | floorplan.power_grid | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | == Clock properties
+| LOG      | job0 | floorplan.power_grid | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | Clock                   Period          Waveform
+| LOG      | job0 | floorplan.power_grid | 0 | ----------------------------------------------------
+| LOG      | job0 | floorplan.power_grid | 0 | clk                      10.00        0.00      5.00
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | == Design area
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | Design area 325 um^2 48% utilization.
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | == Cell usage
+| LOG      | job0 | floorplan.power_grid | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | floorplan.power_grid | 0 | ============================================================
+| LOG      | job0 | floorplan.power_grid | 0 | Cell type report:                       Count       Area
+| LOG      | job0 | floorplan.power_grid | 0 |   Tap cell                                  5       6.26
+| LOG      | job0 | floorplan.power_grid | 0 |   Inverter                                  2       7.51
+| LOG      | job0 | floorplan.power_grid | 0 |   Sequential cell                           9     225.22
+| LOG      | job0 | floorplan.power_grid | 0 |   Multi-Input combinational cell           14      86.33
+| LOG      | job0 | floorplan.power_grid | 0 |   Total                                    30     325.31
+| LOG      | job0 | floorplan.power_grid | 0 | 
+| LOG      | job0 | floorplan.power_grid | 0 | Cell instance report:
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__a21oi_1                  2      10.01
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__and3_1                   2      12.51
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__dfrtp_1                  9     225.22
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__inv_1                    2       7.51
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__nand2_1                  1       3.75
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__nand3_1                  1       5.00
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__nor2_1                   3      11.26
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__xnor2_1                  2      17.52
+| LOG      | job0 | floorplan.power_grid | 0 |   sky130_fd_sc_hd__xor2_1                   3      26.28
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+| LOG      | job0 | floorplan.power_grid | 0 | [INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+| INFO     | job0 | floorplan.power_grid | 0 | Number of errors: 0
+| INFO     | job0 | floorplan.power_grid | 0 | Number of warnings: 0
+| INFO     | job0 | floorplan.power_grid | 0 | Finished task in 2.03s

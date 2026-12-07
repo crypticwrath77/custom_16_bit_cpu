@@ -1,0 +1,815 @@
+| INFO     | job0 | route.detailed       | 0 | Running in /sc_work/build/heartbeat/job0/route.detailed/0
+| INFO     | job0 | route.detailed       | 0 | Tool 'openroad' found with version '26Q4-3009-gd0bead1168' in directory '/sc_tools/bin'
+| INFO     | job0 | route.detailed       | 0 | openroad /venv/lib/python3.12/site-packages/siliconcompiler/tools/openroad/scripts/apr/sc_detailed_route.tcl -no_init -threads 10 -metrics reports/metrics.json -exit
+| LOG      | job0 | route.detailed       | 0 | OpenROAD 26Q4-3009-gd0bead1168
+| LOG      | job0 | route.detailed       | 0 | Features included (+) or not (-): -GPU +GUI
+| LOG      | job0 | route.detailed       | 0 | This program is licensed under the BSD-3 license. See the LICENSE file for details.
+| LOG      | job0 | route.detailed       | 0 | Components of this program may be licensed under more restrictive licenses which must be honored.
+| LOG      | job0 | route.detailed       | 0 | [INFO ORD-0030] Using 10 thread(s).
+| LOG      | job0 | route.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | route.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | route.detailed       | 0 | Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | route.detailed       | 0 | Reading ODB: inputs/heartbeat.odb.gz
+| LOG      | job0 | route.detailed       | 0 | Creating mode: **sc_default_mode**
+| LOG      | job0 | route.detailed       | 0 | Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0010] Creating scene: fast
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0010] Creating scene: slow
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0010] Creating scene: typical
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]   with mode: **sc_default_mode**
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]   with liberty files (1):
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for default scenes
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for fast
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for slow
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting parasitic estimation for typical
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Using met5 for clock parasitics estimation
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Using met3 for signal parasitics estimation
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+| LOG      | job0 | route.detailed       | 0 | detailed_route siliconcompiler arguments: -drc_report_iter_step 5 -save_guide_updates -output_drc reports/checks/heartbeat.drc.rpt -verbose 1
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0149] Reading tech and libs.
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+| LOG      | job0 | route.detailed       | 0 | [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Units:                1000
+| LOG      | job0 | route.detailed       | 0 | Number of layers:     13
+| LOG      | job0 | route.detailed       | 0 | Number of macros:     437
+| LOG      | job0 | route.detailed       | 0 | Number of vias:       29
+| LOG      | job0 | route.detailed       | 0 | Number of viarulegen: 25
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0150] Reading design.
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Design:                   heartbeat
+| LOG      | job0 | route.detailed       | 0 | Die area:                 ( 0 0 ) ( 30240 30240 )
+| LOG      | job0 | route.detailed       | 0 | Number of track patterns: 12
+| LOG      | job0 | route.detailed       | 0 | Number of DEF vias:       0
+| LOG      | job0 | route.detailed       | 0 | Number of components:     95
+| LOG      | job0 | route.detailed       | 0 | Number of terminals:      5
+| LOG      | job0 | route.detailed       | 0 | Number of snets:          2
+| LOG      | job0 | route.detailed       | 0 | Number of nets:           31
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0167] List of default vias:
+| LOG      | job0 | route.detailed       | 0 |   Layer via
+| LOG      | job0 | route.detailed       | 0 |     default via: M1M2_PR
+| LOG      | job0 | route.detailed       | 0 |   Layer via2
+| LOG      | job0 | route.detailed       | 0 |     default via: M2M3_PR
+| LOG      | job0 | route.detailed       | 0 |   Layer via3
+| LOG      | job0 | route.detailed       | 0 |     default via: M3M4_PR
+| LOG      | job0 | route.detailed       | 0 |   Layer via4
+| LOG      | job0 | route.detailed       | 0 |     default via: M4M5_PR
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0162] Library cell analysis.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0163] Instance analysis.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0164] Number of unique instances = 23.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0168] Init region query.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete FR_MASTERSLICE.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete licon.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete li1.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete mcon.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete met1.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete via.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete met2.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete via2.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete met3.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete via3.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete met4.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete via4.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0024]   Complete met5.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] licon shape region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] li1 shape region query size = 1550.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] mcon shape region query size = 54.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] met1 shape region query size = 346.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] via shape region query size = 100.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] met2 shape region query size = 60.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] via2 shape region query size = 80.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] met3 shape region query size = 63.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] via3 shape region query size = 80.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] met4 shape region query size = 32.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] via4 shape region query size = 8.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0033] met5 shape region query size = 16.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0165] Start pin access.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0078]   Complete 89 pins.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0081]   Complete 23 unique inst patterns.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0084]   Complete 16 groups.
+| LOG      | job0 | route.detailed       | 0 | #scanned instances     = 95
+| LOG      | job0 | route.detailed       | 0 | #unique  instances     = 23
+| LOG      | job0 | route.detailed       | 0 | #stdCellGenAp          = 442
+| LOG      | job0 | route.detailed       | 0 | #stdCellValidPlanarAp  = 8
+| LOG      | job0 | route.detailed       | 0 | #stdCellValidViaAp     = 283
+| LOG      | job0 | route.detailed       | 0 | #stdCellPinNoAp        = 0
+| LOG      | job0 | route.detailed       | 0 | #stdCellPinCnt         = 96
+| LOG      | job0 | route.detailed       | 0 | #instTermValidViaApCnt = 0
+| LOG      | job0 | route.detailed       | 0 | #macroGenAp            = 0
+| LOG      | job0 | route.detailed       | 0 | #macroValidPlanarAp    = 0
+| LOG      | job0 | route.detailed       | 0 | #macroValidViaAp       = 0
+| LOG      | job0 | route.detailed       | 0 | #macroNoAp             = 0
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0166] Complete pin access.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 195.77 (MB), peak = 344.93 (MB)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0157] Number of guides:     157
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0169] Post process guides.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0176] GCELLGRID X 0 DO 4 STEP 6900 ;
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0177] GCELLGRID Y 0 DO 4 STEP 6900 ;
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete FR_MASTERSLICE.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete licon.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete li1.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete mcon.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete met1.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete via.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete met2.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete via2.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete met3.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete via3.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete met4.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete via4.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0028]   Complete met5.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0178] Init guide query.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete licon (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete li1 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete mcon (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete met1 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete via (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete met2 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete via2 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete met3 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete via3 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete met4 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete via4 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0035]   Complete met5 (guide).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] licon guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] li1 guide region query size = 59.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] mcon guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] met1 guide region query size = 45.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] via guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] met2 guide region query size = 19.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] via2 guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] met3 guide region query size = 3.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] via3 guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] met4 guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] via4 guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0036] met5 guide region query size = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0179] Init gr pin query.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 198.18 (MB), peak = 344.93 (MB)
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0181] Start track assignment.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0184] Done with 78 vertical wires in 1 frboxes and 48 horizontal wires in 1 frboxes.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0186] Done with 5 vertical wires in 1 frboxes and 9 horizontal wires in 1 frboxes.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0182] Complete track assignment.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 198.57 (MB), peak = 344.93 (MB)
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0187] Start routing data preparation.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 198.58 (MB), peak = 344.93 (MB)
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0194] Start detail routing.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0195] Start 0th optimization iteration.
+| LOG      | job0 | route.detailed       | 0 |     Completing 100% with 4 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 209.96 (MB).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0199]   Number of violations = 4.
+| LOG      | job0 | route.detailed       | 0 | Viol/Layer        mcon   met1
+| LOG      | job0 | route.detailed       | 0 | Cut Spacing          1      0
+| LOG      | job0 | route.detailed       | 0 | Metal Spacing        0      3
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 230.40 (MB), peak = 521.54 (MB)
+| LOG      | job0 | route.detailed       | 0 | Total wire length = 382 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER li1 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met1 = 242 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met2 = 119 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met3 = 21 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met4 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met5 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total number of vias = 153.
+| LOG      | job0 | route.detailed       | 0 | Up-via summary (total 153):
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |  FR_MASTERSLICE      0
+| LOG      | job0 | route.detailed       | 0 |             li1     88
+| LOG      | job0 | route.detailed       | 0 |            met1     60
+| LOG      | job0 | route.detailed       | 0 |            met2      5
+| LOG      | job0 | route.detailed       | 0 |            met3      0
+| LOG      | job0 | route.detailed       | 0 |            met4      0
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |                153
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0195] Start 1st optimization iteration.
+| LOG      | job0 | route.detailed       | 0 |     Completing 100% with 1 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 230.42 (MB).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0199]   Number of violations = 1.
+| LOG      | job0 | route.detailed       | 0 | Viol/Layer        met1
+| LOG      | job0 | route.detailed       | 0 | Metal Spacing        1
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 524.43 (MB), peak = 523.57 (MB)
+| LOG      | job0 | route.detailed       | 0 | Total wire length = 381 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER li1 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met1 = 242 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met2 = 119 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met3 = 19 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met4 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met5 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total number of vias = 154.
+| LOG      | job0 | route.detailed       | 0 | Up-via summary (total 154):
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |  FR_MASTERSLICE      0
+| LOG      | job0 | route.detailed       | 0 |             li1     88
+| LOG      | job0 | route.detailed       | 0 |            met1     61
+| LOG      | job0 | route.detailed       | 0 |            met2      5
+| LOG      | job0 | route.detailed       | 0 |            met3      0
+| LOG      | job0 | route.detailed       | 0 |            met4      0
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |                154
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0195] Start 2nd optimization iteration.
+| LOG      | job0 | route.detailed       | 0 |     Completing 20% with 1 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 524.44 (MB).
+| LOG      | job0 | route.detailed       | 0 |     Completing 50% with 1 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 524.44 (MB).
+| LOG      | job0 | route.detailed       | 0 |     Completing 70% with 1 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 526.45 (MB).
+| LOG      | job0 | route.detailed       | 0 |     Completing 100% with 3 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 526.45 (MB).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0199]   Number of violations = 3.
+| LOG      | job0 | route.detailed       | 0 | Viol/Layer        met1
+| LOG      | job0 | route.detailed       | 0 | Metal Spacing        3
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 526.45 (MB), peak = 525.57 (MB)
+| LOG      | job0 | route.detailed       | 0 | Total wire length = 381 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER li1 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met1 = 242 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met2 = 119 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met3 = 19 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met4 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met5 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total number of vias = 154.
+| LOG      | job0 | route.detailed       | 0 | Up-via summary (total 154):
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |  FR_MASTERSLICE      0
+| LOG      | job0 | route.detailed       | 0 |             li1     88
+| LOG      | job0 | route.detailed       | 0 |            met1     61
+| LOG      | job0 | route.detailed       | 0 |            met2      5
+| LOG      | job0 | route.detailed       | 0 |            met3      0
+| LOG      | job0 | route.detailed       | 0 |            met4      0
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |                154
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0195] Start 3rd guides tiles iteration.
+| LOG      | job0 | route.detailed       | 0 |     Completing 100% with 0 violations.
+| LOG      | job0 | route.detailed       | 0 |     elapsed time = 00:00:00, memory = 526.46 (MB).
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0199]   Number of violations = 0.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 526.46 (MB), peak = 525.57 (MB)
+| LOG      | job0 | route.detailed       | 0 | Total wire length = 379 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER li1 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met1 = 238 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met2 = 120 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met3 = 19 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met4 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met5 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total number of vias = 156.
+| LOG      | job0 | route.detailed       | 0 | Up-via summary (total 156):
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |  FR_MASTERSLICE      0
+| LOG      | job0 | route.detailed       | 0 |             li1     88
+| LOG      | job0 | route.detailed       | 0 |            met1     63
+| LOG      | job0 | route.detailed       | 0 |            met2      5
+| LOG      | job0 | route.detailed       | 0 |            met3      0
+| LOG      | job0 | route.detailed       | 0 |            met4      0
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |                156
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0198] Complete detail routing.
+| LOG      | job0 | route.detailed       | 0 | Total wire length = 379 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER li1 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met1 = 238 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met2 = 120 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met3 = 19 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met4 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total wire length on LAYER met5 = 0 um.
+| LOG      | job0 | route.detailed       | 0 | Total number of vias = 156.
+| LOG      | job0 | route.detailed       | 0 | Up-via summary (total 156):
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |  FR_MASTERSLICE      0
+| LOG      | job0 | route.detailed       | 0 |             li1     88
+| LOG      | job0 | route.detailed       | 0 |            met1     63
+| LOG      | job0 | route.detailed       | 0 |            met2      5
+| LOG      | job0 | route.detailed       | 0 |            met3      0
+| LOG      | job0 | route.detailed       | 0 |            met4      0
+| LOG      | job0 | route.detailed       | 0 | ----------------------
+| LOG      | job0 | route.detailed       | 0 |                156
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 526.52 (MB), peak = 525.70 (MB)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0180] Post processing.
+| LOG      | job0 | route.detailed       | 0 | [INFO DRT-0501] Runtime: 1.67s
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Deleted 0 routing obstructions
+| LOG      | job0 | route.detailed       | 0 | Writing database: outputs/heartbeat.odb.gz
+| LOG      | job0 | route.detailed       | 0 | Writing DEF: outputs/heartbeat.def.gz
+| LOG      | job0 | route.detailed       | 0 | Writing netlist: outputs/heartbeat.vg
+| LOG      | job0 | route.detailed       | 0 | Writing LEC netlist: outputs/heartbeat.lec.vg
+| LOG      | job0 | route.detailed       | 0 | Writing SDC: outputs/heartbeat.sdc
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Timing scenarios
+| LOG      | job0 | route.detailed       | 0 | == report: reports/constraints/scenarios.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Timing scenarios:
+| LOG      | job0 | route.detailed       | 0 |   fast:
+| LOG      | job0 | route.detailed       | 0 |     libcorner: fast generic
+| LOG      | job0 | route.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | route.detailed       | 0 |     mode:
+| LOG      | job0 | route.detailed       | 0 |     checks: hold
+| LOG      | job0 | route.detailed       | 0 |   slow:
+| LOG      | job0 | route.detailed       | 0 |     libcorner: slow generic
+| LOG      | job0 | route.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | route.detailed       | 0 |     mode:
+| LOG      | job0 | route.detailed       | 0 |     checks: setup
+| LOG      | job0 | route.detailed       | 0 |   typical:
+| LOG      | job0 | route.detailed       | 0 |     libcorner: typical generic
+| LOG      | job0 | route.detailed       | 0 |     pexcorner: typical
+| LOG      | job0 | route.detailed       | 0 |     mode:
+| LOG      | job0 | route.detailed       | 0 |     checks: power
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | SDC files loaded:
+| LOG      | job0 | route.detailed       | 0 |   (**sc_default_mode**) inputs/heartbeat.sdc
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Setup timing
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/setup.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/setup.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/setup.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/setup.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/worst_slack.setup.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/total_negative_slack.setup.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/setup.histogram.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | route.detailed       | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.detailed       | 0 | Endpoint: counter_reg[7]$_DFF_PN0_
+| LOG      | job0 | route.detailed       | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.detailed       | 0 | Path Group: clk
+| LOG      | job0 | route.detailed       | 0 | Path Type: max
+| LOG      | job0 | route.detailed       | 0 | Corner: slow
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.35    0.36    0.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.35    0.00    0.36 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.52    0.68    1.04 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.52    0.00    1.04 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |      4    0.01    0.35    1.57    2.61 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.35    0.00    2.61 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.detailed       | 0 |      4    0.01    0.43    0.77    3.38 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.detailed       | 0 |                                          _01_ (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.43    0.00    3.38 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.detailed       | 0 |      4    0.01    0.42    0.83    4.21 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+| LOG      | job0 | route.detailed       | 0 |                                          _02_ (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.42    0.00    4.21 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.22    0.43    4.64 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+| LOG      | job0 | route.detailed       | 0 |                                          _06_ (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.22    0.00    4.64 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.09    0.43    5.07 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+| LOG      | job0 | route.detailed       | 0 |                                          _15_ (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.09    0.00    5.07 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                                   5.07   data arrival time
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 |                          10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00   10.00   clock source latency
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00   10.00 ^ clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.35    0.36   10.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.35    0.00   10.36 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.52    0.68   11.04 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.52    0.00   11.04 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                           0.00   11.04   clock reconvergence pessimism
+| LOG      | job0 | route.detailed       | 0 |                          -0.61   10.43   library setup time
+| LOG      | job0 | route.detailed       | 0 |                                  10.43   data required time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                  10.43   data required time
+| LOG      | job0 | route.detailed       | 0 |                                  -5.07   data arrival time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                   5.36   slack (MET)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | route.detailed       | 0 | Endpoint: counter_reg[3]$_DFF_PN0_
+| LOG      | job0 | route.detailed       | 0 |           (recovery check against rising-edge clock clk)
+| LOG      | job0 | route.detailed       | 0 | Path Group: asynchronous
+| LOG      | job0 | route.detailed       | 0 | Path Type: max
+| LOG      | job0 | route.detailed       | 0 | Corner: slow
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock network delay (propagated)
+| LOG      | job0 | route.detailed       | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | route.detailed       | 0 |                                          nreset (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    2.00 ^ hold1/A (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.detailed       | 0 |      9    0.03    1.05    2.56    4.56 ^ hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.detailed       | 0 |                                          net1 (net)
+| LOG      | job0 | route.detailed       | 0 |                   1.05    0.00    4.56 ^ counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                                   4.56   data arrival time
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 |                          10.00   10.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00   10.00   clock source latency
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00   10.00 ^ clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.35    0.36   10.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.35    0.00   10.36 ^ clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.51    0.67   11.03 ^ clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_1__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.51    0.00   11.03 ^ counter_reg[3]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                           0.00   11.03   clock reconvergence pessimism
+| LOG      | job0 | route.detailed       | 0 |                           0.64   11.67   library recovery time
+| LOG      | job0 | route.detailed       | 0 |                                  11.67   data required time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                  11.67   data required time
+| LOG      | job0 | route.detailed       | 0 |                                  -4.56   data arrival time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                   7.11   slack (MET)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | worst slack max 5.36
+| LOG      | job0 | route.detailed       | 0 | tns max 0.00
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Hold timing
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/hold.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/hold.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/hold.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/hold.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/worst_slack.hold.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/total_negative_slack.hold.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/hold.histogram.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/hold.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/hold.fast.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/hold.fast.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/hold.fast.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/worst_slack.hold.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/total_negative_slack.hold.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/hold.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/hold.slow.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/hold.slow.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/hold.slow.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/worst_slack.hold.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/total_negative_slack.hold.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/hold.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/hold.typical.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/hold.typical.failing.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/hold.typical.endpoints.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/worst_slack.hold.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/total_negative_slack.hold.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Startpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | route.detailed       | 0 |             (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.detailed       | 0 | Endpoint: counter_reg[0]$_DFF_PN0_
+| LOG      | job0 | route.detailed       | 0 |           (rising edge-triggered flip-flop clocked by clk)
+| LOG      | job0 | route.detailed       | 0 | Path Group: clk
+| LOG      | job0 | route.detailed       | 0 | Path Type: min
+| LOG      | job0 | route.detailed       | 0 | Corner: fast
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.07    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.07    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.11    0.12    0.19 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.11    0.00    0.19 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |      4    0.01    0.09    0.28    0.47 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                                          counter_reg[0] (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.09    0.00    0.47 ^ _16_/A (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.03    0.03    0.49 v _16_/Y (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.detailed       | 0 |                                          _08_ (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.03    0.00    0.49 v counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                                   0.49   data arrival time
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.07    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.07    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.11    0.12    0.19 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.11    0.00    0.19 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.19   clock reconvergence pessimism
+| LOG      | job0 | route.detailed       | 0 |                          -0.01    0.18   library hold time
+| LOG      | job0 | route.detailed       | 0 |                                   0.18   data required time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                   0.18   data required time
+| LOG      | job0 | route.detailed       | 0 |                                  -0.49   data arrival time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                   0.32   slack (MET)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Startpoint: nreset (input port clocked by clk)
+| LOG      | job0 | route.detailed       | 0 | Endpoint: counter_reg[1]$_DFF_PN0_ (removal check against rising-edge clock clk)
+| LOG      | job0 | route.detailed       | 0 | Path Group: asynchronous
+| LOG      | job0 | route.detailed       | 0 | Path Type: min
+| LOG      | job0 | route.detailed       | 0 | Corner: slow
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock network delay (propagated)
+| LOG      | job0 | route.detailed       | 0 |                           2.00    2.00 ^ input external delay
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    2.00 ^ nreset (in)
+| LOG      | job0 | route.detailed       | 0 |                                          nreset (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    2.00 ^ hold1/A (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.detailed       | 0 |      9    0.03    1.05    2.56    4.56 ^ hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+| LOG      | job0 | route.detailed       | 0 |                                          net1 (net)
+| LOG      | job0 | route.detailed       | 0 |                   1.05    0.00    4.56 ^ counter_reg[1]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                                   4.56   data arrival time
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock clk (rise edge)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    0.00   clock source latency
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    0.00 ^ clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.35    0.36    0.36 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.35    0.00    0.36 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.52    0.68    1.04 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_0__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.52    0.00    1.04 ^ counter_reg[1]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+| LOG      | job0 | route.detailed       | 0 |                           0.00    1.04   clock reconvergence pessimism
+| LOG      | job0 | route.detailed       | 0 |                           2.07    3.11   library removal time
+| LOG      | job0 | route.detailed       | 0 |                                   3.11   data required time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                   3.11   data required time
+| LOG      | job0 | route.detailed       | 0 |                                  -4.56   data arrival time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |                                   1.45   slack (MET)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | worst slack min 0.32
+| LOG      | job0 | route.detailed       | 0 | tns min 0.00
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Unconstrained paths
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/unconstrained.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/unconstrained.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Startpoint: clk (clock source 'clk')
+| LOG      | job0 | route.detailed       | 0 | Endpoint: clkload0/Y (internal pin)
+| LOG      | job0 | route.detailed       | 0 | Path Group: unconstrained
+| LOG      | job0 | route.detailed       | 0 | Path Type: max
+| LOG      | job0 | route.detailed       | 0 | Corner: slow
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Fanout     Cap    Slew   Delay    Time   Description
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 |      1    0.00    0.00    0.00    5.00 v clk (in)
+| LOG      | job0 | route.detailed       | 0 |                                          clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.00    0.00    5.00 v clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      2    0.01    0.11    0.29    5.29 v clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_0_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.11    0.00    5.29 v clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |      5    0.01    0.14    0.39    5.68 v clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+| LOG      | job0 | route.detailed       | 0 |                                          clknet_1_1__leaf_clk (net)
+| LOG      | job0 | route.detailed       | 0 |                   0.14    0.00    5.68 v clkload0/A (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.detailed       | 0 |      0    0.00    0.04    0.13    5.81 ^ clkload0/Y (sky130_fd_sc_hd__inv_1)
+| LOG      | job0 | route.detailed       | 0 |                                          (unconnected)
+| LOG      | job0 | route.detailed       | 0 |                                   5.81   data arrival time
+| LOG      | job0 | route.detailed       | 0 | -----------------------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 | (Path is unconstrained)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Clock skew
+| LOG      | job0 | route.detailed       | 0 | == report: reports/clocks/skew.setup.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/clocks/skew.hold.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Clock clk
+| LOG      | job0 | route.detailed       | 0 |  1.0302 source latency counter_reg[3]$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.detailed       | 0 | -1.0404 target latency counter_reg[6]$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.detailed       | 0 |  0.0000 CRPR
+| LOG      | job0 | route.detailed       | 0 | --------------
+| LOG      | job0 | route.detailed       | 0 | -0.0102 setup skew
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Clock clk
+| LOG      | job0 | route.detailed       | 0 |  1.0302 source latency counter_reg[3]$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.detailed       | 0 | -1.0404 target latency counter_reg[6]$_DFF_PN0_/CLK ^
+| LOG      | job0 | route.detailed       | 0 |  0.0000 CRPR
+| LOG      | job0 | route.detailed       | 0 | --------------
+| LOG      | job0 | route.detailed       | 0 | -0.0102 hold skew
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == DRV violators
+| LOG      | job0 | route.detailed       | 0 | == report: reports/checks/drv_violators.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Floating nets
+| LOG      | job0 | route.detailed       | 0 | == report: reports/checks/floating_nets.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Overdriven nets
+| LOG      | job0 | route.detailed       | 0 | == report: reports/checks/overdriven_nets.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/checks/overdriven_nets_with_parallel.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Fmax
+| LOG      | job0 | route.detailed       | 0 | == report: reports/clocks/fmax.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | clk fmax = 215.40 MHz (registers: 9)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Clock properties
+| LOG      | job0 | route.detailed       | 0 | == report: reports/clocks/clocks.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Clock                   Period          Waveform
+| LOG      | job0 | route.detailed       | 0 | ----------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 | clk                      10.00        0.00      5.00
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Logic depth
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/logic_depth.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/logic_depth.histogram.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/logic_depth.histogram.comboonly.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | [ 0,  1): ********* (2)
+| LOG      | job0 | route.detailed       | 0 | [ 1,  2): ************************************************** (11)
+| LOG      | job0 | route.detailed       | 0 | [ 2,  3): ********* (2)
+| LOG      | job0 | route.detailed       | 0 | [ 3,  4): ********* (2)
+| LOG      | job0 | route.detailed       | 0 | [ 4,  5): ************** (3)
+| LOG      | job0 | route.detailed       | 0 | [ 5,  6):  (0)
+| LOG      | job0 | route.detailed       | 0 | [ 6,  7):  (0)
+| LOG      | job0 | route.detailed       | 0 | [ 7,  8):  (0)
+| LOG      | job0 | route.detailed       | 0 | [ 8,  9):  (0)
+| LOG      | job0 | route.detailed       | 0 | [ 9, 10):  (0)
+| LOG      | job0 | route.detailed       | 0 | [10, 11):  (0)
+| LOG      | job0 | route.detailed       | 0 | [11, 12):  (0)
+| LOG      | job0 | route.detailed       | 0 | [12, 13):  (0)
+| LOG      | job0 | route.detailed       | 0 | [13, 14):  (0)
+| LOG      | job0 | route.detailed       | 0 | [14, 15):  (0)
+| LOG      | job0 | route.detailed       | 0 | [15, 16):  (0)
+| LOG      | job0 | route.detailed       | 0 | [16, 17):  (0)
+| LOG      | job0 | route.detailed       | 0 | [17, 18):  (0)
+| LOG      | job0 | route.detailed       | 0 | [18, 19):  (0)
+| LOG      | job0 | route.detailed       | 0 | [19, 20]:  (0)
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Power
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Power for scene: typical
+| LOG      | job0 | route.detailed       | 0 | report: reports/power/typical.rpt
+| LOG      | job0 | route.detailed       | 0 | [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| LOG      | job0 | route.detailed       | 0 | Group                  Internal  Switching    Leakage      Total
+| LOG      | job0 | route.detailed       | 0 |                           Power      Power      Power      Power (Watts)
+| LOG      | job0 | route.detailed       | 0 | ----------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 | Sequential             3.64e-05   0.00e+00   5.31e-08   3.64e-05  68.4%
+| LOG      | job0 | route.detailed       | 0 | Combinational          2.68e-07   6.17e-07   5.35e-11   8.86e-07   1.7%
+| LOG      | job0 | route.detailed       | 0 | Clock                  5.45e-06   1.05e-05   8.87e-12   1.59e-05  29.9%
+| LOG      | job0 | route.detailed       | 0 | Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | route.detailed       | 0 | Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+| LOG      | job0 | route.detailed       | 0 | ----------------------------------------------------------------
+| LOG      | job0 | route.detailed       | 0 | Total                  4.21e-05   1.11e-05   5.32e-08   5.33e-05 100.0%
+| LOG      | job0 | route.detailed       | 0 |                           79.0%      20.9%       0.1%
+| LOG      | job0 | route.detailed       | 0 | report: reports/power/activity_annotation.rpt
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Design area
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Design area 350 um^2 52% utilization.
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Design statistics
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/area.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/registers.rpt
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/high_fanout.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Registers: 9
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | == Cell usage
+| LOG      | job0 | route.detailed       | 0 | == report: reports/design/cell_usage.rpt
+| LOG      | job0 | route.detailed       | 0 | ============================================================
+| LOG      | job0 | route.detailed       | 0 | Cell type report:                       Count       Area
+| LOG      | job0 | route.detailed       | 0 |   Fill cell                                60     325.31
+| LOG      | job0 | route.detailed       | 0 |   Tap cell                                  5       6.26
+| LOG      | job0 | route.detailed       | 0 |   Clock buffer                              3      11.26
+| LOG      | job0 | route.detailed       | 0 |   Timing Repair Buffer                      1      10.01
+| LOG      | job0 | route.detailed       | 0 |   Inverter                                  2       7.51
+| LOG      | job0 | route.detailed       | 0 |   Clock inverter                            1       3.75
+| LOG      | job0 | route.detailed       | 0 |   Sequential cell                           9     225.22
+| LOG      | job0 | route.detailed       | 0 |   Multi-Input combinational cell           14      86.33
+| LOG      | job0 | route.detailed       | 0 |   Total                                    95     675.65
+| LOG      | job0 | route.detailed       | 0 | 
+| LOG      | job0 | route.detailed       | 0 | Cell instance report:
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__a21oi_1                  2      10.01
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__and3_1                   2      12.51
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__clkbuf_1                 3      11.26
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__dfrtp_1                  9     225.22
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__dlygate4sd3_1            1      10.01
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__fill_1                  12      15.01
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__fill_2                  14      35.03
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__fill_4                  13      65.06
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__fill_8                  21     210.20
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__inv_1                    3      11.26
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__nand2_1                  1       3.75
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__nand3_1                  1       5.00
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__nor2_1                   3      11.26
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__xnor2_1                  2      17.52
+| LOG      | job0 | route.detailed       | 0 |   sky130_fd_sc_hd__xor2_1                   3      26.28
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "routing" to reports/images/heartbeat.routing.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "hold timing histogram" to reports/images/timing/hold.histogram.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "routing congestion heatmap" to reports/images/heatmap/routing_congestion.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "clocks" to reports/images/heartbeat.clocks.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "clk" clock tree for fast to reports/images/clocktree/clk.fast.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "clk" clock tree for slow to reports/images/clocktree/clk.slow.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "clk" clock tree for typical to reports/images/clocktree/clk.typical.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "clock - clk" to reports/images/clocks/heartbeat.clk.png
+| LOG      | job0 | route.detailed       | 0 | [INFO FLW-0001] Saving "optimizer" to reports/images/heartbeat.optimizer.png
+| WARNING  | job0 | route.detailed       | 0 |  39: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+| WARNING  | job0 | route.detailed       | 0 |  40: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+| WARNING  | job0 | route.detailed       | 0 |  41: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+| WARNING  | job0 | route.detailed       | 0 |  42: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+| WARNING  | job0 | route.detailed       | 0 |  43: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+| WARNING  | job0 | route.detailed       | 0 |  44: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+| WARNING  | job0 | route.detailed       | 0 |  45: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+| WARNING  | job0 | route.detailed       | 0 |  46: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+| WARNING  | job0 | route.detailed       | 0 |  47: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+| WARNING  | job0 | route.detailed       | 0 |  48: [WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+| WARNING  | job0 | route.detailed       | 0 | 725: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+| INFO     | job0 | route.detailed       | 0 | Number of errors: 0
+| INFO     | job0 | route.detailed       | 0 | Number of warnings: 11
+| INFO     | job0 | route.detailed       | 0 | Finished task in 4.72s

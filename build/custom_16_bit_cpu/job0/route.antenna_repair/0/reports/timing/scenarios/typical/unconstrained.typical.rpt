@@ -1,0 +1,39 @@
+Startpoint: clk (clock source 'clk')
+Endpoint: clkload11/Y (internal pin)
+Path Group: unconstrained
+Path Type: max
+Corner: typical
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+     1    0.06    0.00    0.00   10.00 v clk (in)
+                                         clk (net)
+                  0.03    0.01   10.01 v clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.03    0.14   10.15 v clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_0_clk (net)
+                  0.03    0.00   10.15 v clkbuf_1_0_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.15   10.30 v clkbuf_1_0_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_1_0_0_clk (net)
+                  0.04    0.01   10.31 v clkbuf_2_0_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     1    0.02    0.03    0.14   10.45 v clkbuf_2_0_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_0_0_clk (net)
+                  0.03    0.00   10.45 v clkbuf_2_0_1_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.02    0.04    0.14   10.60 v clkbuf_2_0_1_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_2_0_1_clk (net)
+                  0.04    0.00   10.60 v clkbuf_3_1_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.03    0.04    0.15   10.75 v clkbuf_3_1_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_3_1_0_clk (net)
+                  0.04    0.00   10.75 v clkbuf_4_3__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    11    0.11    0.09    0.20   10.94 v clkbuf_4_3__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_4_3__leaf_clk (net)
+                  0.09    0.00   10.95 v clkbuf_leaf_18_clk/A (sky130_fd_sc_hd__clkbuf_16)
+    27    0.07    0.07    0.20   11.14 v clkbuf_leaf_18_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                         clknet_leaf_18_clk (net)
+                  0.07    0.00   11.15 v clkload11/A (sky130_fd_sc_hd__clkinvlp_4)
+     0    0.00    0.02    0.05   11.20 ^ clkload11/Y (sky130_fd_sc_hd__clkinvlp_4)
+                                         (unconnected)
+                                 11.20   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+

@@ -1,0 +1,3 @@
+violation type: Metal Spacing
+	srcs: net:clknet_1_0_0_clk
+	bbox = (374.6000, 194.1000) - (374.8300, 194.2400) on Layer met1

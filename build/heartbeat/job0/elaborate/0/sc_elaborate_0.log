@@ -1,0 +1,5 @@
+| INFO     | job0 | elaborate            | 0 | Running in /sc_work/build/heartbeat/job0/elaborate/0
+| INFO     | job0 | elaborate            | 0 | runtime arguments: --single-unit --threads 10 /venv/lib/python3.12/site-packages/siliconcompiler/data/heartbeat/heartbeat.v --top heartbeat -G N=8 --allow-use-before-declare --ignore-unknown-modules -Weverything
+| INFO     | job0 | elaborate            | 0 | Number of errors: 0
+| INFO     | job0 | elaborate            | 0 | Number of warnings: 0
+| INFO     | job0 | elaborate            | 0 | Finished task in 0.12s

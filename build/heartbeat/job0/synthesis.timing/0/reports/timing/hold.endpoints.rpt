@@ -1,0 +1,37 @@
+min_delay/hold group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.03    0.27    0.29 (MET)
+counter_reg[6]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.03    0.27    0.29 (MET)
+counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.03    0.27    0.29 (MET)
+counter_reg[4]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.02    0.27    0.30 (MET)
+counter_reg[2]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.02    0.27    0.30 (MET)
+counter_reg[1]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.03    0.27    0.30 (MET)
+counter_reg[3]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.03    0.28    0.30 (MET)
+counter_reg[5]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.03    0.28    0.31 (MET)
+out$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)   -0.02    0.30    0.32 (MET)
+
+min_delay/hold group asynchronous
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+counter_reg[0]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[1]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[4]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[5]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+counter_reg[7]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+out$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.27    2.00    0.73 (MET)
+
+min_delay/hold group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+out (output)                           -2.00    0.18    2.18 (MET)
+

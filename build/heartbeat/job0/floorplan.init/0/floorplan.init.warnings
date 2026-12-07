@@ -1,0 +1,2 @@
+ 50: [WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.380, 2.720).
+261: [WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.

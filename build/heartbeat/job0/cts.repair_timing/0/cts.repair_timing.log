@@ -1,0 +1,640 @@
+OpenROAD 26Q4-3009-gd0bead1168 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 10 thread(s).
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading ODB: inputs/heartbeat.odb.gz
+Creating mode: **sc_default_mode**
+Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+[INFO FLW-0010] Creating scene: fast
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+[INFO FLW-0010] Creating scene: slow
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+[INFO FLW-0010] Creating scene: typical
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+[INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+[INFO FLW-0001] Setting parasitic estimation for default scenes
+[INFO FLW-0001] Setting parasitic estimation for fast
+[INFO FLW-0001] Setting parasitic estimation for slow
+[INFO FLW-0001] Setting parasitic estimation for typical
+[INFO FLW-0001] Using met5 for clock parasitics estimation
+[INFO FLW-0001] Using met3 for signal parasitics estimation
+[INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+[INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+Dont use report: reports/setup/dont_use.repair_timing.drv.rpt
+repair_design siliconcompiler arguments: -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |        31
+       10 |     +0.0% |       0 |       0 |             0 |        21
+       20 |     +0.0% |       0 |       0 |             0 |        11
+       30 |     +0.0% |       0 |       0 |             0 |         1
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.02s
+[INFO DPL-0006] Core area: 675.65 um^2
+[INFO DPL-0007] Movable instances area: 334.07 um^2
+[INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+[INFO DPL-0009] Utilization: 50.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 34 cells
+[INFO DPL-0500] Runtime: 0.01s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL             313.2 u
+legalized HPWL            313.2 u
+delta HPWL                    0 %
+
+Dont use report: reports/setup/dont_use.repair_timing.setup.rpt
+repair_timing siliconcompiler arguments: -setup -verbose -setup_margin 0 -hold_margin 0 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.04s
+[INFO DPL-0006] Core area: 675.65 um^2
+[INFO DPL-0007] Movable instances area: 334.07 um^2
+[INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+[INFO DPL-0009] Utilization: 50.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 34 cells
+[INFO DPL-0500] Runtime: 0.00s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL             313.2 u
+legalized HPWL            313.2 u
+delta HPWL                    0 %
+
+Dont use report: reports/setup/dont_use.repair_timing.hold.rpt
+repair_timing siliconcompiler arguments: -hold -verbose -setup_margin 0 -hold_margin 0 -repair_tns 100
+[INFO RSZ-0046] Found 9 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -0.442 |  -3.834 | counter_reg[2]$_DFF_PN0_/RESET_B
+    final |       0 |       1 |            0 |    +2.9% |   0.315 |   0.000 | counter_reg[0]$_DFF_PN0_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 1 hold buffers.
+[INFO RSZ-0506] Runtime: 0.02s
+[INFO DPL-0006] Core area: 675.65 um^2
+[INFO DPL-0007] Movable instances area: 344.08 um^2
+[INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+[INFO DPL-0009] Utilization: 51.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 35 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 0.
+[INFO DPL-0500] Runtime: 0.00s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                  21
+total displacement          2.6 u
+average displacement        0.1 u
+max displacement            1.7 u
+original HPWL             323.7 u
+legalized HPWL            322.7 u
+delta HPWL                    0 %
+
+Dont use report: reports/setup/dont_use.repair_timing.power.rpt
+repair_timing siliconcompiler arguments: -recover_power 100 -verbose -setup_margin 0 -hold_margin 0
+Iteration |   Area    |  Resized |   WNS    | Endpt
+---------------------------------------------------
+        0 |     +0.0% |        0 |    5.431 | counter_reg[7]$_DFF_PN0_/D
+       10 |     +0.0% |        0 |    5.431 | counter_reg[7]$_DFF_PN0_/D
+    final |     +0.0% |        0 |    5.431 | counter_reg[7]$_DFF_PN0_/D
+---------------------------------------------------
+[INFO RSZ-0507] Runtime: 0.01s
+[INFO DPL-0006] Core area: 675.65 um^2
+[INFO DPL-0007] Movable instances area: 344.08 um^2
+[INFO DPL-0008] Fixed instances area within core: 6.26 um^2
+[INFO DPL-0009] Utilization: 51.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 35 cells
+[INFO DPL-0500] Runtime: 0.00s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL             322.7 u
+legalized HPWL            322.7 u
+delta HPWL                    0 %
+
+Writing database: outputs/heartbeat.odb.gz
+Writing DEF: outputs/heartbeat.def.gz
+Writing netlist: outputs/heartbeat.vg
+Writing LEC netlist: outputs/heartbeat.lec.vg
+Writing SDC: outputs/heartbeat.sdc
+
+============================================================
+== Timing scenarios
+== report: reports/constraints/scenarios.rpt
+============================================================
+Timing scenarios:
+  fast:
+    libcorner: fast generic
+    pexcorner: typical
+    mode: 
+    checks: hold
+  slow:
+    libcorner: slow generic
+    pexcorner: typical
+    mode: 
+    checks: setup
+  typical:
+    libcorner: typical generic
+    pexcorner: typical
+    mode: 
+    checks: power
+
+SDC files loaded:
+  (**sc_default_mode**) inputs/heartbeat.sdc
+
+
+============================================================
+== Setup timing
+== report: reports/timing/setup.rpt
+== report: reports/timing/setup.topN.rpt
+== report: reports/timing/setup.failing.rpt
+== report: reports/timing/setup.endpoints.rpt
+== report: reports/timing/worst_slack.setup.rpt
+== report: reports/timing/total_negative_slack.setup.rpt
+== report: reports/timing/setup.histogram.rpt
+== report: reports/timing/scenarios/fast/setup.fast.rpt
+== report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+== report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+== report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+== report: reports/timing/scenarios/slow/setup.slow.rpt
+== report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+== report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+== report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+== report: reports/timing/scenarios/typical/setup.typical.rpt
+== report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+== report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+== report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+============================================================
+Startpoint: counter_reg[0]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: counter_reg[7]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.00    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.30    0.32    0.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.30    0.00    0.32 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.47    0.62    0.94 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_0__leaf_clk (net)
+                  0.47    0.00    0.94 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     4    0.01    0.34    1.53    2.47 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         counter_reg[0] (net)
+                  0.34    0.00    2.47 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.41    0.75    3.23 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+                                         _01_ (net)
+                  0.41    0.00    3.23 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.41    0.81    4.04 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+                                         _02_ (net)
+                  0.41    0.00    4.04 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+     2    0.01    0.22    0.42    4.46 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+                                         _06_ (net)
+                  0.22    0.00    4.46 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+     1    0.00    0.08    0.42    4.88 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+                                         _15_ (net)
+                  0.08    0.00    4.88 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  4.88   data arrival time
+
+                         10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock source latency
+     1    0.00    0.00    0.00   10.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.30    0.32   10.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.30    0.00   10.32 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.47    0.62   10.94 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_0__leaf_clk (net)
+                  0.47    0.00   10.94 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.00   10.94   clock reconvergence pessimism
+                         -0.63   10.31   library setup time
+                                 10.31   data required time
+-----------------------------------------------------------------------------
+                                 10.31   data required time
+                                 -4.88   data arrival time
+-----------------------------------------------------------------------------
+                                  5.43   slack (MET)
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[6]$_DFF_PN0_
+          (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          2.00    2.00 ^ input external delay
+     1    0.00    0.00    0.00    2.00 ^ nreset (in)
+                                         nreset (net)
+                  0.00    0.00    2.00 ^ hold1/A (sky130_fd_sc_hd__dlygate4sd3_1)
+     9    0.03    1.03    2.55    4.55 ^ hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+                                         net1 (net)
+                  1.03    0.00    4.55 ^ counter_reg[6]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                  4.55   data arrival time
+
+                         10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock source latency
+     1    0.00    0.00    0.00   10.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00   10.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.30    0.32   10.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.30    0.00   10.32 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.47    0.62   10.94 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_0__leaf_clk (net)
+                  0.47    0.00   10.94 ^ counter_reg[6]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.00   10.94   clock reconvergence pessimism
+                          0.63   11.57   library recovery time
+                                 11.57   data required time
+-----------------------------------------------------------------------------
+                                 11.57   data required time
+                                 -4.55   data arrival time
+-----------------------------------------------------------------------------
+                                  7.02   slack (MET)
+
+
+worst slack max 5.43
+tns max 0.00
+
+============================================================
+== Hold timing
+== report: reports/timing/hold.rpt
+== report: reports/timing/hold.topN.rpt
+== report: reports/timing/hold.failing.rpt
+== report: reports/timing/hold.endpoints.rpt
+== report: reports/timing/worst_slack.hold.rpt
+== report: reports/timing/total_negative_slack.hold.rpt
+== report: reports/timing/hold.histogram.rpt
+== report: reports/timing/scenarios/fast/hold.fast.rpt
+== report: reports/timing/scenarios/fast/hold.fast.topN.rpt
+== report: reports/timing/scenarios/fast/hold.fast.failing.rpt
+== report: reports/timing/scenarios/fast/hold.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.hold.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.hold.fast.rpt
+== report: reports/timing/scenarios/slow/hold.slow.rpt
+== report: reports/timing/scenarios/slow/hold.slow.topN.rpt
+== report: reports/timing/scenarios/slow/hold.slow.failing.rpt
+== report: reports/timing/scenarios/slow/hold.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.hold.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.hold.slow.rpt
+== report: reports/timing/scenarios/typical/hold.typical.rpt
+== report: reports/timing/scenarios/typical/hold.typical.topN.rpt
+== report: reports/timing/scenarios/typical/hold.typical.failing.rpt
+== report: reports/timing/scenarios/typical/hold.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.hold.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.hold.typical.rpt
+============================================================
+Startpoint: counter_reg[0]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: counter_reg[0]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+Corner: fast
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.00    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.06    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.06    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.10    0.11    0.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_0__leaf_clk (net)
+                  0.10    0.00    0.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     4    0.01    0.09    0.27    0.45 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         counter_reg[0] (net)
+                  0.09    0.00    0.45 ^ _16_/A (sky130_fd_sc_hd__inv_1)
+     1    0.00    0.03    0.03    0.48 v _16_/Y (sky130_fd_sc_hd__inv_1)
+                                         _08_ (net)
+                  0.03    0.00    0.48 v counter_reg[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  0.48   data arrival time
+
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.00    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.06    0.07    0.07 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.06    0.00    0.07 ^ clkbuf_1_0__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.10    0.11    0.18 ^ clkbuf_1_0__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_0__leaf_clk (net)
+                  0.10    0.00    0.18 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.00    0.18   clock reconvergence pessimism
+                         -0.01    0.16   library hold time
+                                  0.16   data required time
+-----------------------------------------------------------------------------
+                                  0.16   data required time
+                                 -0.48   data arrival time
+-----------------------------------------------------------------------------
+                                  0.31   slack (MET)
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[2]$_DFF_PN0_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          2.00    2.00 ^ input external delay
+     1    0.00    0.00    0.00    2.00 ^ nreset (in)
+                                         nreset (net)
+                  0.00    0.00    2.00 ^ hold1/A (sky130_fd_sc_hd__dlygate4sd3_1)
+     9    0.03    1.03    2.55    4.55 ^ hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+                                         net1 (net)
+                  1.03    0.00    4.55 ^ counter_reg[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                  4.55   data arrival time
+
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    0.00    0.00    0.00    0.00 ^ clk (in)
+                                         clk (net)
+                  0.00    0.00    0.00 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.30    0.32    0.32 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.30    0.00    0.32 ^ clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.49    0.64    0.96 ^ clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_1__leaf_clk (net)
+                  0.49    0.00    0.96 ^ counter_reg[2]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.00    0.96   clock reconvergence pessimism
+                          2.05    3.00   library removal time
+                                  3.00   data required time
+-----------------------------------------------------------------------------
+                                  3.00   data required time
+                                 -4.55   data arrival time
+-----------------------------------------------------------------------------
+                                  1.55   slack (MET)
+
+
+worst slack min 0.31
+tns min 0.00
+
+============================================================
+== Unconstrained paths
+== report: reports/timing/unconstrained.rpt
+== report: reports/timing/unconstrained.topN.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+============================================================
+Startpoint: clk (clock source 'clk')
+Endpoint: clkload0/Y (internal pin)
+Path Group: unconstrained
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+     1    0.00    0.00    0.00    5.00 v clk (in)
+                                         clk (net)
+                  0.00    0.00    5.00 v clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     2    0.01    0.09    0.28    5.28 v clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_0_clk (net)
+                  0.09    0.00    5.28 v clkbuf_1_1__f_clk/A (sky130_fd_sc_hd__clkbuf_1)
+     5    0.01    0.14    0.37    5.66 v clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_1)
+                                         clknet_1_1__leaf_clk (net)
+                  0.14    0.00    5.66 v clkload0/A (sky130_fd_sc_hd__inv_1)
+     0    0.00    0.04    0.13    5.78 ^ clkload0/Y (sky130_fd_sc_hd__inv_1)
+                                         (unconnected)
+                                  5.78   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+============================================================
+== Clock skew
+== report: reports/clocks/skew.setup.rpt
+== report: reports/clocks/skew.hold.rpt
+============================================================
+Clock clk
+ 0.9563 source latency counter_reg[2]$_DFF_PN0_/CLK ^
+-0.9403 target latency out$_DFF_PN0_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.0160 setup skew
+
+Clock clk
+ 0.9563 source latency counter_reg[2]$_DFF_PN0_/CLK ^
+-0.9403 target latency out$_DFF_PN0_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.0160 hold skew
+
+
+============================================================
+== DRV violators
+== report: reports/checks/drv_violators.rpt
+============================================================
+
+============================================================
+== Floating nets
+== report: reports/checks/floating_nets.rpt
+============================================================
+
+============================================================
+== Overdriven nets
+== report: reports/checks/overdriven_nets.rpt
+== report: reports/checks/overdriven_nets_with_parallel.rpt
+============================================================
+
+============================================================
+== Fmax
+== report: reports/clocks/fmax.rpt
+============================================================
+clk fmax = 218.86 MHz (registers: 9)
+
+============================================================
+== Clock properties
+== report: reports/clocks/clocks.rpt
+============================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      10.00        0.00      5.00
+
+============================================================
+== Logic depth
+== report: reports/design/logic_depth.rpt
+== report: reports/design/logic_depth.histogram.rpt
+== report: reports/design/logic_depth.histogram.comboonly.rpt
+============================================================
+[ 0,  1): ********* (2)
+[ 1,  2): ************************************************** (11)
+[ 2,  3): ********* (2)
+[ 3,  4): ********* (2)
+[ 4,  5): ************** (3)
+[ 5,  6):  (0)
+[ 6,  7):  (0)
+[ 7,  8):  (0)
+[ 8,  9):  (0)
+[ 9, 10):  (0)
+[10, 11):  (0)
+[11, 12):  (0)
+[12, 13):  (0)
+[13, 14):  (0)
+[14, 15):  (0)
+[15, 16):  (0)
+[16, 17):  (0)
+[17, 18):  (0)
+[18, 19):  (0)
+[19, 20]:  (0)
+
+============================================================
+== Power
+============================================================
+Power for scene: typical
+report: reports/power/typical.rpt
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.64e-05   0.00e+00   5.31e-08   3.64e-05  69.5%
+Combinational          2.69e-07   6.08e-07   5.35e-11   8.77e-07   1.7%
+Clock                  5.46e-06   9.67e-06   8.87e-12   1.51e-05  28.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  4.21e-05   1.03e-05   5.32e-08   5.24e-05 100.0%
+                          80.3%      19.6%       0.1%
+report: reports/power/activity_annotation.rpt
+
+============================================================
+== Design area
+============================================================
+Design area 350 um^2 52% utilization.
+
+============================================================
+== Design statistics
+== report: reports/design/area.rpt
+== report: reports/design/registers.rpt
+== report: reports/design/high_fanout.rpt
+============================================================
+Registers: 9
+
+============================================================
+== Cell usage
+== report: reports/design/cell_usage.rpt
+============================================================
+Cell type report:                       Count       Area
+  Tap cell                                  5       6.26
+  Clock buffer                              3      11.26
+  Timing Repair Buffer                      1      10.01
+  Inverter                                  2       7.51
+  Clock inverter                            1       3.75
+  Sequential cell                           9     225.22
+  Multi-Input combinational cell           14      86.33
+  Total                                    35     350.34
+
+Cell instance report:
+  sky130_fd_sc_hd__a21oi_1                  2      10.01
+  sky130_fd_sc_hd__and3_1                   2      12.51
+  sky130_fd_sc_hd__clkbuf_1                 3      11.26
+  sky130_fd_sc_hd__dfrtp_1                  9     225.22
+  sky130_fd_sc_hd__dlygate4sd3_1            1      10.01
+  sky130_fd_sc_hd__inv_1                    3      11.26
+  sky130_fd_sc_hd__nand2_1                  1       3.75
+  sky130_fd_sc_hd__nand3_1                  1       5.00
+  sky130_fd_sc_hd__nor2_1                   3      11.26
+  sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+  sky130_fd_sc_hd__xnor2_1                  2      17.52
+  sky130_fd_sc_hd__xor2_1                   3      26.28
+[INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+[INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+[INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+[INFO FLW-0001] Saving "hold timing histogram" to reports/images/timing/hold.histogram.png
+[INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+[INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png
+[INFO FLW-0001] Saving "power density for typical heatmap" to reports/images/heatmap/power_density/typical.png
+[INFO FLW-0001] Saving "clocks" to reports/images/heartbeat.clocks.png
+[INFO FLW-0001] Saving "clk" clock tree for fast to reports/images/clocktree/clk.fast.png
+[INFO FLW-0001] Saving "clk" clock tree for slow to reports/images/clocktree/clk.slow.png
+[INFO FLW-0001] Saving "clk" clock tree for typical to reports/images/clocktree/clk.typical.png
+[INFO FLW-0001] Saving "clock - clk" to reports/images/clocks/heartbeat.clk.png
+[INFO FLW-0001] Saving "optimizer" to reports/images/heartbeat.optimizer.png

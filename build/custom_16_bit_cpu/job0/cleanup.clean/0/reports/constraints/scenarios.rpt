@@ -1,0 +1,19 @@
+Timing scenarios:
+  fast:
+    libcorner: fast generic
+    pexcorner: typical
+    mode: 
+    checks: hold
+  slow:
+    libcorner: slow generic
+    pexcorner: typical
+    mode: 
+    checks: setup
+  typical:
+    libcorner: typical generic
+    pexcorner: typical
+    mode: 
+    checks: power
+
+SDC files loaded:
+  (**sc_default_mode**) /sc_work/cpu.sdc

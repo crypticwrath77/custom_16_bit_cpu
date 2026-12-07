@@ -1,0 +1,16 @@
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+data_memory/read_data[1]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.96  123.06 -103.09 (VIOLATED)
+data_memory/read_data[9]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.96  123.04 -103.08 (VIOLATED)
+data_memory/read_data[0]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.92  122.99 -103.08 (VIOLATED)
+data_memory/read_data[5]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.96  122.98 -103.02 (VIOLATED)
+data_memory/read_data[13]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.92  122.92 -103.00 (VIOLATED)
+data_memory/read_data[8]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.96  122.90 -102.94 (VIOLATED)
+data_memory/read_data[7]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.91  122.85 -102.94 (VIOLATED)
+data_memory/read_data[10]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.92  122.84 -102.92 (VIOLATED)
+data_memory/read_data[6]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.96  122.84 -102.88 (VIOLATED)
+data_memory/read_data[12]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)   19.92  122.78 -102.86 (VIOLATED)
+

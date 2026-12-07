@@ -1,0 +1,355 @@
+OpenROAD 26Q4-3009-gd0bead1168 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 10 thread(s).
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+Reading liberty file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading ODB: inputs/heartbeat.odb.gz
+Creating mode: **sc_default_mode**
+Reading SDC into mode (**sc_default_mode**): inputs/heartbeat.sdc
+[INFO FLW-0010] Creating scene: fast
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ff_100C_1v95.lib.gz
+[INFO FLW-0010] Creating scene: slow
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__ss_n40C_1v40.lib.gz
+[INFO FLW-0010] Creating scene: typical
+[INFO FLW-0011]   with mode: **sc_default_mode**
+[INFO FLW-0011]   with liberty files (1):
+[INFO FLW-0011]     /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/nldm/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+[INFO FLW-0001] Timing path groups: clk asynchronous {path delay} {gated clock} unconstrained
+[INFO FLW-0001] Setting parasitic estimation for default scenes
+[INFO FLW-0001] Setting parasitic estimation for fast
+[INFO FLW-0001] Setting parasitic estimation for slow
+[INFO FLW-0001] Setting parasitic estimation for typical
+[INFO FLW-0001] Using met5 for clock parasitics estimation
+[INFO FLW-0001] Using met3 for signal parasitics estimation
+[INFO FLW-0001] Setting global routing adjustment for li1 to 100%
+[INFO FLW-0001] Setting global routing adjustment for met1 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met2 to 40.0%
+[INFO FLW-0001] Setting global routing adjustment for met3 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met4 to 30.0%
+[INFO FLW-0001] Setting global routing adjustment for met5 to 30.0%
+[INFO FLW-0001] Performing global placement without considering IO
+[INFO GPL-0022] Initialize gpl and calculate uniform density.
+global_placement siliconcompiler arguments: -routability_driven -timing_driven -skip_io -density 0.6 -pad_left 0 -pad_right 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  1.380  2.720 ) ( 28.980 27.200 ) um
+[INFO GPL-0016] Core area:                     675.648 um^2
+[INFO GPL-0036] Movable instances area:        319.056 um^2
+[INFO GPL-0037] Total instances area:          325.312 um^2
+[INFO GPL-0035] Pin density area adjust:         7.953 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:                30
+[INFO GPL-0007] Movable instances:                  25
+[INFO GPL-0008] Fixed instances:                     5
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                     27
+[INFO GPL-0011] Number of pins:                     87
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 30.240 30.240 ) um
+[INFO GPL-0013] Placement BBox: (  1.380  2.720 ) ( 28.980 27.200 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                   675.648 um^2
+[INFO GPL-0017] Fixed instances area:            6.256 um^2
+[INFO GPL-0018] Movable instances area:        327.009 um^2
+[INFO GPL-0019] Utilization:                    48.852 %
+[INFO GPL-0020] Standard cells area:           327.009 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 25	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:     13.080 um^2
+[INFO GPL-0025] Ideal bin area:                 21.801 um^2
+[INFO GPL-0026] Ideal bin count:                    30
+[INFO GPL-0027] Total bin area:                675.648 um^2
+[INFO GPL-0028] Bin count (X, Y):           4 ,      4
+[INFO GPL-0029] Bin size (W * H):       6.900 *  6.120 um
+[INFO GPL-0030] Number of bins:                     16
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.6957 |  8.617500e+01 |   +0.00% |  8.05e-13 |      
+       10 |   0.6957 |  8.800500e+01 |   +2.12% |  1.31e-12 |      
+       20 |   0.6957 |  8.800000e+01 |   -0.01% |  2.14e-12 |      
+       30 |   0.6957 |  8.799600e+01 |   -0.00% |  3.48e-12 |      
+       40 |   0.6957 |  8.802100e+01 |   +0.03% |  5.67e-12 |      
+       50 |   0.6957 |  8.803600e+01 |   +0.02% |  9.24e-12 |      
+       60 |   0.6957 |  8.809900e+01 |   +0.07% |  1.50e-11 |      
+       70 |   0.6957 |  8.823000e+01 |   +0.15% |  2.45e-11 |      
+       80 |   0.6957 |  8.849200e+01 |   +0.30% |  3.99e-11 |      
+       90 |   0.6956 |  8.840300e+01 |   -0.10% |  6.50e-11 |      
+      100 |   0.6955 |  8.876200e+01 |   +0.41% |  1.06e-10 |      
+      110 |   0.6953 |  8.820100e+01 |   -0.63% |  1.73e-10 |      
+      120 |   0.6951 |  8.822400e+01 |   +0.03% |  2.81e-10 |      
+      130 |   0.6951 |  8.831200e+01 |   +0.10% |  4.58e-10 |      
+      140 |   0.6952 |  8.852200e+01 |   +0.24% |  7.46e-10 |      
+      150 |   0.6953 |  8.882800e+01 |   +0.35% |  1.21e-09 |      
+      160 |   0.6951 |  8.951300e+01 |   +0.77% |  1.98e-09 |      
+      170 |   0.6945 |  9.117400e+01 |   +1.86% |  3.22e-09 |      
+      180 |   0.6733 |  9.826500e+01 |   +7.78% |  5.25e-09 |      
+      190 |   0.5618 |  1.203390e+02 |  +22.46% |  8.55e-09 |      
+      200 |   0.5198 |  1.256790e+02 |   +4.44% |  1.39e-08 |      
+      210 |   0.4657 |  1.300250e+02 |   +3.46% |  2.27e-08 |      
+      220 |   0.3990 |  1.472870e+02 |  +13.28% |  3.70e-08 |      
+      230 |   0.3335 |  1.507800e+02 |   +2.37% |  5.90e-08 |      
+      240 |   0.2802 |  1.543190e+02 |   +2.35% |  8.69e-08 |      
+      250 |   0.2194 |  1.572880e+02 |   +1.92% |  1.28e-07 |      
+      260 |   0.1610 |  1.616020e+02 |   +2.74% |  1.89e-07 |      
+      270 |   0.1061 |  1.632340e+02 |   +1.01% |  2.78e-07 |      
+      273 |   0.0991 |  1.639190e+02 |          |  3.24e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 273
+[INFO GPL-1002] Placed Cell Area              327.0093
+[INFO GPL-1003] Available Free Area           669.3920
+[INFO GPL-1004] Minimum Feasible Density        0.4900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5428
+[INFO GPL-1008]     - For 80% usage of free space: 0.6106
+[INFO GPL-1009]     - For 50% usage of free space: 0.9770
+[INFO GPL-1014] Final placement area: 327.01 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 166.68
+place_pins siliconcompiler arguments: -hor_layers met3 -ver_layers met2
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 98
+[INFO PPL-0002] Number of I/O             3
+[INFO PPL-0003] Number of I/O w/sink      3
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 64.05 um.
+Writing database: outputs/heartbeat.odb.gz
+Writing DEF: outputs/heartbeat.def.gz
+Writing netlist: outputs/heartbeat.vg
+Writing LEC netlist: outputs/heartbeat.lec.vg
+Writing SDC: outputs/heartbeat.sdc
+
+============================================================
+== Timing scenarios
+== report: reports/constraints/scenarios.rpt
+============================================================
+Timing scenarios:
+  fast:
+    libcorner: fast generic
+    pexcorner: typical
+    mode: 
+    checks: hold
+  slow:
+    libcorner: slow generic
+    pexcorner: typical
+    mode: 
+    checks: setup
+  typical:
+    libcorner: typical generic
+    pexcorner: typical
+    mode: 
+    checks: power
+
+SDC files loaded:
+  (**sc_default_mode**) inputs/heartbeat.sdc
+
+
+============================================================
+== Setup timing
+== report: reports/timing/setup.rpt
+== report: reports/timing/setup.topN.rpt
+== report: reports/timing/setup.failing.rpt
+== report: reports/timing/setup.endpoints.rpt
+== report: reports/timing/worst_slack.setup.rpt
+== report: reports/timing/total_negative_slack.setup.rpt
+== report: reports/timing/setup.histogram.rpt
+== report: reports/timing/scenarios/fast/setup.fast.rpt
+== report: reports/timing/scenarios/fast/setup.fast.topN.rpt
+== report: reports/timing/scenarios/fast/setup.fast.failing.rpt
+== report: reports/timing/scenarios/fast/setup.fast.endpoints.rpt
+== report: reports/timing/scenarios/fast/worst_slack.setup.fast.rpt
+== report: reports/timing/scenarios/fast/total_negative_slack.setup.fast.rpt
+== report: reports/timing/scenarios/slow/setup.slow.rpt
+== report: reports/timing/scenarios/slow/setup.slow.topN.rpt
+== report: reports/timing/scenarios/slow/setup.slow.failing.rpt
+== report: reports/timing/scenarios/slow/setup.slow.endpoints.rpt
+== report: reports/timing/scenarios/slow/worst_slack.setup.slow.rpt
+== report: reports/timing/scenarios/slow/total_negative_slack.setup.slow.rpt
+== report: reports/timing/scenarios/typical/setup.typical.rpt
+== report: reports/timing/scenarios/typical/setup.typical.topN.rpt
+== report: reports/timing/scenarios/typical/setup.typical.failing.rpt
+== report: reports/timing/scenarios/typical/setup.typical.endpoints.rpt
+== report: reports/timing/scenarios/typical/worst_slack.setup.typical.rpt
+== report: reports/timing/scenarios/typical/total_negative_slack.setup.typical.rpt
+============================================================
+Startpoint: counter_reg[0]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: counter_reg[7]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+Corner: slow
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ counter_reg[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+     4    0.01    0.32    1.25    1.25 ^ counter_reg[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                         counter_reg[0] (net)
+                  0.32    0.00    1.25 ^ _17_/A (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.39    0.73    1.98 ^ _17_/X (sky130_fd_sc_hd__and3_1)
+                                         _01_ (net)
+                  0.39    0.00    1.98 ^ _24_/C (sky130_fd_sc_hd__and3_1)
+     4    0.01    0.40    0.80    2.77 ^ _24_/X (sky130_fd_sc_hd__and3_1)
+                                         _02_ (net)
+                  0.40    0.00    2.77 ^ _20_/C (sky130_fd_sc_hd__nand3_1)
+     2    0.01    0.22    0.42    3.19 v _20_/Y (sky130_fd_sc_hd__nand3_1)
+                                         _06_ (net)
+                  0.22    0.00    3.19 v _21_/B (sky130_fd_sc_hd__xnor2_1)
+     1    0.00    0.08    0.42    3.61 v _21_/Y (sky130_fd_sc_hd__xnor2_1)
+                                         _15_ (net)
+                  0.08    0.00    3.61 v counter_reg[7]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+                                  3.61   data arrival time
+
+                  0.00   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                          0.00   10.00   clock reconvergence pessimism
+                                 10.00 ^ counter_reg[7]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                         -0.83    9.17   library setup time
+                                  9.17   data required time
+-----------------------------------------------------------------------------
+                                  9.17   data required time
+                                 -3.61   data arrival time
+-----------------------------------------------------------------------------
+                                  5.55   slack (MET)
+
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: counter_reg[3]$_DFF_PN0_
+          (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+Corner: fast
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+     9    0.04    0.00    0.00    2.00 ^ nreset (in)
+                                         nreset (net)
+                  0.00    0.00    2.00 ^ counter_reg[3]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                  2.00   data arrival time
+
+                  0.00   10.00   10.00   clock clk (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                          0.00   10.00   clock reconvergence pessimism
+                                 10.00 ^ counter_reg[3]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                          0.15   10.15   library recovery time
+                                 10.15   data required time
+-----------------------------------------------------------------------------
+                                 10.15   data required time
+                                 -2.00   data arrival time
+-----------------------------------------------------------------------------
+                                  8.15   slack (MET)
+
+
+worst slack max 5.55
+tns max 0.00
+
+============================================================
+== Unconstrained paths
+== report: reports/timing/unconstrained.rpt
+== report: reports/timing/unconstrained.topN.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.rpt
+== report: reports/timing/scenarios/fast/unconstrained.fast.topN.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.rpt
+== report: reports/timing/scenarios/slow/unconstrained.slow.topN.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.rpt
+== report: reports/timing/scenarios/typical/unconstrained.typical.topN.rpt
+============================================================
+No paths found.
+
+============================================================
+== Floating nets
+== report: reports/checks/floating_nets.rpt
+============================================================
+
+============================================================
+== Overdriven nets
+== report: reports/checks/overdriven_nets.rpt
+== report: reports/checks/overdriven_nets_with_parallel.rpt
+============================================================
+
+============================================================
+== Clock properties
+== report: reports/clocks/clocks.rpt
+============================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      10.00        0.00      5.00
+
+============================================================
+== Logic depth
+== report: reports/design/logic_depth.rpt
+== report: reports/design/logic_depth.histogram.rpt
+== report: reports/design/logic_depth.histogram.comboonly.rpt
+============================================================
+[ 0,  1): ************************************************** (10)
+[ 1,  2): ********** (2)
+[ 2,  3): ********** (2)
+[ 3,  4): ********** (2)
+[ 4,  5): *************** (3)
+[ 5,  6):  (0)
+[ 6,  7):  (0)
+[ 7,  8):  (0)
+[ 8,  9):  (0)
+[ 9, 10):  (0)
+[10, 11):  (0)
+[11, 12):  (0)
+[12, 13):  (0)
+[13, 14):  (0)
+[14, 15):  (0)
+[15, 16):  (0)
+[16, 17):  (0)
+[17, 18):  (0)
+[18, 19):  (0)
+[19, 20]:  (0)
+
+============================================================
+== Design area
+============================================================
+Design area 325 um^2 48% utilization.
+
+============================================================
+== Cell usage
+== report: reports/design/cell_usage.rpt
+============================================================
+Cell type report:                       Count       Area
+  Tap cell                                  5       6.26
+  Inverter                                  2       7.51
+  Sequential cell                           9     225.22
+  Multi-Input combinational cell           14      86.33
+  Total                                    30     325.31
+
+Cell instance report:
+  sky130_fd_sc_hd__a21oi_1                  2      10.01
+  sky130_fd_sc_hd__and3_1                   2      12.51
+  sky130_fd_sc_hd__dfrtp_1                  9     225.22
+  sky130_fd_sc_hd__inv_1                    2       7.51
+  sky130_fd_sc_hd__nand2_1                  1       3.75
+  sky130_fd_sc_hd__nand3_1                  1       5.00
+  sky130_fd_sc_hd__nor2_1                   3      11.26
+  sky130_fd_sc_hd__tapvpwrvgnd_1            5       6.26
+  sky130_fd_sc_hd__xnor2_1                  2      17.52
+  sky130_fd_sc_hd__xor2_1                   3      26.28
+[INFO FLW-0001] Saving "snapshot" to reports/images/heartbeat.png
+[INFO FLW-0001] Saving "placement" to reports/images/heartbeat.placement.png
+[INFO FLW-0001] Saving "setup timing histogram" to reports/images/timing/setup.histogram.png
+[INFO FLW-0001] Saving "placement density heatmap" to reports/images/heatmap/placement_density.png
+[INFO FLW-0001] Saving "estimated routing congestion heatmap" to reports/images/heatmap/estimated_routing_congestion.png

@@ -1,0 +1,4 @@
+| INFO     | Checking manifest before running.
+| INFO     | Setting up node show/0 with openroad/show
+| INFO     | Missing tool can be installed via: "sc-install openroad"
+| ERROR    | Executable for show/0 could not be found: openroad

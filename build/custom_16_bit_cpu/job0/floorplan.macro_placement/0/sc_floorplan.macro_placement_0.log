@@ -1,0 +1,3 @@
+| INFO     | job0 | floorplan.macro_p... | 0 | Running in /sc_work/build/custom_16_bit_cpu/job0/floorplan.macro_placement/0
+| WARNING  | job0 | floorplan.macro_p... | 0 | Removing floorplan.macro_placement/0 due to no macros to place.
+| INFO     | job0 | floorplan.macro_p... | 0 | Finished task in 0.03s

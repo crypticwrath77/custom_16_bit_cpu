@@ -1,0 +1,7 @@
+Clock clk
+ 0.0000 source latency data_memory/mem[0][0]$_DFFE_PP_/CLK ^
+ 0.0000 target latency data_memory/read_data[0]$_DFF_P_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.0000 setup skew
+

@@ -1,0 +1,28 @@
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_09486_/Y                               1.49    1.50   -0.01 (VIOLATED)
+data_memory/mem[93][14]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][0]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][11]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][2]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][8]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][3]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][6]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][9]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][12]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][5]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][13]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][1]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][7]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][10]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][4]$_DFFE_PP_/DE     1.50    1.50   -0.00 (VIOLATED)
+data_memory/mem[93][15]$_DFFE_PP_/DE    1.50    1.50   -0.00 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+_09486_/Y                               0.09    0.09   -0.00 (VIOLATED)
+

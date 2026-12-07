@@ -17,4 +17,9 @@
 
 * reg_file.v
 - rs1, rs2s are register file numberings and not the address of them or smthg.
--
+
+
+* whats happening right now?
+- so the rtl part of the processor is done and all of the code for the cpu, alu, imem, dmem etc is written and the final changes to the code is done and is stored in the rtl folder of the repo.
+- the next steps are as follows: i'm thinking of doing a programmable compute in memory processor
+- so the next thing is to do is study more abt the transistor level implementation of the gates in the verilog code and make it more efficient which on its own is like a big task but fuck it we ball

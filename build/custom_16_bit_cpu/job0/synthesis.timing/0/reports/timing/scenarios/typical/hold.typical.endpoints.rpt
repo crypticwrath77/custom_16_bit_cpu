@@ -1,0 +1,16 @@
+min_delay/hold group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+load_rd[0]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.42    0.46 (MET)
+load_rd[1]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.42    0.46 (MET)
+load_rd[2]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.42    0.46 (MET)
+debug_pc[14]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.44    0.48 (MET)
+debug_pc[12]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.44    0.48 (MET)
+debug_pc[13]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.44    0.48 (MET)
+pc_fault$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.04    0.46    0.50 (MET)
+debug_pc[15]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.05    0.45    0.51 (MET)
+load_pending$_SDFFE_PP0N_/D (sky130_fd_sc_hd__dfxtp_1)   -0.06    0.46    0.51 (MET)
+debug_pc[7]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)   -0.07    0.45    0.52 (MET)
+

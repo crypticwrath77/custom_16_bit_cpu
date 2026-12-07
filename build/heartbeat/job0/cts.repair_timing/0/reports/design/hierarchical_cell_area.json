@@ -1,0 +1,11 @@
+{
+    "heartbeat": {
+        "module": "heartbeat",
+        "cellarea": 350.336,
+        "cellcount": 35,
+        "macroarea": null,
+        "macrocount": null,
+        "stdcellarea": 344.08000000000004,
+        "stdcellcount": 30
+    }
+}

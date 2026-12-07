@@ -1,0 +1,3 @@
+526: [WARNING GRT-0281] Net _04048_ has a large fanout of 1584 terminals.
+527: [WARNING GRT-0281] Net clk has a large fanout of 4262 terminals.
+528: [WARNING GRT-0281] Net debug_alu_result[0] has a large fanout of 2022 terminals.

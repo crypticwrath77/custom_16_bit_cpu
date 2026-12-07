@@ -1,0 +1,7 @@
+Clock clk
+ 0.9677 source latency counter_reg[5]$_DFF_PN0_/CLK ^
+-0.9571 target latency out$_DFF_PN0_/CLK ^
+ 0.0000 CRPR
+--------------
+ 0.0106 hold skew
+

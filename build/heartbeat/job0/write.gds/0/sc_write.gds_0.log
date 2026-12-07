@@ -1,0 +1,37 @@
+| INFO     | job0 | write.gds            | 0 | Running in /sc_work/build/heartbeat/job0/write.gds/0
+| INFO     | job0 | write.gds            | 0 | Tool 'klayout' found with version '0.30.14' in directory '/usr/bin'
+| INFO     | job0 | write.gds            | 0 | klayout -z -nc -rx -r /venv/lib/python3.12/site-packages/siliconcompiler/tools/klayout/scripts/klayout_export.py -rd SC_KLAYOUT_ROOT=/venv/lib/python3.12/site-packages/siliconcompiler/tools/klayout/scripts -rd SC_TOOLS_ROOT=/venv/lib/python3.12/site-packages/siliconcompiler/tools -rd SC_ROOT=/venv/lib/python3.12/site-packages/siliconcompiler
+| LOG      | job0 | write.gds            | 0 | [INFO] Loading technology file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/base/setup/klayout/skywater130.lyt
+| LOG      | job0 | write.gds            | 0 | [INFO] Technology database units are: 0.001um
+| LOG      | job0 | write.gds            | 0 | [INFO] LEF file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+| LOG      | job0 | write.gds            | 0 | [INFO] LEF file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/base/apr/sky130_fd_sc.tlef
+| LOG      | job0 | write.gds            | 0 | [INFO] Layout file: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/libs/sky130hd/gds/sky130_fd_sc_hd.gds
+| LOG      | job0 | write.gds            | 0 | [INFO] Layer properties: /root/.sc/cache/dataroot/lambdapdk-v0.2.23-fe962cb43839c2dc/lambdapdk/sky130/base/setup/klayout/sky130A.lyp
+| LOG      | job0 | write.gds            | 0 | [INFO] Read in 16 cells from DEF file
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__a21oi_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__and3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__clkbuf_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__dfrtp_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__dlygate4sd3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_2
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_4
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__fill_8
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__inv_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nand3_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__nor2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__tapvpwrvgnd_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xnor2_1
+| LOG      | job0 | write.gds            | 0 |   [INFO] DEF cell: sky130_fd_sc_hd__xor2_1
+| LOG      | job0 | write.gds            | 0 | [INFO] Copying toplevel cell 'heartbeat'
+| LOG      | job0 | write.gds            | 0 | [INFO] Checking for missing GDS/OAS...
+| LOG      | job0 | write.gds            | 0 | [INFO] All LEF cells have matching GDS/OAS cells
+| LOG      | job0 | write.gds            | 0 | [INFO] Checking for orphan cell in the final layout...
+| LOG      | job0 | write.gds            | 0 | [INFO] Writing out GDS/OAS 'outputs/heartbeat.gds.gz'
+| LOG      | job0 | write.gds            | 0 | [INFO] Opening outputs/heartbeat.gds.gz
+| LOG      | job0 | write.gds            | 0 | [INFO] Turning off layer: areaid.standardc - 81/4 : 81/4
+| LOG      | job0 | write.gds            | 0 | [INFO] Saving screenshot ((-0.3024, -0.3024), (30.5424, 30.5424)) to outputs/heartbeat.png
+| INFO     | job0 | write.gds            | 0 | Number of errors: 0
+| INFO     | job0 | write.gds            | 0 | Number of warnings: 0
+| INFO     | job0 | write.gds            | 0 | Finished task in 9.22s
