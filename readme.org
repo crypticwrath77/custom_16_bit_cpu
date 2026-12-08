@@ -1,4 +1,4 @@
-#+title: Readme
+#+title: Custom 16 bit cpu
 
 * So what is this project about?
 - this was initially about making a custom 16 bit cpu so that i could read and understand the workings behind the tech used there and also make something cool out of it.
