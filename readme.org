@@ -1,0 +1,11 @@
+#+title: Readme
+
+* So what is this project about?
+- this was initially about making a custom 16 bit cpu so that i could read and understand the workings behind the tech used there and also make something cool out of it.
+- my initial impression of something cool was running doom on this but turns out that is very difficult to do since i'll have to write my own decoder for the language that im writing for and thats something i will do later on.
+- the next best impression of something cool was trying to implement a compute in memory processor which is even more difficult to do than running doom but yea you know priorities change
+- now what this compute in memory processor essentially does is that it would compute some of the required stuff inside the memory such as matrix multiplication and give the result for the cpu to use. now the data movement from memory to the cpu is already a bit of pain and because of this they proposed this method.
+
+* now what to do?
+- compute in memory processor which would essentially perform computation of some of the stuff and provide that to the cpu easily
+- so inorder to perform this we'll have to go from the basics like constructing an sram and move on with that
