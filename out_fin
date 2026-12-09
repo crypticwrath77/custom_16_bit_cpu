@@ -1,0 +1,323 @@
+WARNING: rtl/imem.v:11: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile cpu_pipeline_final.vcd opened for output.
+
+====================================================
+          CPU-16 FINAL PIPELINE REGRESSION
+====================================================
+
+TEST 1: Arithmetic dependencies and forwarding
+PASS: ADD with forwarded LDI operands | R3 = 0x000c
+PASS: EX/MEM dependent ADD | R4 = 0x0013
+PASS: Forwarded SUB result | R5 = 0x000e
+
+TEST 2: Register zero behaviour
+PASS: R0 ignores writes | R0 = 0x0000
+PASS: Reads from R0 return zero | R1 = 0x0000
+PASS: MOV copies source through R0 | R3 = 0x0017
+PASS: R0 remains zero after arithmetic write | R4 = 0x0017
+
+TEST 3: Consecutive loads and load-use interlock
+PASS: First consecutive LOAD | R3 = 0x001e
+PASS: Second consecutive LOAD | R4 = 0x001e
+PASS: Consumer after consecutive LOADs | R5 = 0x003c
+
+TEST 4: STORE address/data forwarding
+PASS: STORE forwarded address and data | MEM[41] = 0x00ad
+PASS: LOAD observes forwarded STORE operands | R3 = 0x00ad
+
+TEST 5: LOAD-to-STORE forwarding
+PASS: Loaded value | R4 = 0x0037
+PASS: Loaded value forwarded into STORE | MEM[20] = 0x0037
+
+TEST 6: Back-to-back branches
+PASS: Second adjacent branch target | R3 = 0x002a
+PASS: Taken branch flushes wrong path | R7 = 0x0000
+
+TEST 7: JMP and branch flushing
+PASS: JMP flushes sequential instructions | R2 = 0x0000
+PASS: JMP target executes | R3 = 0x0037
+PASS: Taken BEQ flushes wrong path | R4 = 0x0000
+PASS: BEQ target executes | R5 = 0x0021
+
+TEST 8: HALT and reset
+PASS: Instruction before HALT retires | R1 = 0x0019
+PASS: Instruction after HALT is suppressed | R2 = 0x0000
+PASS: PC remains stable during HALT
+PASS: Reset returns PC to zero
+
+TEST 9: Randomized instruction stream vs reference model
+PASS: Random reference-model register | R0 = 0x0000
+PASS: Random reference-model register | R1 = 0x0001
+PASS: Random reference-model register | R2 = 0x0000
+PASS: Random reference-model register | R3 = 0x001f
+PASS: Random reference-model register | R4 = 0x005d
+PASS: Random reference-model register | R5 = 0x0073
+PASS: Random reference-model register | R6 = 0x0000
+PASS: Random reference-model register | R7 = 0xffff
+PASS: Random reference-model memory | MEM[0] = 0x005e
+PASS: Random reference-model memory | MEM[1] = 0x0014
+PASS: Random reference-model memory | MEM[2] = 0x0021
+PASS: Random reference-model memory | MEM[3] = 0x002e
+PASS: Random reference-model memory | MEM[4] = 0x003b
+PASS: Random reference-model memory | MEM[5] = 0x0048
+PASS: Random reference-model memory | MEM[6] = 0x0055
+PASS: Random reference-model memory | MEM[7] = 0x0062
+PASS: Random reference-model memory | MEM[8] = 0x006f
+PASS: Random reference-model memory | MEM[9] = 0x007c
+PASS: Random reference-model memory | MEM[10] = 0x0089
+PASS: Random reference-model memory | MEM[11] = 0x0096
+PASS: Random reference-model memory | MEM[12] = 0x00a3
+PASS: Random reference-model memory | MEM[13] = 0x00b0
+PASS: Random reference-model memory | MEM[14] = 0x00bd
+PASS: Random reference-model memory | MEM[15] = 0x00ca
+PASS: Random reference-model memory | MEM[16] = 0x00d7
+PASS: Random reference-model memory | MEM[17] = 0x00e4
+PASS: Random reference-model memory | MEM[18] = 0x00f1
+PASS: Random reference-model memory | MEM[19] = 0x00fe
+PASS: Random reference-model memory | MEM[20] = 0x010b
+PASS: Random reference-model memory | MEM[21] = 0x0118
+PASS: Random reference-model memory | MEM[22] = 0x0125
+PASS: Random reference-model memory | MEM[23] = 0x0132
+PASS: Random reference-model memory | MEM[24] = 0x013f
+PASS: Random reference-model memory | MEM[25] = 0x014c
+PASS: Random reference-model memory | MEM[26] = 0x0159
+PASS: Random reference-model memory | MEM[27] = 0x0166
+PASS: Random reference-model memory | MEM[28] = 0x0173
+PASS: Random reference-model memory | MEM[29] = 0x0180
+PASS: Random reference-model memory | MEM[30] = 0x018d
+PASS: Random reference-model memory | MEM[31] = 0x019a
+PASS: Random reference-model memory | MEM[32] = 0x01a7
+PASS: Random reference-model memory | MEM[33] = 0x01b4
+PASS: Random reference-model memory | MEM[34] = 0x01c1
+PASS: Random reference-model memory | MEM[35] = 0x01ce
+PASS: Random reference-model memory | MEM[36] = 0x01db
+PASS: Random reference-model memory | MEM[37] = 0x01e8
+PASS: Random reference-model memory | MEM[38] = 0x01f5
+PASS: Random reference-model memory | MEM[39] = 0x0202
+PASS: Random reference-model memory | MEM[40] = 0x020f
+PASS: Random reference-model memory | MEM[41] = 0x021c
+PASS: Random reference-model memory | MEM[42] = 0x0229
+PASS: Random reference-model memory | MEM[43] = 0x0236
+PASS: Random reference-model memory | MEM[44] = 0x0243
+PASS: Random reference-model memory | MEM[45] = 0x0250
+PASS: Random reference-model memory | MEM[46] = 0x025d
+PASS: Random reference-model memory | MEM[47] = 0x026a
+PASS: Random reference-model memory | MEM[48] = 0x0277
+PASS: Random reference-model memory | MEM[49] = 0x0284
+PASS: Random reference-model memory | MEM[50] = 0x0291
+PASS: Random reference-model memory | MEM[51] = 0x029e
+PASS: Random reference-model memory | MEM[52] = 0x02ab
+PASS: Random reference-model memory | MEM[53] = 0x02b8
+PASS: Random reference-model memory | MEM[54] = 0x02c5
+PASS: Random reference-model memory | MEM[55] = 0x02d2
+PASS: Random reference-model memory | MEM[56] = 0x02df
+PASS: Random reference-model memory | MEM[57] = 0x02ec
+PASS: Random reference-model memory | MEM[58] = 0x02f9
+PASS: Random reference-model memory | MEM[59] = 0x0306
+PASS: Random reference-model memory | MEM[60] = 0x0313
+PASS: Random reference-model memory | MEM[61] = 0x0320
+PASS: Random reference-model memory | MEM[62] = 0x032d
+PASS: Random reference-model memory | MEM[63] = 0x033a
+PASS: Random reference-model memory | MEM[64] = 0x0347
+PASS: Random reference-model memory | MEM[65] = 0x0354
+PASS: Random reference-model memory | MEM[66] = 0x0361
+PASS: Random reference-model memory | MEM[67] = 0x036e
+PASS: Random reference-model memory | MEM[68] = 0x037b
+PASS: Random reference-model memory | MEM[69] = 0x0388
+PASS: Random reference-model memory | MEM[70] = 0x0395
+PASS: Random reference-model memory | MEM[71] = 0x03a2
+PASS: Random reference-model memory | MEM[72] = 0x03af
+PASS: Random reference-model memory | MEM[73] = 0x03bc
+PASS: Random reference-model memory | MEM[74] = 0x03c9
+PASS: Random reference-model memory | MEM[75] = 0x03d6
+PASS: Random reference-model memory | MEM[76] = 0x03e3
+PASS: Random reference-model memory | MEM[77] = 0x03f0
+PASS: Random reference-model memory | MEM[78] = 0x03fd
+PASS: Random reference-model memory | MEM[79] = 0x040a
+PASS: Random reference-model memory | MEM[80] = 0x0417
+PASS: Random reference-model memory | MEM[81] = 0x0424
+PASS: Random reference-model memory | MEM[82] = 0x0431
+PASS: Random reference-model memory | MEM[83] = 0x043e
+PASS: Random reference-model memory | MEM[84] = 0x044b
+PASS: Random reference-model memory | MEM[85] = 0x0458
+PASS: Random reference-model memory | MEM[86] = 0x0465
+PASS: Random reference-model memory | MEM[87] = 0x0472
+PASS: Random reference-model memory | MEM[88] = 0x047f
+PASS: Random reference-model memory | MEM[89] = 0x048c
+PASS: Random reference-model memory | MEM[90] = 0x0499
+PASS: Random reference-model memory | MEM[91] = 0x04a6
+PASS: Random reference-model memory | MEM[92] = 0x04b3
+PASS: Random reference-model memory | MEM[93] = 0x04c0
+PASS: Random reference-model memory | MEM[94] = 0x005e
+PASS: Random reference-model memory | MEM[95] = 0x04da
+PASS: Random reference-model memory | MEM[96] = 0x04e7
+PASS: Random reference-model memory | MEM[97] = 0x04f4
+PASS: Random reference-model memory | MEM[98] = 0x0501
+PASS: Random reference-model memory | MEM[99] = 0x050e
+PASS: Random reference-model memory | MEM[100] = 0x051b
+PASS: Random reference-model memory | MEM[101] = 0x0528
+PASS: Random reference-model memory | MEM[102] = 0x0535
+PASS: Random reference-model memory | MEM[103] = 0x0542
+PASS: Random reference-model memory | MEM[104] = 0x054f
+PASS: Random reference-model memory | MEM[105] = 0x055c
+PASS: Random reference-model memory | MEM[106] = 0x0569
+PASS: Random reference-model memory | MEM[107] = 0x0576
+PASS: Random reference-model memory | MEM[108] = 0x0583
+PASS: Random reference-model memory | MEM[109] = 0x0590
+PASS: Random reference-model memory | MEM[110] = 0x0001
+PASS: Random reference-model memory | MEM[111] = 0x05aa
+PASS: Random reference-model memory | MEM[112] = 0x05b7
+PASS: Random reference-model memory | MEM[113] = 0x05c4
+PASS: Random reference-model memory | MEM[114] = 0x05d1
+PASS: Random reference-model memory | MEM[115] = 0x05de
+PASS: Random reference-model memory | MEM[116] = 0x05eb
+PASS: Random reference-model memory | MEM[117] = 0x05f8
+PASS: Random reference-model memory | MEM[118] = 0x0605
+PASS: Random reference-model memory | MEM[119] = 0x0612
+PASS: Random reference-model memory | MEM[120] = 0x061f
+PASS: Random reference-model memory | MEM[121] = 0x062c
+PASS: Random reference-model memory | MEM[122] = 0x0639
+PASS: Random reference-model memory | MEM[123] = 0x0646
+PASS: Random reference-model memory | MEM[124] = 0x0653
+PASS: Random reference-model memory | MEM[125] = 0x0660
+PASS: Random reference-model memory | MEM[126] = 0x066d
+PASS: Random reference-model memory | MEM[127] = 0x067a
+PASS: Random reference-model memory | MEM[128] = 0x0687
+PASS: Random reference-model memory | MEM[129] = 0x0694
+PASS: Random reference-model memory | MEM[130] = 0x06a1
+PASS: Random reference-model memory | MEM[131] = 0x06ae
+PASS: Random reference-model memory | MEM[132] = 0x06bb
+PASS: Random reference-model memory | MEM[133] = 0x06c8
+PASS: Random reference-model memory | MEM[134] = 0x06d5
+PASS: Random reference-model memory | MEM[135] = 0x06e2
+PASS: Random reference-model memory | MEM[136] = 0x06ef
+PASS: Random reference-model memory | MEM[137] = 0x06fc
+PASS: Random reference-model memory | MEM[138] = 0x0709
+PASS: Random reference-model memory | MEM[139] = 0x0716
+PASS: Random reference-model memory | MEM[140] = 0x0723
+PASS: Random reference-model memory | MEM[141] = 0x0730
+PASS: Random reference-model memory | MEM[142] = 0x073d
+PASS: Random reference-model memory | MEM[143] = 0x074a
+PASS: Random reference-model memory | MEM[144] = 0x0757
+PASS: Random reference-model memory | MEM[145] = 0x0764
+PASS: Random reference-model memory | MEM[146] = 0x0771
+PASS: Random reference-model memory | MEM[147] = 0x077e
+PASS: Random reference-model memory | MEM[148] = 0x078b
+PASS: Random reference-model memory | MEM[149] = 0x0798
+PASS: Random reference-model memory | MEM[150] = 0x07a5
+PASS: Random reference-model memory | MEM[151] = 0x07b2
+PASS: Random reference-model memory | MEM[152] = 0x07bf
+PASS: Random reference-model memory | MEM[153] = 0x07cc
+PASS: Random reference-model memory | MEM[154] = 0x07d9
+PASS: Random reference-model memory | MEM[155] = 0x07e6
+PASS: Random reference-model memory | MEM[156] = 0x07f3
+PASS: Random reference-model memory | MEM[157] = 0x0800
+PASS: Random reference-model memory | MEM[158] = 0x080d
+PASS: Random reference-model memory | MEM[159] = 0x081a
+PASS: Random reference-model memory | MEM[160] = 0x0827
+PASS: Random reference-model memory | MEM[161] = 0x0834
+PASS: Random reference-model memory | MEM[162] = 0x0841
+PASS: Random reference-model memory | MEM[163] = 0x084e
+PASS: Random reference-model memory | MEM[164] = 0x085b
+PASS: Random reference-model memory | MEM[165] = 0x0868
+PASS: Random reference-model memory | MEM[166] = 0x0875
+PASS: Random reference-model memory | MEM[167] = 0x0882
+PASS: Random reference-model memory | MEM[168] = 0x088f
+PASS: Random reference-model memory | MEM[169] = 0x089c
+PASS: Random reference-model memory | MEM[170] = 0x08a9
+PASS: Random reference-model memory | MEM[171] = 0x08b6
+PASS: Random reference-model memory | MEM[172] = 0x08c3
+PASS: Random reference-model memory | MEM[173] = 0x08d0
+PASS: Random reference-model memory | MEM[174] = 0x08dd
+PASS: Random reference-model memory | MEM[175] = 0x08ea
+PASS: Random reference-model memory | MEM[176] = 0x08f7
+PASS: Random reference-model memory | MEM[177] = 0x0904
+PASS: Random reference-model memory | MEM[178] = 0x0911
+PASS: Random reference-model memory | MEM[179] = 0x091e
+PASS: Random reference-model memory | MEM[180] = 0x092b
+PASS: Random reference-model memory | MEM[181] = 0x0938
+PASS: Random reference-model memory | MEM[182] = 0x0945
+PASS: Random reference-model memory | MEM[183] = 0x0952
+PASS: Random reference-model memory | MEM[184] = 0x095f
+PASS: Random reference-model memory | MEM[185] = 0x096c
+PASS: Random reference-model memory | MEM[186] = 0x0979
+PASS: Random reference-model memory | MEM[187] = 0x0986
+PASS: Random reference-model memory | MEM[188] = 0x0993
+PASS: Random reference-model memory | MEM[189] = 0x09a0
+PASS: Random reference-model memory | MEM[190] = 0x09ad
+PASS: Random reference-model memory | MEM[191] = 0x09ba
+PASS: Random reference-model memory | MEM[192] = 0x09c7
+PASS: Random reference-model memory | MEM[193] = 0x09d4
+PASS: Random reference-model memory | MEM[194] = 0x09e1
+PASS: Random reference-model memory | MEM[195] = 0x09ee
+PASS: Random reference-model memory | MEM[196] = 0x09fb
+PASS: Random reference-model memory | MEM[197] = 0x0a08
+PASS: Random reference-model memory | MEM[198] = 0x0a15
+PASS: Random reference-model memory | MEM[199] = 0x0a22
+PASS: Random reference-model memory | MEM[200] = 0x0a2f
+PASS: Random reference-model memory | MEM[201] = 0x0a3c
+PASS: Random reference-model memory | MEM[202] = 0x0a49
+PASS: Random reference-model memory | MEM[203] = 0x0a56
+PASS: Random reference-model memory | MEM[204] = 0x0a63
+PASS: Random reference-model memory | MEM[205] = 0x0a70
+PASS: Random reference-model memory | MEM[206] = 0x0a7d
+PASS: Random reference-model memory | MEM[207] = 0x0a8a
+PASS: Random reference-model memory | MEM[208] = 0x0a97
+PASS: Random reference-model memory | MEM[209] = 0x0aa4
+PASS: Random reference-model memory | MEM[210] = 0x0ab1
+PASS: Random reference-model memory | MEM[211] = 0x0abe
+PASS: Random reference-model memory | MEM[212] = 0x0acb
+PASS: Random reference-model memory | MEM[213] = 0x0ad8
+PASS: Random reference-model memory | MEM[214] = 0x0ae5
+PASS: Random reference-model memory | MEM[215] = 0x0af2
+PASS: Random reference-model memory | MEM[216] = 0x0aff
+PASS: Random reference-model memory | MEM[217] = 0x0b0c
+PASS: Random reference-model memory | MEM[218] = 0x0b19
+PASS: Random reference-model memory | MEM[219] = 0x0b26
+PASS: Random reference-model memory | MEM[220] = 0x0b33
+PASS: Random reference-model memory | MEM[221] = 0x0b40
+PASS: Random reference-model memory | MEM[222] = 0x0b4d
+PASS: Random reference-model memory | MEM[223] = 0x0b5a
+PASS: Random reference-model memory | MEM[224] = 0x0b67
+PASS: Random reference-model memory | MEM[225] = 0x0b74
+PASS: Random reference-model memory | MEM[226] = 0x0b81
+PASS: Random reference-model memory | MEM[227] = 0x0b8e
+PASS: Random reference-model memory | MEM[228] = 0x0b9b
+PASS: Random reference-model memory | MEM[229] = 0x0ba8
+PASS: Random reference-model memory | MEM[230] = 0x0bb5
+PASS: Random reference-model memory | MEM[231] = 0x0bc2
+PASS: Random reference-model memory | MEM[232] = 0x0bcf
+PASS: Random reference-model memory | MEM[233] = 0x0bdc
+PASS: Random reference-model memory | MEM[234] = 0x0be9
+PASS: Random reference-model memory | MEM[235] = 0x0bf6
+PASS: Random reference-model memory | MEM[236] = 0x0c03
+PASS: Random reference-model memory | MEM[237] = 0x0c10
+PASS: Random reference-model memory | MEM[238] = 0x0c1d
+PASS: Random reference-model memory | MEM[239] = 0x0c2a
+PASS: Random reference-model memory | MEM[240] = 0x0c37
+PASS: Random reference-model memory | MEM[241] = 0x0c44
+PASS: Random reference-model memory | MEM[242] = 0x0c51
+PASS: Random reference-model memory | MEM[243] = 0x0c5e
+PASS: Random reference-model memory | MEM[244] = 0x0c6b
+PASS: Random reference-model memory | MEM[245] = 0x0c78
+PASS: Random reference-model memory | MEM[246] = 0x0c85
+PASS: Random reference-model memory | MEM[247] = 0x0c92
+PASS: Random reference-model memory | MEM[248] = 0x0c9f
+PASS: Random reference-model memory | MEM[249] = 0x0cac
+PASS: Random reference-model memory | MEM[250] = 0x0001
+PASS: Random reference-model memory | MEM[251] = 0x0cc6
+PASS: Random reference-model memory | MEM[252] = 0x0cd3
+PASS: Random reference-model memory | MEM[253] = 0x0ce0
+PASS: Random reference-model memory | MEM[254] = 0x0ced
+PASS: Random reference-model memory | MEM[255] = 0x0cfa
+
+====================================================
+                 FINAL SUMMARY
+====================================================
+Total checks : 288
+Passed       : 288
+Failed       : 0
+
+ALL FINAL PIPELINE TESTS PASSED!
+====================================================
+tests/cpu_pipeline_final_tb.v:570: $finish called at 5417000 (1ps)

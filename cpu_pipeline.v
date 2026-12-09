@@ -164,14 +164,13 @@ module cpu_pipeline(
         .zero_flag(zero_flag)
     );
 
-    dmem dmem0 (
-        .clk(clk),
-        .write_enable(EX_MEM_mem_write),
-        .addr(EX_MEM_alu_result),
-        .write_data(EX_MEM_read2),
-        .read_data(mem_read_data)
-    );
-
+	dmem_async dmem0 (
+			.clk(clk),
+			.write_enable(EX_MEM_mem_write),
+			.addr(EX_MEM_alu_result[7:0]),
+			.write_data(EX_MEM_read2),
+			.read_data(mem_read_data)
+			);
     // ---------------- IF stage ----------------
     always @(posedge clk) begin
         if (reset) begin

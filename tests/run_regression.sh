@@ -14,8 +14,9 @@ RTL=(
     rtl/alu.v
     rtl/regfile.v
     rtl/dmem.v
-    rtl/instruction_memory.v
+    rtl/imem.v
 )
+
 
 TOTAL=0
 PASSED=0
