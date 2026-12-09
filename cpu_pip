@@ -1,0 +1,220 @@
+WARNING: rtl/imem.v:11: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile pipeline_regression.vcd opened for output.
+
+============================================
+       CPU-16 PIPELINE REGRESSION
+============================================
+
+TEST 1: Arithmetic dependencies
+FAIL: ADD R1 + R2 | R3 expected 12, got 0
+FAIL: Dependent ADD | R4 expected 19, got 0
+
+TEST 2: EX/MEM forwarding
+FAIL: First ADD | R3 expected 13, got 0
+FAIL: EX/MEM forwarded result | R4 expected 23, got 0
+
+TEST 3: MEM/WB forwarding
+FAIL: MEM/WB forwarded operands | R3 expected 11, got 0
+
+TEST 4: LOAD -> ADD
+FAIL: LOAD result | R3 expected 77, got 0
+FAIL: LOAD -> ADD result | R4 expected 154, got 0
+
+TEST 5: LOAD -> STORE
+FAIL: LOAD value | R4 expected 55, got 0
+FAIL: LOAD -> STORE forwarding | MEM[20] expected 55, got 0
+
+TEST 6: BEQ and BNE
+FAIL: BEQ taken | R3 expected 42, got 0
+FAIL: BNE taken | R5 expected 33, got 0
+FAIL: BNE not taken | R6 expected 66, got 0
+
+TEST 7: Branch flushing
+PASS: Wrong-path instructions flushed | R7 = 0
+FAIL: Branch target executed | R3 expected 42, got 0
+
+TEST 8: JMP
+PASS:  flushes wrong-path instructions | R2 = 0
+FAIL: JMP target executed | R3 expected 55, got 0
+
+TEST 9: HALT and reset
+FAIL: Instruction before HALT | R1 expected 25, got 0
+PASS: truction after HALT not executed | R2 = 0
+PASS: HALT holds the program counter
+PASS: Reset returns PC to zero
+
+============================================
+       PIPELINE REGRESSION SUMMARY
+============================================
+Total checks : 20
+Passed       : 5
+Failed       : 15
+
+PIPELINE REGRESSION FAILED!
+============================================
+tests/cpu_pipeline_regression_tb.v:485: $finish called at 4017000 (1ps)
+WARNING: rtl/imem.v:11: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile pipeline_regression.vcd opened for output.
+
+============================================
+       CPU-16 PIPELINE REGRESSION
+============================================
+
+TEST 1: Arithmetic dependencies
+FAIL: ADD R1 + R2 | R3 expected 12, got 0
+FAIL: Dependent ADD | R4 expected 19, got 0
+
+TEST 2: EX/MEM forwarding
+FAIL: First ADD | R3 expected 13, got 0
+FAIL: EX/MEM forwarded result | R4 expected 23, got 0
+
+TEST 3: MEM/WB forwarding
+FAIL: MEM/WB forwarded operands | R3 expected 11, got 0
+
+TEST 4: LOAD -> ADD
+FAIL: LOAD result | R3 expected 77, got 0
+FAIL: LOAD -> ADD result | R4 expected 154, got 0
+
+TEST 5: LOAD -> STORE
+FAIL: LOAD value | R4 expected 55, got 0
+FAIL: LOAD -> STORE forwarding | MEM[20] expected 55, got 0
+
+TEST 6: BEQ and BNE
+FAIL: BEQ taken | R3 expected 42, got 0
+FAIL: BNE taken | R5 expected 33, got 0
+FAIL: BNE not taken | R6 expected 66, got 0
+
+TEST 7: Branch flushing
+PASS: Wrong-path instructions flushed | R7 = 0
+FAIL: Branch target executed | R3 expected 42, got 0
+
+TEST 8: JMP
+PASS:  flushes wrong-path instructions | R2 = 0
+FAIL: JMP target executed | R3 expected 55, got 0
+
+TEST 9: HALT and reset
+FAIL: Instruction before HALT | R1 expected 25, got 0
+PASS: truction after HALT not executed | R2 = 0
+PASS: HALT holds the program counter
+PASS: Reset returns PC to zero
+
+============================================
+       PIPELINE REGRESSION SUMMARY
+============================================
+Total checks : 20
+Passed       : 5
+Failed       : 15
+
+PIPELINE REGRESSION FAILED!
+============================================
+tests/cpu_pipeline_regression_tb.v:485: $finish called at 4017000 (1ps)
+WARNING: rtl/imem.v:11: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile pipeline_regression.vcd opened for output.
+
+============================================
+       CPU-16 PIPELINE REGRESSION
+============================================
+
+TEST 1: Arithmetic dependencies
+FAIL: ADD R1 + R2 | R3 expected 12, got 7
+FAIL: Dependent ADD | R4 expected 19, got 14
+
+TEST 2: EX/MEM forwarding
+FAIL: First ADD | R3 expected 13, got 3
+FAIL: EX/MEM forwarded result | R4 expected 23, got 3
+
+TEST 3: MEM/WB forwarding
+FAIL: MEM/WB forwarded operands | R3 expected 11, got 2
+
+TEST 4: LOAD -> ADD
+PASS: LOAD result | R3 = 77
+PASS: LOAD -> ADD result | R4 = 154
+
+TEST 5: LOAD -> STORE
+PASS: LOAD value | R4 = 55
+PASS: LOAD -> STORE forwarding | MEM[20] = 55
+
+TEST 6: BEQ and BNE
+PASS: BEQ taken | R3 = 42
+PASS: BNE taken | R5 = 33
+FAIL: BNE not taken | R6 expected 66, got 77
+
+TEST 7: Branch flushing
+FAIL: Wrong-path instructions flushed | R7 expected 0, got 88
+PASS: Branch target executed | R3 = 42
+
+TEST 8: JMP
+PASS:  flushes wrong-path instructions | R2 = 0
+PASS: JMP target executed | R3 = 55
+
+TEST 9: HALT and reset
+FAIL: Instruction before HALT | R1 expected 25, got 0
+PASS: truction after HALT not executed | R2 = 0
+PASS: HALT holds the program counter
+PASS: Reset returns PC to zero
+
+============================================
+       PIPELINE REGRESSION SUMMARY
+============================================
+Total checks : 20
+Passed       : 12
+Failed       : 8
+
+PIPELINE REGRESSION FAILED!
+============================================
+tests/cpu_pipeline_regression_tb.v:486: $finish called at 4017000 (1ps)
+WARNING: rtl/imem.v:11: $readmemh(out.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile pipeline_regression.vcd opened for output.
+
+============================================
+       CPU-16 PIPELINE REGRESSION
+============================================
+
+TEST 1: Arithmetic dependencies
+PASS: ADD R1 + R2 | R3 = 12
+PASS: Dependent ADD | R4 = 19
+
+TEST 2: EX/MEM forwarding
+PASS: First ADD | R3 = 13
+PASS: EX/MEM forwarded result | R4 = 23
+
+TEST 3: MEM/WB forwarding
+PASS: MEM/WB forwarded operands | R3 = 11
+
+TEST 4: LOAD -> ADD
+PASS: LOAD result | R3 = 77
+PASS: LOAD -> ADD result | R4 = 154
+
+TEST 5: LOAD -> STORE
+PASS: LOAD value | R4 = 55
+PASS: LOAD -> STORE forwarding | MEM[20] = 55
+
+TEST 6: BEQ and BNE
+PASS: BEQ taken | R3 = 42
+PASS: BNE taken | R5 = 33
+PASS: BNE not taken | R6 = 77
+
+TEST 7: Branch flushing
+PASS: Wrong-path instructions flushed | R7 = 0
+PASS: Branch target executed | R3 = 42
+
+TEST 8: JMP
+PASS:  flushes wrong-path instructions | R2 = 0
+PASS: JMP target executed | R3 = 55
+
+TEST 9: HALT and reset
+PASS: Instruction before HALT | R1 = 25
+PASS: truction after HALT not executed | R2 = 0
+PASS: HALT holds the program counter
+PASS: Reset returns PC to zero
+
+============================================
+       PIPELINE REGRESSION SUMMARY
+============================================
+Total checks : 20
+Passed       : 20
+Failed       : 0
+
+ALL PIPELINE TESTS PASSED!
+============================================
+tests/cpu_pipeline_regression_tb.v:504: $finish called at 4017000 (1ps)
