@@ -9,3 +9,5 @@
 * now what to do?
 - compute in memory processor which would essentially perform computation of some of the stuff and provide that to the cpu easily
 - so inorder to perform this we'll have to go from the basics like constructing an sram and move on with that
+- but ig before all of this we might have to actually run doom and check it out once
+- so the first priority as of now is to make doom compatible for this processor and run it properly is what an idiot would say and so we'll go with that lmao
