@@ -1,6 +1,0 @@
-LDI R1, 9
-LDI R2, 7
-STORE R1, [R2]     ; mem[7] = 9
-LOAD R3, [R2]
-ADD R4, R3, R3
-HALT
