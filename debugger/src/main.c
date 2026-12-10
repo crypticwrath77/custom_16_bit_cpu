@@ -11,12 +11,24 @@
 #include <signal.h>
 
 #define MAX_LINE 512
+#define DEFAULT_LIMIT 1000
+#define DEFAULT_DISASM_COUNT 8
 
-#define CMD_STEP      1
-#define CMD_REGS      2
-#define CMD_PIPELINE  4
-#define CMD_RESET     5
-#define CMD_QUIT      9
+#define CMD_STEP        1
+#define CMD_REGS        2
+#define CMD_MEMORY      3
+#define CMD_PIPELINE    4
+#define CMD_RESET       5
+#define CMD_RUN         6
+#define CMD_CONTINUE    7
+#define CMD_DISASM      8
+#define CMD_QUIT        9
+#define CMD_INSTRUCTION 10
+#define CMD_BREAK_SET   11
+#define CMD_BREAK_DEL   12
+#define CMD_BREAK_LIST  13
+#define CMD_BREAK_CLEAR 14
+#define CMD_STEP_INST   15
 
 typedef struct {
     pid_t pid;
@@ -35,9 +47,9 @@ static int write_all(int fd, const char *buffer, size_t length)
     size_t total = 0;
 
     while (total < length) {
-        ssize_t written = write(fd, buffer + total, length - total);
+        ssize_t n = write(fd, buffer + total, length - total);
 
-        if (written < 0) {
+        if (n < 0) {
             if (errno == EINTR)
                 continue;
 
@@ -45,10 +57,10 @@ static int write_all(int fd, const char *buffer, size_t length)
             return -1;
         }
 
-        if (written == 0)
+        if (n == 0)
             return -1;
 
-        total += (size_t)written;
+        total += (size_t)n;
     }
 
     return 0;
@@ -105,8 +117,6 @@ static int simulator_start(const char *sim_path)
     }
 
     if (pid == 0) {
-        /* Child: connect pipes to simulator stdin/stdout. */
-
         close(to_child[1]);
         close(from_child[0]);
 
@@ -124,8 +134,6 @@ static int simulator_start(const char *sim_path)
         perror("exec vvp");
         _exit(127);
     }
-
-    /* Parent process. */
 
     close(to_child[0]);
     close(from_child[1]);
@@ -149,25 +157,24 @@ static int simulator_start(const char *sim_path)
         return -1;
     }
 
-    /*
-     * The testbench emits DEBUGGER_READY and @@END
-     * after reset. No startup ping is necessary.
-     */
-
     printf("[debugger] Waiting for simulator startup...\n");
     fflush(stdout);
 
-    if (simulator_read_response() < 0)
-        return -1;
-
-    return 0;
+    return simulator_read_response();
 }
 
-static int simulator_command(int command)
+static int simulator_command(int command, int arg1, int arg2)
 {
-    char buffer[32];
+    char buffer[64];
 
-    int length = snprintf(buffer, sizeof(buffer), "%d\n", command);
+    int length = snprintf(
+        buffer,
+        sizeof(buffer),
+        "%d %d %d\n",
+        command,
+        arg1,
+        arg2
+    );
 
     if (length < 0 || (size_t)length >= sizeof(buffer))
         return -1;
@@ -181,11 +188,8 @@ static int simulator_command(int command)
 static void simulator_stop(void)
 {
     if (sim.input_fd >= 0) {
-        /*
-         * Send QUIT only while the simulator is running.
-         */
         if (sim.pid > 0)
-            simulator_command(CMD_QUIT);
+            simulator_command(CMD_QUIT, 0, 0);
 
         close(sim.input_fd);
         sim.input_fd = -1;
@@ -197,14 +201,34 @@ static void simulator_stop(void)
     }
 
     if (sim.pid > 0) {
-        int status;
-        waitpid(sim.pid, &status, 0);
+        waitpid(sim.pid, NULL, 0);
         sim.pid = 0;
     }
 }
 
 /* ============================================================
-   COMMAND INTERFACE
+   INPUT VALIDATION
+   ============================================================ */
+
+static int parse_integer(const char *input, long min, long max,
+                         int *result)
+{
+    char *end;
+    errno = 0;
+
+    long value = strtol(input, &end, 0);
+
+    if (input == end || *end != '\0' ||
+        errno == ERANGE || value < min || value > max) {
+        return -1;
+    }
+
+    *result = (int)value;
+    return 0;
+}
+
+/* ============================================================
+   HELP
    ============================================================ */
 
 static void print_help(void)
@@ -215,23 +239,41 @@ static void print_help(void)
         "------------------------\n"
         "\n"
         "Execution:\n"
-        "  step       Advance one clock cycle\n"
-        "  s          Alias for step\n"
+        "  step [N]       Advance N clock cycles\n"
+        "  stepi          Execute one instruction\n"
+        "  si             Alias for stepi\n"
+        "  run [N]        Execute until HALT, breakpoint or limit\n"
+        "  continue [N]   Resume execution\n"
+        "  c [N]          Alias for continue\n"
         "\n"
         "Inspection:\n"
-        "  regs       Display registers\n"
-        "  r          Alias for regs\n"
+        "  regs           Display registers\n"
+        "  r              Alias for regs\n"
+        "  pipeline       Display pipeline state\n"
+        "  p              Alias for pipeline\n"
+        "  mem A N        Display N data-memory words\n"
+        "  disasm [A] [N] Disassemble instructions\n"
+        "  instruction    Disassemble instruction at current PC\n"
         "\n"
-        "  pipeline   Display pipeline state\n"
-        "  p          Alias for pipeline\n"
+        "Breakpoints:\n"
+        "  break A        Set breakpoint at address A\n"
+        "  delete A       Delete breakpoint at address A\n"
+        "  breakpoints    List active breakpoints\n"
+        "  clear          Remove all breakpoints\n"
         "\n"
         "Control:\n"
-        "  reset      Reset CPU\n"
-        "  help       Display this help\n"
-        "  quit       Exit debugger\n"
+        "  reset          Reset CPU\n"
+        "  help           Display help\n"
+        "  quit           Exit debugger\n"
         "\n"
+        "Numeric arguments support decimal and hexadecimal.\n"
+        "Default execution limit: 1000 cycles.\n\n"
     );
 }
+
+/* ============================================================
+   COMMAND EXECUTION
+   ============================================================ */
 
 static int execute_command(char *input)
 {
@@ -239,6 +281,15 @@ static int execute_command(char *input)
 
     if (!command)
         return 1;
+
+    char *arg1 = strtok(NULL, " \t\n");
+    char *arg2 = strtok(NULL, " \t\n");
+    char *extra = strtok(NULL, " \t\n");
+
+    if (extra) {
+        printf("Too many arguments.\n");
+        return 1;
+    }
 
     if (strcmp(command, "quit") == 0 ||
         strcmp(command, "exit") == 0 ||
@@ -253,34 +304,266 @@ static int execute_command(char *input)
         return 1;
     }
 
+    /* STEP BY CLOCK CYCLES */
+
     if (strcmp(command, "step") == 0 ||
         strcmp(command, "s") == 0) {
-        if (simulator_command(CMD_STEP) < 0)
+
+        int cycles = 1;
+
+        if (arg1 && parse_integer(arg1, 1, 1000000, &cycles) < 0) {
+            printf("Invalid cycle count.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_STEP, cycles, 0) < 0)
             return 0;
 
         return 1;
     }
+
+    /* STEP BY INSTRUCTION */
+
+    if (strcmp(command, "stepi") == 0 ||
+        strcmp(command, "si") == 0) {
+
+        if (arg1 || arg2) {
+            printf("Usage: stepi\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_STEP_INST, 0, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* RUN */
+
+    if (strcmp(command, "run") == 0) {
+
+        int limit = DEFAULT_LIMIT;
+
+        if (arg1 && parse_integer(arg1, 1, 1000000, &limit) < 0) {
+            printf("Invalid execution limit.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_RUN, limit, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* CONTINUE */
+
+    if (strcmp(command, "continue") == 0 ||
+        strcmp(command, "c") == 0) {
+
+        int limit = DEFAULT_LIMIT;
+
+        if (arg1 && parse_integer(arg1, 1, 1000000, &limit) < 0) {
+            printf("Invalid execution limit.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_CONTINUE, limit, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* REGISTERS */
 
     if (strcmp(command, "regs") == 0 ||
         strcmp(command, "registers") == 0 ||
         strcmp(command, "r") == 0) {
-        if (simulator_command(CMD_REGS) < 0)
+
+        if (arg1 || arg2) {
+            printf("Usage: regs\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_REGS, 0, 0) < 0)
             return 0;
 
         return 1;
     }
+
+    /* PIPELINE */
 
     if (strcmp(command, "pipeline") == 0 ||
         strcmp(command, "pipe") == 0 ||
         strcmp(command, "p") == 0) {
-        if (simulator_command(CMD_PIPELINE) < 0)
+
+        if (arg1 || arg2) {
+            printf("Usage: pipeline\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_PIPELINE, 0, 0) < 0)
             return 0;
 
         return 1;
     }
 
+    /* MEMORY */
+
+    if (strcmp(command, "mem") == 0) {
+
+        int address;
+        int words;
+
+        if (!arg1 || !arg2) {
+            printf("Usage: mem <address> <word_count>\n");
+            return 1;
+        }
+
+        if (parse_integer(arg1, 0, 255, &address) < 0 ||
+            parse_integer(arg2, 1, 256, &words) < 0) {
+            printf("Invalid memory range. Addresses: 0-255.\n");
+            return 1;
+        }
+
+        if (address + words > 256) {
+            printf("Memory range exceeds 256 words.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_MEMORY, address, words) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* DISASSEMBLY */
+
+    if (strcmp(command, "disasm") == 0) {
+
+        int address = -1;
+        int words = DEFAULT_DISASM_COUNT;
+
+        if (arg1 && parse_integer(arg1, 0, 255, &address) < 0) {
+            printf("Invalid instruction address.\n");
+            return 1;
+        }
+
+        if (arg2 && parse_integer(arg2, 1, 256, &words) < 0) {
+            printf("Invalid instruction count.\n");
+            return 1;
+        }
+
+        if (address >= 0 && address + words > 256) {
+            printf("Disassembly range exceeds instruction memory.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_DISASM, address, words) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    if (strcmp(command, "instruction") == 0) {
+
+        if (arg1 || arg2) {
+            printf("Usage: instruction\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_INSTRUCTION, 0, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* SET BREAKPOINT */
+
+    if (strcmp(command, "break") == 0 ||
+        strcmp(command, "b") == 0) {
+
+        int address;
+
+        if (!arg1 || arg2) {
+            printf("Usage: break <address>\n");
+            return 1;
+        }
+
+        if (parse_integer(arg1, 0, 255, &address) < 0) {
+            printf("Invalid breakpoint address. Use 0-255.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_BREAK_SET, address, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* DELETE BREAKPOINT */
+
+    if (strcmp(command, "delete") == 0 ||
+        strcmp(command, "d") == 0) {
+
+        int address;
+
+        if (!arg1 || arg2) {
+            printf("Usage: delete <address>\n");
+            return 1;
+        }
+
+        if (parse_integer(arg1, 0, 255, &address) < 0) {
+            printf("Invalid breakpoint address. Use 0-255.\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_BREAK_DEL, address, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* LIST BREAKPOINTS */
+
+    if (strcmp(command, "breakpoints") == 0 ||
+        strcmp(command, "bl") == 0) {
+
+        if (arg1 || arg2) {
+            printf("Usage: breakpoints\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_BREAK_LIST, 0, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* CLEAR BREAKPOINTS */
+
+    if (strcmp(command, "clear") == 0) {
+
+        if (arg1 || arg2) {
+            printf("Usage: clear\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_BREAK_CLEAR, 0, 0) < 0)
+            return 0;
+
+        return 1;
+    }
+
+    /* RESET */
+
     if (strcmp(command, "reset") == 0) {
-        if (simulator_command(CMD_RESET) < 0)
+
+        if (arg1 || arg2) {
+            printf("Usage: reset\n");
+            return 1;
+        }
+
+        if (simulator_command(CMD_RESET, 0, 0) < 0)
             return 0;
 
         return 1;
@@ -340,4 +623,3 @@ int main(void)
 
     return EXIT_SUCCESS;
 }
-
