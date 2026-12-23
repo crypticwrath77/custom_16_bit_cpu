@@ -1,0 +1,7 @@
+#+title: A microprocessor implemented in 65nm cmos
+
+#+setupfile: ~/.config/doom/org-setup.org
+
+
+- one of the the important point to note here is the recent advances made to the charge domain in memory computing.
+-
