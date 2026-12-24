@@ -34,7 +34,7 @@ module slow_dmem
    reg busy;
    reg [7:0] count;
 
-   wire	     read_from_there = (addr=CYCLE_ADDR) && !we;
+   wire	     read_from_there = (addr==CYCLE_ADDR) && !we;
 
    always @(posedge clk) begin
       if (rst) begin

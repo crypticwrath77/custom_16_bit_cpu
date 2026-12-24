@@ -1,4 +1,3 @@
-
 module dmem (
     input wire clk,
     input wire write_enable,

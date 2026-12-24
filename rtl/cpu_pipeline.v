@@ -15,6 +15,14 @@
     - load-use hazard : one-cycle stall (PC and IF/ID held, bubble into ID/EX)
     - control hazards : branch/jump resolved in EX, flush IF/ID and ID/EX
     - HALT            : holds PC and IF/ID once HALT reaches ID
+    - memory stall    : data memory takes several cycles (slow_dmem); while a
+                        LOAD/STORE waits in MEM, PC, IF/ID, ID/EX and EX/MEM
+                        are held and a bubble goes into MEM/WB
+
+  Memory map:
+    0x0000-0x00FF : data memory (256 words, addr[7:0], 10-cycle access)
+    0xFFF0        : cycle counter, read-only (LOAD returns low 16 bits, 1 cycle)
+                    e.g.  LDI r1, 0x0F ; NOR r1, r1, r1   -> r1 = 0xFFF0
 
   Instruction field layout (matches assembler.py):
     R-type : op[15:12] rd[11:9] rs1[8:6] rs2[5:3]
@@ -104,6 +112,12 @@ module cpu_pipeline(
     wire load_use_stall = ID_EX_mem_read && (ID_EX_rd != 3'b000) &&
                           (ID_EX_rd == rf_rs1 || ID_EX_rd == rf_rs2);
 
+    // ---------------- memory stall ----------------
+    // A LOAD/STORE in MEM waits until slow_dmem raises ready.
+    wire mem_req   = EX_MEM_mem_read | EX_MEM_mem_write;
+    wire mem_ready;
+    wire stall_mem = mem_req & ~mem_ready;
+
     // ---------------- EX stage: forwarding ----------------
     // The instruction in MEM may be a LOAD, in which case its result is the
     // data memory output and not the ALU result.
@@ -164,19 +178,32 @@ module cpu_pipeline(
         .zero_flag(zero_flag)
     );
 
-	dmem_async dmem0 (
-			.clk(clk),
-			.write_enable(EX_MEM_mem_write),
-			.addr(EX_MEM_alu_result[7:0]),
-			.write_data(EX_MEM_read2),
-			.read_data(mem_read_data)
-			);
+    // Slow data memory: 10 cycles per access, cycle counter at 0xFFF0.
+    // The full 16-bit address goes in so 0xFFF0 can be decoded; normal
+    // accesses still use addr[7:0] like dmem_async did.
+    slow_dmem #(
+        .IDX_W(8),
+        .LATENCY(10)
+    ) dmem0 (
+        .clk(clk),
+        .rst(reset),
+        .req(mem_req),
+        .we(EX_MEM_mem_write),
+        .addr(EX_MEM_alu_result),
+        .wdata(EX_MEM_read2),
+        .rdata(mem_read_data),
+        .ready(mem_ready)
+    );
     // ---------------- IF stage ----------------
     always @(posedge clk) begin
         if (reset) begin
             pc                <= 16'b0;
             IF_ID_instruction <= 16'b0;
             IF_ID_pc          <= 16'b0;
+        end else if (stall_mem) begin
+            // memory busy: hold PC and IF/ID. Checked before branch_taken,
+            // because a branch in EX must wait for the stall to end too.
+            pc                <= pc;
         end else if (branch_taken) begin
             // checked first so a wrong-path HALT still gets flushed
             pc                <= branch_target;
@@ -217,7 +244,14 @@ module cpu_pipeline(
 
     // ---------------- ID/EX pipeline register ----------------
     always @(posedge clk) begin
-        if (reset || branch_taken || load_use_stall) begin
+        if (!reset && stall_mem) begin
+            // memory busy: hold ID/EX, but refresh the operands with the
+            // forwarded values. The instruction in WB that this one depends
+            // on leaves the pipeline during the stall, so without this the
+            // forwarded value would be lost and the stale one used.
+            ID_EX_read1     <= fwd_a;
+            ID_EX_read2     <= fwd_b;
+        end else if (reset || branch_taken || load_use_stall) begin
             // flush / bubble
             ID_EX_read1     <= 0; ID_EX_read2     <= 0;
             ID_EX_imm8      <= 0; ID_EX_rd        <= 0;
@@ -254,6 +288,8 @@ module cpu_pipeline(
             EX_MEM_rd         <= 0; EX_MEM_zero_flag <= 0;
             EX_MEM_reg_write  <= 0; EX_MEM_mem_read  <= 0;
             EX_MEM_mem_write  <= 0;
+        end else if (stall_mem) begin
+            // memory busy: hold EX/MEM so addr/data stay stable for slow_dmem
         end else begin
             EX_MEM_alu_result <= alu_result;
             EX_MEM_read2      <= fwd_b;     // forwarded value, so STORE data is current
@@ -270,6 +306,10 @@ module cpu_pipeline(
         if (reset) begin
             MEM_WB_alu_result <= 0; MEM_WB_mem_data  <= 0;
             MEM_WB_rd         <= 0; MEM_WB_reg_write <= 0;
+            MEM_WB_mem_read   <= 0;
+        end else if (stall_mem) begin
+            // memory busy: bubble into WB so nothing is written twice
+            MEM_WB_reg_write  <= 0;
             MEM_WB_mem_read   <= 0;
         end else begin
             MEM_WB_alu_result <= EX_MEM_alu_result;

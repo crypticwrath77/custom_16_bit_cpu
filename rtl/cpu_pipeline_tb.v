@@ -1,4 +1,3 @@
-
 module cpu_pipeline_tb;
 
     reg clk, reset;
@@ -23,7 +22,7 @@ module cpu_pipeline_tb;
         #1 reset = 0;
 
         // Allow the program to execute.
-        repeat (25) @(posedge clk);
+        repeat (200) @(posedge clk);
         #2;
 
         $display("\n===== PIPELINE FINAL STATE =====");
