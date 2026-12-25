@@ -1,0 +1,64 @@
+% Created 2026-12-23 Wed 23:49
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\author{dhipakkumar}
+\date{\today}
+\title{Notes}
+\hypersetup{
+ pdfauthor={dhipakkumar},
+ pdftitle={Notes},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={},
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\section{cpu.v file:}
+\label{sec:org2cfbee6}
+\begin{itemize}
+\item there is only one module for this file which is pretty obvious cause cpu only one module right.
+\item program counter which is 16 bit.
+\item instruction is also 16 bit.
+\item opcode is a lil cooked but i mean its whatever
+\item some control signals
+\item 
+\end{itemize}
+\section{alu.v file:}
+\label{sec:orge4a8c93}
+\begin{itemize}
+\item 16 bit input wires, 4 bit operation wire so we can do 16 operations.
+\item add, sub, mul, nand, nor
+\item we can obviously increase the number of instructions that we can provide to the cpu
+\item jmp, jne we can implement these but we'll have to wait for some time.
+\end{itemize}
+\section{reg\textsubscript{file.v}}
+\label{sec:org7f107db}
+\begin{itemize}
+\item rs1, rs2s are register file numberings and not the address of them or smthg.
+\end{itemize}
+\section{whats happening right now?}
+\label{sec:orgb809921}
+\begin{itemize}
+\item so the rtl part of the processor is done and all of the code for the cpu, alu, imem, dmem etc is written and the final changes to the code is done and is stored in the rtl folder of the repo.
+\item the next steps are as follows: i'm thinking of doing a programmable compute in memory processor
+\item so the next thing is to do is study more abt the transistor level implementation of the gates in the verilog code and make it more efficient which on its own is like a big task but fuck it we ball
+\end{itemize}
+
+
+so what we need to do now is to do the side channel analysis and for that we need a couple of things to be set right 
+\end{document}
