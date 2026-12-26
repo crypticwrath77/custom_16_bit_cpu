@@ -17,6 +17,7 @@ iverilog -g2012 -Wall \
     rtl/alu.v \
     rtl/regfile.v \
     rtl/slow_dmem.v \
+    rtl/dcache.v\
     rtl/imem.v
 
 vvp build/pipeline_test

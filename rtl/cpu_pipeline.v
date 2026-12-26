@@ -181,19 +181,33 @@ module cpu_pipeline(
     // Slow data memory: 10 cycles per access, cycle counter at 0xFFF0.
     // The full 16-bit address goes in so 0xFFF0 can be decoded; normal
     // accesses still use addr[7:0] like dmem_async did.
-    slow_dmem #(
-        .IDX_W(8),
-        .LATENCY(10)
-    ) dmem0 (
-        .clk(clk),
-        .rst(reset),
-        .req(mem_req),
-        .we(EX_MEM_mem_write),
-        .addr(EX_MEM_alu_result),
-        .wdata(EX_MEM_read2),
-        .rdata(mem_read_data),
-        .ready(mem_ready)
-    );
+
+
+   // Data memory system: pipeline -> dcache -> slow_dmem
+   //   dcache   : 16-line direct-mapped cache, hits answered in 1 cycle
+   //   slow_dmem: 10-cycle main memory, cycle counter at 0xFFF0
+   wire        m_req, m_we, m_ready;
+   wire [15:0] m_addr, m_wdata, m_rdata;
+
+   dcache dc0 (
+	       .clk(clk), .rst(reset),
+	       // pipeline side
+	       .req(mem_req), .we(EX_MEM_mem_write),
+	       .addr(EX_MEM_alu_result), .wdata(EX_MEM_read2),
+	       .rdata(mem_read_data), .ready(mem_ready),
+	       // memory side
+	       .mem_req(m_req), .mem_we(m_we), .mem_addr(m_addr),
+	       .mem_wdata(m_wdata), .mem_rdata(m_rdata), .mem_ready(m_ready)
+	       );
+
+   slow_dmem #(.IDX_W(8), .LATENCY(10)) dmem0 (
+					       .clk(clk), .rst(reset),
+					       .req(m_req), .we(m_we), .addr(m_addr), .wdata(m_wdata),
+					       .rdata(m_rdata), .ready(m_ready)
+					       );
+   
+
+   
     // ---------------- IF stage ----------------
     always @(posedge clk) begin
         if (reset) begin

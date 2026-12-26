@@ -1,5 +1,5 @@
 $date
-	Thu Dec 24 10:36:15 2026
+	Sat Dec 26 14:46:06 2026
 $end
 $version
 	Icarus Verilog
@@ -36,165 +36,231 @@ $var wire 4 6 opcode [3:0] $end
 $var wire 16 7 mem_stage_result [15:0] $end
 $var wire 1 8 mem_ready $end
 $var wire 16 9 mem_read_data [15:0] $end
-$var wire 16 : instruction [15:0] $end
-$var wire 8 ; imm8 [7:0] $end
-$var wire 16 < id_read2 [15:0] $end
-$var wire 16 = id_read1 [15:0] $end
-$var wire 16 > fwd_b [15:0] $end
-$var wire 16 ? fwd_a [15:0] $end
-$var wire 16 @ branch_target [15:0] $end
-$var wire 3 A branch_rs2 [2:0] $end
-$var wire 3 B branch_rs1 [2:0] $end
-$var wire 16 C alu_result [15:0] $end
-$var wire 16 D alu_b [15:0] $end
-$var wire 16 E alu_a [15:0] $end
-$var reg 16 F EX_MEM_alu_result [15:0] $end
-$var reg 1 G EX_MEM_mem_read $end
-$var reg 1 H EX_MEM_mem_write $end
-$var reg 3 I EX_MEM_rd [2:0] $end
-$var reg 16 J EX_MEM_read2 [15:0] $end
-$var reg 1 K EX_MEM_reg_write $end
-$var reg 1 L EX_MEM_zero_flag $end
-$var reg 4 M ID_EX_alu_op [3:0] $end
-$var reg 1 N ID_EX_alu_src $end
-$var reg 12 O ID_EX_imm12 [11:0] $end
-$var reg 8 P ID_EX_imm8 [7:0] $end
-$var reg 1 Q ID_EX_is_branch $end
-$var reg 1 R ID_EX_mem_read $end
-$var reg 1 S ID_EX_mem_write $end
-$var reg 6 T ID_EX_offset6 [5:0] $end
-$var reg 4 U ID_EX_opcode [3:0] $end
-$var reg 16 V ID_EX_pc [15:0] $end
-$var reg 3 W ID_EX_rd [2:0] $end
-$var reg 16 X ID_EX_read1 [15:0] $end
-$var reg 16 Y ID_EX_read2 [15:0] $end
-$var reg 1 Z ID_EX_reg_write $end
-$var reg 3 [ ID_EX_rs1 [2:0] $end
-$var reg 3 \ ID_EX_rs2 [2:0] $end
-$var reg 16 ] IF_ID_instruction [15:0] $end
-$var reg 16 ^ IF_ID_pc [15:0] $end
-$var reg 16 _ MEM_WB_alu_result [15:0] $end
-$var reg 16 ` MEM_WB_mem_data [15:0] $end
-$var reg 1 a MEM_WB_mem_read $end
-$var reg 3 b MEM_WB_rd [2:0] $end
-$var reg 1 c MEM_WB_reg_write $end
-$var reg 4 d alu_op [3:0] $end
-$var reg 1 e alu_src $end
-$var reg 1 f is_branch $end
-$var reg 1 g is_halt $end
-$var reg 1 h mem_read $end
-$var reg 1 i mem_write $end
-$var reg 16 j pc [15:0] $end
-$var reg 1 k reg_write $end
+$var wire 1 : m_we $end
+$var wire 16 ; m_wdata [15:0] $end
+$var wire 1 < m_req $end
+$var wire 1 = m_ready $end
+$var wire 16 > m_rdata [15:0] $end
+$var wire 16 ? m_addr [15:0] $end
+$var wire 16 @ instruction [15:0] $end
+$var wire 8 A imm8 [7:0] $end
+$var wire 16 B id_read2 [15:0] $end
+$var wire 16 C id_read1 [15:0] $end
+$var wire 16 D fwd_b [15:0] $end
+$var wire 16 E fwd_a [15:0] $end
+$var wire 16 F branch_target [15:0] $end
+$var wire 3 G branch_rs2 [2:0] $end
+$var wire 3 H branch_rs1 [2:0] $end
+$var wire 16 I alu_result [15:0] $end
+$var wire 16 J alu_b [15:0] $end
+$var wire 16 K alu_a [15:0] $end
+$var reg 16 L EX_MEM_alu_result [15:0] $end
+$var reg 1 M EX_MEM_mem_read $end
+$var reg 1 N EX_MEM_mem_write $end
+$var reg 3 O EX_MEM_rd [2:0] $end
+$var reg 16 P EX_MEM_read2 [15:0] $end
+$var reg 1 Q EX_MEM_reg_write $end
+$var reg 1 R EX_MEM_zero_flag $end
+$var reg 4 S ID_EX_alu_op [3:0] $end
+$var reg 1 T ID_EX_alu_src $end
+$var reg 12 U ID_EX_imm12 [11:0] $end
+$var reg 8 V ID_EX_imm8 [7:0] $end
+$var reg 1 W ID_EX_is_branch $end
+$var reg 1 X ID_EX_mem_read $end
+$var reg 1 Y ID_EX_mem_write $end
+$var reg 6 Z ID_EX_offset6 [5:0] $end
+$var reg 4 [ ID_EX_opcode [3:0] $end
+$var reg 16 \ ID_EX_pc [15:0] $end
+$var reg 3 ] ID_EX_rd [2:0] $end
+$var reg 16 ^ ID_EX_read1 [15:0] $end
+$var reg 16 _ ID_EX_read2 [15:0] $end
+$var reg 1 ` ID_EX_reg_write $end
+$var reg 3 a ID_EX_rs1 [2:0] $end
+$var reg 3 b ID_EX_rs2 [2:0] $end
+$var reg 16 c IF_ID_instruction [15:0] $end
+$var reg 16 d IF_ID_pc [15:0] $end
+$var reg 16 e MEM_WB_alu_result [15:0] $end
+$var reg 16 f MEM_WB_mem_data [15:0] $end
+$var reg 1 g MEM_WB_mem_read $end
+$var reg 3 h MEM_WB_rd [2:0] $end
+$var reg 1 i MEM_WB_reg_write $end
+$var reg 4 j alu_op [3:0] $end
+$var reg 1 k alu_src $end
+$var reg 1 l is_branch $end
+$var reg 1 m is_halt $end
+$var reg 1 n mem_read $end
+$var reg 1 o mem_write $end
+$var reg 16 p pc [15:0] $end
+$var reg 1 q reg_write $end
 $scope module alu0 $end
-$var wire 16 l a [15:0] $end
-$var wire 16 m b [15:0] $end
-$var wire 4 n op [3:0] $end
+$var wire 16 r a [15:0] $end
+$var wire 16 s b [15:0] $end
+$var wire 4 t op [3:0] $end
 $var wire 1 - zero_flag $end
-$var reg 16 o result [15:0] $end
+$var reg 16 u result [15:0] $end
 $upscope $end
-$scope module dmem0 $end
-$var wire 16 p addr [15:0] $end
+$scope module dc0 $end
+$var wire 16 v addr [15:0] $end
 $var wire 1 ! clk $end
-$var wire 1 q read_from_there $end
+$var wire 1 w hit $end
 $var wire 1 * req $end
 $var wire 1 " rst $end
-$var wire 16 r wdata [15:0] $end
-$var wire 1 H we $end
-$var parameter 32 s ADDR_W $end
-$var parameter 16 t CYCLE_ADDR $end
-$var parameter 32 u DATA_W $end
-$var parameter 32 v IDX_W $end
-$var parameter 32 w LATENCY $end
-$var reg 1 x busy $end
-$var reg 8 y count [7:0] $end
-$var reg 32 z cycles [31:0] $end
-$var reg 16 { rdata [15:0] $end
+$var wire 16 x wdata [15:0] $end
+$var wire 1 N we $end
+$var wire 1 y uncached $end
+$var wire 12 z tag [11:0] $end
+$var wire 1 = mem_ready $end
+$var wire 16 { mem_rdata [15:0] $end
+$var wire 4 | index [3:0] $end
+$var parameter 32 } ADDR_W $end
+$var parameter 16 ~ CYCLE_ADDR $end
+$var parameter 32 !" DATA_W $end
+$var parameter 1 "" IDLE $end
+$var parameter 32 #" INDEX_W $end
+$var parameter 36 $" LINES $end
+$var parameter 33 %" TAG_W $end
+$var parameter 1 &" WAIT $end
+$var reg 16 '" mem_addr [15:0] $end
+$var reg 1 < mem_req $end
+$var reg 16 (" mem_wdata [15:0] $end
+$var reg 1 : mem_we $end
+$var reg 16 )" rdata [15:0] $end
 $var reg 1 8 ready $end
+$var reg 1 *" state $end
+$var integer 32 +" hits [31:0] $end
+$var integer 32 ," i [31:0] $end
+$var integer 32 -" misses [31:0] $end
+$upscope $end
+$scope module dmem0 $end
+$var wire 16 ." addr [15:0] $end
+$var wire 1 ! clk $end
+$var wire 1 /" read_from_there $end
+$var wire 1 < req $end
+$var wire 1 " rst $end
+$var wire 16 0" wdata [15:0] $end
+$var wire 1 : we $end
+$var parameter 32 1" ADDR_W $end
+$var parameter 16 2" CYCLE_ADDR $end
+$var parameter 32 3" DATA_W $end
+$var parameter 32 4" IDX_W $end
+$var parameter 32 5" LATENCY $end
+$var reg 1 6" busy $end
+$var reg 8 7" count [7:0] $end
+$var reg 32 8" cycles [31:0] $end
+$var reg 16 9" rdata [15:0] $end
+$var reg 1 = ready $end
 $upscope $end
 $scope module imem0 $end
-$var wire 8 | addr [7:0] $end
-$var wire 16 } instruction [15:0] $end
+$var wire 8 :" addr [7:0] $end
+$var wire 16 ;" instruction [15:0] $end
 $upscope $end
 $scope module rf0 $end
 $var wire 1 ! clk $end
-$var wire 3 ~ rd [2:0] $end
-$var wire 3 !" rs1 [2:0] $end
-$var wire 3 "" rs2 [2:0] $end
-$var wire 16 #" write_data [15:0] $end
-$var wire 1 c write_enable $end
-$var wire 16 $" read2 [15:0] $end
-$var wire 16 %" read1 [15:0] $end
+$var wire 3 <" rd [2:0] $end
+$var wire 3 =" rs1 [2:0] $end
+$var wire 3 >" rs2 [2:0] $end
+$var wire 16 ?" write_data [15:0] $end
+$var wire 1 i write_enable $end
+$var wire 16 @" read2 [15:0] $end
+$var wire 16 A" read1 [15:0] $end
 $upscope $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
 $comment Show the parameter values. $end
 $dumpall
-b1010 w
-b1000 v
-b10000 u
-b1111111111110000 t
-b10000 s
+b1010 5"
+b1000 4"
+b10000 3"
+b1111111111110000 2"
+b10000 1"
+1&"
+b1100 %"
+b10000 $"
+b100 #"
+0""
+b10000 !"
+b1111111111110000 ~
+b10000 }
 $end
 #0
 $dumpvars
-bx %"
-bx $"
-bx #"
-bx ""
-bx !"
-bx ~
-bx }
+bx A"
+bx @"
+bx ?"
+bx >"
+bx ="
+bx <"
+bx ;"
+bx :"
+bx 9"
+bx 8"
+bx 7"
+x6"
+bx 0"
+x/"
+bx ."
+b0 -"
+bx ,"
+b0 +"
+x*"
+bx )"
+bx ("
+bx '"
 bx |
 bx {
 bx z
-bx y
-xx
+xy
+bx x
+xw
+bx v
+bx u
+bx t
+bx s
 bx r
 xq
 bx p
-bx o
-bx n
-bx m
-bx l
+xo
+xn
+xm
+xl
 xk
 bx j
 xi
-xh
+bx h
 xg
-xf
-xe
+bx f
+bx e
 bx d
-xc
+bx c
 bx b
-xa
-bx `
+bx a
+x`
 bx _
 bx ^
 bx ]
 bx \
 bx [
-xZ
-bx Y
-bx X
-bx W
+bx Z
+xY
+xX
+xW
 bx V
 bx U
-bx T
-xS
+xT
+bx S
 xR
 xQ
 bx P
 bx O
 xN
-bx M
-xL
-xK
+xM
+bx L
+bx K
 bx J
 bx I
-xH
-xG
+bx H
+bx G
 bx F
 bx E
 bx D
@@ -204,10 +270,10 @@ bx A
 bx @
 bx ?
 bx >
-bx =
-bx <
+x=
+x<
 bx ;
-bx :
+x:
 bx 9
 x8
 bx 7
@@ -236,45 +302,47 @@ b0 #
 $end
 #5
 1-
-b0 =
-b0 <
 b0 C
-b0 o
-b0 D
-b0 m
+b0 B
+b0 I
+b0 u
+b0 J
+b0 s
+0w
 0,
 b0 4
-b0 %"
+b0 A"
 b0 3
-b0 $"
-b0 @
-b0 E
-b0 l
-b0 d
-0g
-0f
-0e
-0i
-0h
-1k
+b0 @"
+b0 F
+b0 K
+b0 r
+b0 j
+0m
+0l
+0k
+0o
+0n
+1q
 b0 2
-b0 !"
+b0 ="
 b0 1
-b0 ""
-b1100001000001010 :
-b1100001000001010 }
+b0 >"
+b1100001000001010 @
+b1100001000001010 ;"
 0)
 0+
-b0 ?
-b0 >
+b0 E
+b0 D
+0/"
 b0 6
 b0 5
 b0 0
 b0 /
-b0 ;
-b0 B
 b0 A
-b0 |
+b0 H
+b0 G
+b0 :"
 0$
 0'
 0(
@@ -282,1462 +350,1518 @@ b0 |
 0&
 0*
 b0 7
-0q
-b0 .
-b0 #"
+b0 |
 b0 z
+b0 .
+b0 ?"
+b0 ;
+b0 ("
+b0 0"
+b0 ?
+b0 '"
+b0 ."
+0:
+0<
 b0 9
-b0 {
+b0 )"
 08
-b0 y
-0x
-b0 ^
-b0 ]
-b0 j
-b0 V
-b0 T
-b0 O
-b0 U
-0Q
-0S
-0R
-0Z
-0N
-b0 M
-b0 n
-b0 \
-b0 [
-b0 W
-b0 P
-b0 Y
-b0 X
-0H
-0G
-0K
-0L
-b0 I
-b0 J
-b0 r
-b0 F
+0*"
+b0 8"
+b0 >
+b0 {
+b0 9"
+0=
+b0 7"
+06"
+b0 d
+b0 c
 b0 p
-0a
-0c
+b0 \
+b0 Z
+b0 U
+b0 [
+0W
+0Y
+0X
+0`
+0T
+b0 S
+b0 t
 b0 b
-b0 ~
-b0 `
+b0 a
+b0 ]
+b0 V
 b0 _
+b0 ^
+0N
+0M
+0Q
+0R
+b0 O
+b0 P
+b0 x
+0y
+b0 L
+b0 v
+0g
+0i
+b0 h
+b0 <"
+b0 f
+b0 e
+b10000 ,"
 1!
 #10
 0!
 #15
+b10000 ,"
 1!
 #16
 0"
 #20
 0!
 #25
-bx <
+bx B
 bx 3
-bx $"
-b1100010001111011 :
-b1100010001111011 }
-1e
+bx @"
+b1100010001111011 @
+b1100010001111011 ;"
 1k
+1q
 b1 1
-b1 ""
-b1 |
+b1 >"
+b1 :"
 b1100 6
 b1 5
 b1 /
-b1010 ;
-b1 B
-b1 z
-b1 j
-b1100001000001010 ]
-1Z
-1L
+b1010 A
+b1 H
+b1 8"
+b1 p
+b1100001000001010 c
+1`
+1R
 1!
 #30
 0!
 #35
-bx =
+bx C
 0-
 bx 4
-bx %"
-b1010 C
-b1010 o
-b1010 @
-bx >
-b111001010000000 :
-b111001010000000 }
+bx A"
+b1010 I
+b1010 u
+b1010 F
+bx D
+b111001010000000 @
+b111001010000000 ;"
 b1 2
-b1 !"
+b1 ="
 b111 1
-b111 ""
-b1010 D
-b1010 m
-b10 |
+b111 >"
+b1010 J
+b1010 s
+b10 :"
 b10 5
 b1 0
 b111 /
-b1111011 ;
-b10 B
-b1 A
-1K
-b1100 U
-1N
-b1 \
-b1 W
-b1010 T
-b1000001010 O
-b1010 P
-bx Y
-b10 j
-b1 ^
-b1100010001111011 ]
-b10 z
+b1111011 A
+b10 H
+b1 G
+1Q
+b1100 [
+1T
+b1 b
+b1 ]
+b1010 Z
+b1000001010 U
+b1010 V
+bx _
+b10 p
+b1 d
+b1100010001111011 c
+b10 8"
 1!
 #40
 0!
 #45
-bx <
+bx B
 1,
 bx 3
-bx $"
-b1111011 C
-b1111011 o
-b110011001000000 :
-b110011001000000 }
-1i
-0e
+bx @"
+b1111011 I
+b1111011 u
+b110011001000000 @
+b110011001000000 ;"
+1o
 0k
+0q
 b1 2
-b1 !"
+b1 ="
 b10 1
-b10 ""
-b1111011 D
-b1111011 m
-b1010 ?
+b10 >"
+b1111011 J
+b1111011 s
+b1010 E
 1%
-b11 |
+b11 :"
 b111 6
 b1 5
 b10 0
 b0 /
-b10000000 ;
-b1 B
-b10 A
-b1111111111111100 @
+b10000000 A
+b1 H
+b10 G
+b1111111111111100 F
 b1010 7
-b11 z
-b11 j
-b10 ^
-b111001010000000 ]
-b111 \
-b1 [
-b10 W
-b1 V
-b111011 T
-b10001111011 O
-b1111011 P
-bx X
-0L
-b1 I
-bx J
-bx r
-b1010 F
-b1010 p
-1c
+b1010 |
+b11 8"
+b11 p
+b10 d
+b111001010000000 c
+b111 b
+b1 a
+b10 ]
+b1 \
+b111011 Z
+b10001111011 U
+b1111011 V
+bx ^
+0R
+b1 O
+bx P
+bx x
+b1010 L
+b1010 v
+1i
 1!
 #50
 0!
 #55
-b1010 =
+b1010 C
 b0 3
-b0 $"
-b0 <
+b0 @"
+b0 B
 0-
 0,
 1&
-b1111011 >
-b1010 ?
-b1010 C
-b1010 o
-b100011010000 :
-b100011010000 }
-1h
-1k
-0i
+b1111011 D
+b1010 E
+b1010 I
+b1010 u
+b100011010000 @
+b100011010000 ;"
+1n
+1q
+0o
 b1 2
-b1 !"
+b1 ="
 b0 1
-b0 ""
+b0 >"
 b1010 .
-b1010 #"
+b1010 ?"
 0%
 1'
 b1111011 7
-b1010 E
-b1010 l
-b0 D
-b0 m
-b10 @
-b100 |
+b1011 |
+b111 z
+b1010 K
+b1010 r
+b0 J
+b0 s
+b10 F
+b100 :"
 b110 6
 b11 5
 b1 0
-b1000000 ;
-b11 B
-b1 A
-b1 b
-b1 ~
-b1010 _
-b10 I
-b1111011 F
-b1111011 p
-b111 U
-1S
-0Z
-0N
+b1000000 A
+b11 H
+b1 G
+b1 h
+b1 <"
+b1010 e
+b10 O
+b1111011 L
+b1111011 v
+b111 [
+1Y
+0`
+0T
+b10 b
+b1 ]
 b10 \
-b1 W
-b10 V
-b0 T
-b1010000000 O
-b10000000 P
-b100 j
-b11 ^
-b110011001000000 ]
-b100 z
+b0 Z
+b1010000000 U
+b10000000 V
+b100 p
+b11 d
+b110011001000000 c
+b100 8"
 1!
 #60
 0!
 #65
-bx =
+bx C
 1)
-b1111011 <
+b1111011 B
 bx 3
-bx $"
-b1010 C
-b1010 o
-b1011000000000000 :
-b1011000000000000 }
-0h
-1k
+bx @"
+b1010 I
+b1010 u
+b1011000000000000 @
+b1011000000000000 ;"
+0n
+1q
 b11 2
-b11 !"
+b11 ="
 b10 1
-b10 ""
-b0 D
-b0 m
+b10 >"
+b0 J
+b0 s
 1+
-b0 >
+b0 D
 bx 4
-bx %"
-b101 |
+bx A"
+b101 :"
 b0 6
 b100 5
 b11 0
 b10 /
-b11010000 ;
-b100 B
-b11 A
-b11 @
+b11010000 A
+b100 H
+b11 G
+b11 F
 1*
 0%
 0'
 b1010 7
+b1010 |
+b0 z
 0&
 b1111011 .
-b1111011 #"
-b101 z
-b101 j
-b100 ^
-b100011010000 ]
-b110 U
-0S
-1R
-1Z
-b0 \
-b11 W
-b11 V
-b11001000000 O
-b1000000 P
-b0 Y
-b1010 X
-1H
-0K
-b1 I
-b1111011 J
-b1111011 r
-b1010 F
-b1010 p
-b10 b
-b10 ~
-b1111011 _
+b1111011 ?"
+b101 8"
+b101 p
+b100 d
+b100011010000 c
+b110 [
+0Y
+1X
+1`
+b0 b
+b11 ]
+b11 \
+b11001000000 U
+b1000000 V
+b0 _
+b1010 ^
+1N
+0Q
+b1 O
+b1111011 P
+b1111011 x
+b1010 L
+b1010 v
+b10 h
+b10 <"
+b1111011 e
 1!
 #70
 0!
 #75
 b1111011 3
-b1111011 $"
-0c
-b1001 y
-1x
-b110 z
+b1111011 @"
+0i
+b110 8"
+1*"
+b1111011 ;
+b1111011 ("
+b1111011 0"
+b1010 ?
+b1010 '"
+b1010 ."
+1:
+1<
 1!
 #80
 0!
 #85
-b111 z
-b1000 y
+b111 8"
+b1001 7"
+16"
 1!
 #90
 0!
 #95
-b111 y
-b1000 z
+b1000 7"
+b1000 8"
 1!
 #100
 0!
 #105
-b1001 z
-b110 y
+b1001 8"
+b111 7"
 1!
 #110
 0!
 #115
-b101 y
-b1010 z
+b110 7"
+b1010 8"
 1!
 #120
 0!
 #125
-b1011 z
-b100 y
+b1011 8"
+b101 7"
 1!
 #130
 0!
 #135
-b11 y
-b1100 z
+b100 7"
+b1100 8"
 1!
 #140
 0!
 #145
-b1101 z
-b10 y
+b1101 8"
+b11 7"
 1!
 #150
 0!
 #155
-b1 y
-b1110 z
+b10 7"
+b1110 8"
 1!
 #160
 0!
 #165
-0+
-b1111 z
-b0 y
-0x
-18
+b1111 8"
+b1 7"
 1!
 #170
 0!
 #175
-1-
-b0 C
-b0 o
-b0 E
-b0 l
-0)
-b0 ?
-1+
-b1010 .
-b1010 #"
-b0 7
-b0 @
-b1 b
-b1 ~
-b1010 _
-0H
-1G
-1K
-b11 I
-b0 J
-b0 r
-b0 V
-b0 O
-b0 U
-0R
-0Z
-b0 [
-b0 W
-b0 P
-b0 X
-08
-b10000 z
+b0 7"
+06"
+1=
+b10000 8"
 1!
 #180
 0!
 #185
-b10001 z
-b1001 y
-1x
+0+
+0*"
+18
+0<
+b10001 8"
+0=
 1!
 #190
 0!
 #195
-b1000 y
-b10010 z
+1-
+b0 I
+b0 u
+b0 K
+b0 r
+0)
+b0 E
+1+
+b1010 .
+b1010 ?"
+b0 7
+b0 F
+b1 h
+b1 <"
+b1010 e
+0N
+1M
+1Q
+b11 O
+b0 P
+b0 x
+b0 \
+b0 U
+b0 [
+0X
+0`
+b0 a
+b0 ]
+b0 V
+b0 ^
+b10010 8"
+08
 1!
 #200
 0!
 #205
-b10011 z
-b111 y
+1*"
+b0 ;
+b0 ("
+b0 0"
+0:
+1<
+b1 -"
+b10011 8"
 1!
 #210
 0!
 #215
-b110 y
-b10100 z
+b1001 7"
+16"
+b10100 8"
 1!
 #220
 0!
 #225
-b10101 z
-b101 y
+b10101 8"
+b1000 7"
 1!
 #230
 0!
 #235
-b100 y
-b10110 z
+b111 7"
+b10110 8"
 1!
 #240
 0!
 #245
-b10111 z
-b11 y
+b10111 8"
+b110 7"
 1!
 #250
 0!
 #255
-b10 y
-b11000 z
+b101 7"
+b11000 8"
 1!
 #260
 0!
 #265
-b11001 z
-b1 y
+b11001 8"
+b100 7"
 1!
 #270
 0!
 #275
-0+
-b1111011 7
-b0 y
-0x
-18
-b1111011 9
-b1111011 {
-b11010 z
+b11 7"
+b11010 8"
 1!
 #280
 0!
 #285
-0-
-b0 <
-b1111011 D
-b1111011 m
-b11110110 C
-b11110110 o
-b0 4
-b0 %"
-b0 3
-b0 $"
-b1111011 E
-b1111011 l
-b0 =
-bx :
-bx }
-1g
-0k
-b0 2
-b0 !"
-b0 1
-b0 ""
-b1111011 >
-b1111011 ?
-b110 |
-b1011 6
-b0 5
-b0 0
-b0 /
-b0 ;
-b0 B
-b0 A
-1&
-b10100 @
-b0 7
-0*
-b1111011 .
-b1111011 #"
-b11011 z
-08
-b110 j
-b101 ^
-b1011000000000000 ]
-1Z
-b10 \
-b11 [
-b100 W
-b100 V
-b10000 T
-b100011010000 O
-b11010000 P
-b1111011 Y
-bx X
-0G
-0K
-1L
-b0 I
-b0 F
-b0 p
-1a
-1c
-b11 b
-b11 ~
-b1111011 `
+b11011 8"
+b10 7"
 1!
 #290
 0!
 #295
-1-
-b0 C
-b0 o
-b0 E
-b0 l
-b0 D
-b0 m
-b0 ?
-0&
-b0 >
-b0 .
-b0 #"
-0(
-b11110110 7
-b101 @
-0a
-0c
-b0 b
-b0 ~
-b0 _
-1K
-0L
-b100 I
-b1111011 J
-b1111011 r
-b11110110 F
-b11110110 p
-b1011 U
-0Z
-b0 \
-b0 [
-b0 W
-b101 V
-b0 T
-b0 O
-b0 P
-b0 Y
-b0 X
-b11100 z
+b1 7"
+b11100 8"
 1!
 #300
 0!
 #305
-0%
-0'
-b0 7
-b11110110 .
-b11110110 #"
-b11101 z
-0K
-1L
-b0 I
-b0 J
-b0 r
-b0 F
-b0 p
-1c
-b100 b
-b100 ~
-b11110110 _
+b11101 8"
+b0 7"
+06"
+1=
+b1111011 >
+b1111011 {
+b1111011 9"
 1!
 #310
 0!
 #315
-0&
-0(
-b0 .
-b0 #"
-0c
-b0 b
-b0 ~
-b0 _
-b11110 z
+0+
+1w
+b1111011 7
+0=
+b11110 8"
+0*"
+18
+b1111011 9
+b1111011 )"
+0<
 1!
 #320
 0!
 #325
-b11111 z
+0-
+b0 B
+b1111011 J
+b1111011 s
+b11110110 I
+b11110110 u
+0w
+b0 4
+b0 A"
+b0 3
+b0 @"
+b1111011 K
+b1111011 r
+b0 C
+bx @
+bx ;"
+1m
+0q
+b0 2
+b0 ="
+b0 1
+b0 >"
+b1111011 D
+b1111011 E
+b110 :"
+b1011 6
+b0 5
+b0 0
+b0 /
+b0 A
+b0 H
+b0 G
+1&
+b10100 F
+b0 7
+0*
+b0 |
+b1111011 .
+b1111011 ?"
+08
+b11111 8"
+b110 p
+b101 d
+b1011000000000000 c
+1`
+b10 b
+b11 a
+b100 ]
+b100 \
+b10000 Z
+b100011010000 U
+b11010000 V
+b1111011 _
+bx ^
+0M
+0Q
+1R
+b0 O
+b0 L
+b0 v
+1g
+1i
+b11 h
+b11 <"
+b1111011 f
 1!
 #330
 0!
 #335
-b100000 z
+1-
+b0 I
+b0 u
+b0 K
+b0 r
+b0 J
+b0 s
+b0 E
+0&
+b0 D
+b0 .
+b0 ?"
+0(
+b11110110 7
+b110 |
+b1111 z
+b101 F
+0g
+0i
+b0 h
+b0 <"
+b0 e
+1Q
+0R
+b100 O
+b1111011 P
+b1111011 x
+b11110110 L
+b11110110 v
+b1011 [
+0`
+b0 b
+b0 a
+b0 ]
+b101 \
+b0 Z
+b0 U
+b0 V
+b0 _
+b0 ^
+b100000 8"
 1!
 #340
 0!
 #345
-b100001 z
+0%
+0'
+b0 7
+b0 |
+b0 z
+b11110110 .
+b11110110 ?"
+b100001 8"
+0Q
+1R
+b0 O
+b0 P
+b0 x
+b0 L
+b0 v
+1i
+b100 h
+b100 <"
+b11110110 e
 1!
 #350
 0!
 #355
-b100010 z
+0&
+0(
+b0 .
+b0 ?"
+0i
+b0 h
+b0 <"
+b0 e
+b100010 8"
 1!
 #360
 0!
 #365
-b100011 z
+b100011 8"
 1!
 #370
 0!
 #375
-b100100 z
+b100100 8"
 1!
 #380
 0!
 #385
-b100101 z
+b100101 8"
 1!
 #390
 0!
 #395
-b100110 z
+b100110 8"
 1!
 #400
 0!
 #405
-b100111 z
+b100111 8"
 1!
 #410
 0!
 #415
-b101000 z
+b101000 8"
 1!
 #420
 0!
 #425
-b101001 z
+b101001 8"
 1!
 #430
 0!
 #435
-b101010 z
+b101010 8"
 1!
 #440
 0!
 #445
-b101011 z
+b101011 8"
 1!
 #450
 0!
 #455
-b101100 z
+b101100 8"
 1!
 #460
 0!
 #465
-b101101 z
+b101101 8"
 1!
 #470
 0!
 #475
-b101110 z
+b101110 8"
 1!
 #480
 0!
 #485
-b101111 z
+b101111 8"
 1!
 #490
 0!
 #495
-b110000 z
+b110000 8"
 1!
 #500
 0!
 #505
-b110001 z
+b110001 8"
 1!
 #510
 0!
 #515
-b110010 z
+b110010 8"
 1!
 #520
 0!
 #525
-b110011 z
+b110011 8"
 1!
 #530
 0!
 #535
-b110100 z
+b110100 8"
 1!
 #540
 0!
 #545
-b110101 z
+b110101 8"
 1!
 #550
 0!
 #555
-b110110 z
+b110110 8"
 1!
 #560
 0!
 #565
-b110111 z
+b110111 8"
 1!
 #570
 0!
 #575
-b111000 z
+b111000 8"
 1!
 #580
 0!
 #585
-b111001 z
+b111001 8"
 1!
 #590
 0!
 #595
-b111010 z
+b111010 8"
 1!
 #600
 0!
 #605
-b111011 z
+b111011 8"
 1!
 #610
 0!
 #615
-b111100 z
+b111100 8"
 1!
 #620
 0!
 #625
-b111101 z
+b111101 8"
 1!
 #630
 0!
 #635
-b111110 z
+b111110 8"
 1!
 #640
 0!
 #645
-b111111 z
+b111111 8"
 1!
 #650
 0!
 #655
-b1000000 z
+b1000000 8"
 1!
 #660
 0!
 #665
-b1000001 z
+b1000001 8"
 1!
 #670
 0!
 #675
-b1000010 z
+b1000010 8"
 1!
 #680
 0!
 #685
-b1000011 z
+b1000011 8"
 1!
 #690
 0!
 #695
-b1000100 z
+b1000100 8"
 1!
 #700
 0!
 #705
-b1000101 z
+b1000101 8"
 1!
 #710
 0!
 #715
-b1000110 z
+b1000110 8"
 1!
 #720
 0!
 #725
-b1000111 z
+b1000111 8"
 1!
 #730
 0!
 #735
-b1001000 z
+b1001000 8"
 1!
 #740
 0!
 #745
-b1001001 z
+b1001001 8"
 1!
 #750
 0!
 #755
-b1001010 z
+b1001010 8"
 1!
 #760
 0!
 #765
-b1001011 z
+b1001011 8"
 1!
 #770
 0!
 #775
-b1001100 z
+b1001100 8"
 1!
 #780
 0!
 #785
-b1001101 z
+b1001101 8"
 1!
 #790
 0!
 #795
-b1001110 z
+b1001110 8"
 1!
 #800
 0!
 #805
-b1001111 z
+b1001111 8"
 1!
 #810
 0!
 #815
-b1010000 z
+b1010000 8"
 1!
 #820
 0!
 #825
-b1010001 z
+b1010001 8"
 1!
 #830
 0!
 #835
-b1010010 z
+b1010010 8"
 1!
 #840
 0!
 #845
-b1010011 z
+b1010011 8"
 1!
 #850
 0!
 #855
-b1010100 z
+b1010100 8"
 1!
 #860
 0!
 #865
-b1010101 z
+b1010101 8"
 1!
 #870
 0!
 #875
-b1010110 z
+b1010110 8"
 1!
 #880
 0!
 #885
-b1010111 z
+b1010111 8"
 1!
 #890
 0!
 #895
-b1011000 z
+b1011000 8"
 1!
 #900
 0!
 #905
-b1011001 z
+b1011001 8"
 1!
 #910
 0!
 #915
-b1011010 z
+b1011010 8"
 1!
 #920
 0!
 #925
-b1011011 z
+b1011011 8"
 1!
 #930
 0!
 #935
-b1011100 z
+b1011100 8"
 1!
 #940
 0!
 #945
-b1011101 z
+b1011101 8"
 1!
 #950
 0!
 #955
-b1011110 z
+b1011110 8"
 1!
 #960
 0!
 #965
-b1011111 z
+b1011111 8"
 1!
 #970
 0!
 #975
-b1100000 z
+b1100000 8"
 1!
 #980
 0!
 #985
-b1100001 z
+b1100001 8"
 1!
 #990
 0!
 #995
-b1100010 z
+b1100010 8"
 1!
 #1000
 0!
 #1005
-b1100011 z
+b1100011 8"
 1!
 #1010
 0!
 #1015
-b1100100 z
+b1100100 8"
 1!
 #1020
 0!
 #1025
-b1100101 z
+b1100101 8"
 1!
 #1030
 0!
 #1035
-b1100110 z
+b1100110 8"
 1!
 #1040
 0!
 #1045
-b1100111 z
+b1100111 8"
 1!
 #1050
 0!
 #1055
-b1101000 z
+b1101000 8"
 1!
 #1060
 0!
 #1065
-b1101001 z
+b1101001 8"
 1!
 #1070
 0!
 #1075
-b1101010 z
+b1101010 8"
 1!
 #1080
 0!
 #1085
-b1101011 z
+b1101011 8"
 1!
 #1090
 0!
 #1095
-b1101100 z
+b1101100 8"
 1!
 #1100
 0!
 #1105
-b1101101 z
+b1101101 8"
 1!
 #1110
 0!
 #1115
-b1101110 z
+b1101110 8"
 1!
 #1120
 0!
 #1125
-b1101111 z
+b1101111 8"
 1!
 #1130
 0!
 #1135
-b1110000 z
+b1110000 8"
 1!
 #1140
 0!
 #1145
-b1110001 z
+b1110001 8"
 1!
 #1150
 0!
 #1155
-b1110010 z
+b1110010 8"
 1!
 #1160
 0!
 #1165
-b1110011 z
+b1110011 8"
 1!
 #1170
 0!
 #1175
-b1110100 z
+b1110100 8"
 1!
 #1180
 0!
 #1185
-b1110101 z
+b1110101 8"
 1!
 #1190
 0!
 #1195
-b1110110 z
+b1110110 8"
 1!
 #1200
 0!
 #1205
-b1110111 z
+b1110111 8"
 1!
 #1210
 0!
 #1215
-b1111000 z
+b1111000 8"
 1!
 #1220
 0!
 #1225
-b1111001 z
+b1111001 8"
 1!
 #1230
 0!
 #1235
-b1111010 z
+b1111010 8"
 1!
 #1240
 0!
 #1245
-b1111011 z
+b1111011 8"
 1!
 #1250
 0!
 #1255
-b1111100 z
+b1111100 8"
 1!
 #1260
 0!
 #1265
-b1111101 z
+b1111101 8"
 1!
 #1270
 0!
 #1275
-b1111110 z
+b1111110 8"
 1!
 #1280
 0!
 #1285
-b1111111 z
+b1111111 8"
 1!
 #1290
 0!
 #1295
-b10000000 z
+b10000000 8"
 1!
 #1300
 0!
 #1305
-b10000001 z
+b10000001 8"
 1!
 #1310
 0!
 #1315
-b10000010 z
+b10000010 8"
 1!
 #1320
 0!
 #1325
-b10000011 z
+b10000011 8"
 1!
 #1330
 0!
 #1335
-b10000100 z
+b10000100 8"
 1!
 #1340
 0!
 #1345
-b10000101 z
+b10000101 8"
 1!
 #1350
 0!
 #1355
-b10000110 z
+b10000110 8"
 1!
 #1360
 0!
 #1365
-b10000111 z
+b10000111 8"
 1!
 #1370
 0!
 #1375
-b10001000 z
+b10001000 8"
 1!
 #1380
 0!
 #1385
-b10001001 z
+b10001001 8"
 1!
 #1390
 0!
 #1395
-b10001010 z
+b10001010 8"
 1!
 #1400
 0!
 #1405
-b10001011 z
+b10001011 8"
 1!
 #1410
 0!
 #1415
-b10001100 z
+b10001100 8"
 1!
 #1420
 0!
 #1425
-b10001101 z
+b10001101 8"
 1!
 #1430
 0!
 #1435
-b10001110 z
+b10001110 8"
 1!
 #1440
 0!
 #1445
-b10001111 z
+b10001111 8"
 1!
 #1450
 0!
 #1455
-b10010000 z
+b10010000 8"
 1!
 #1460
 0!
 #1465
-b10010001 z
+b10010001 8"
 1!
 #1470
 0!
 #1475
-b10010010 z
+b10010010 8"
 1!
 #1480
 0!
 #1485
-b10010011 z
+b10010011 8"
 1!
 #1490
 0!
 #1495
-b10010100 z
+b10010100 8"
 1!
 #1500
 0!
 #1505
-b10010101 z
+b10010101 8"
 1!
 #1510
 0!
 #1515
-b10010110 z
+b10010110 8"
 1!
 #1520
 0!
 #1525
-b10010111 z
+b10010111 8"
 1!
 #1530
 0!
 #1535
-b10011000 z
+b10011000 8"
 1!
 #1540
 0!
 #1545
-b10011001 z
+b10011001 8"
 1!
 #1550
 0!
 #1555
-b10011010 z
+b10011010 8"
 1!
 #1560
 0!
 #1565
-b10011011 z
+b10011011 8"
 1!
 #1570
 0!
 #1575
-b10011100 z
+b10011100 8"
 1!
 #1580
 0!
 #1585
-b10011101 z
+b10011101 8"
 1!
 #1590
 0!
 #1595
-b10011110 z
+b10011110 8"
 1!
 #1600
 0!
 #1605
-b10011111 z
+b10011111 8"
 1!
 #1610
 0!
 #1615
-b10100000 z
+b10100000 8"
 1!
 #1620
 0!
 #1625
-b10100001 z
+b10100001 8"
 1!
 #1630
 0!
 #1635
-b10100010 z
+b10100010 8"
 1!
 #1640
 0!
 #1645
-b10100011 z
+b10100011 8"
 1!
 #1650
 0!
 #1655
-b10100100 z
+b10100100 8"
 1!
 #1660
 0!
 #1665
-b10100101 z
+b10100101 8"
 1!
 #1670
 0!
 #1675
-b10100110 z
+b10100110 8"
 1!
 #1680
 0!
 #1685
-b10100111 z
+b10100111 8"
 1!
 #1690
 0!
 #1695
-b10101000 z
+b10101000 8"
 1!
 #1700
 0!
 #1705
-b10101001 z
+b10101001 8"
 1!
 #1710
 0!
 #1715
-b10101010 z
+b10101010 8"
 1!
 #1720
 0!
 #1725
-b10101011 z
+b10101011 8"
 1!
 #1730
 0!
 #1735
-b10101100 z
+b10101100 8"
 1!
 #1740
 0!
 #1745
-b10101101 z
+b10101101 8"
 1!
 #1750
 0!
 #1755
-b10101110 z
+b10101110 8"
 1!
 #1760
 0!
 #1765
-b10101111 z
+b10101111 8"
 1!
 #1770
 0!
 #1775
-b10110000 z
+b10110000 8"
 1!
 #1780
 0!
 #1785
-b10110001 z
+b10110001 8"
 1!
 #1790
 0!
 #1795
-b10110010 z
+b10110010 8"
 1!
 #1800
 0!
 #1805
-b10110011 z
+b10110011 8"
 1!
 #1810
 0!
 #1815
-b10110100 z
+b10110100 8"
 1!
 #1820
 0!
 #1825
-b10110101 z
+b10110101 8"
 1!
 #1830
 0!
 #1835
-b10110110 z
+b10110110 8"
 1!
 #1840
 0!
 #1845
-b10110111 z
+b10110111 8"
 1!
 #1850
 0!
 #1855
-b10111000 z
+b10111000 8"
 1!
 #1860
 0!
 #1865
-b10111001 z
+b10111001 8"
 1!
 #1870
 0!
 #1875
-b10111010 z
+b10111010 8"
 1!
 #1880
 0!
 #1885
-b10111011 z
+b10111011 8"
 1!
 #1890
 0!
 #1895
-b10111100 z
+b10111100 8"
 1!
 #1900
 0!
 #1905
-b10111101 z
+b10111101 8"
 1!
 #1910
 0!
 #1915
-b10111110 z
+b10111110 8"
 1!
 #1920
 0!
 #1925
-b10111111 z
+b10111111 8"
 1!
 #1930
 0!
 #1935
-b11000000 z
+b11000000 8"
 1!
 #1940
 0!
 #1945
-b11000001 z
+b11000001 8"
 1!
 #1950
 0!
 #1955
-b11000010 z
+b11000010 8"
 1!
 #1960
 0!
 #1965
-b11000011 z
+b11000011 8"
 1!
 #1970
 0!
 #1975
-b11000100 z
+b11000100 8"
 1!
 #1980
 0!
 #1985
-b11000101 z
+b11000101 8"
 1!
 #1990
 0!
 #1995
-b11000110 z
+b11000110 8"
 1!
 #2000
 0!
 #2005
-b11000111 z
+b11000111 8"
 1!
 #2010
 0!
 #2015
-b11001000 z
+b11001000 8"
 1!
 #2017
