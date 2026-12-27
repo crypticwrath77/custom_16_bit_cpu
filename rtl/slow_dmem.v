@@ -2,7 +2,7 @@
  the main use of this file is to simulate the side channel attacks on actual cpu
  
  side channel attacks comes into play when there is a difference between the load using a cache vs from a dmem 
- but using simulations might not really be the best way to perform this and therefore we need a seperate module which would try to simulate the dmem in a cpu 
+ but using the same modules for both cache and a dmem might not really be the best way to perform this and therefore we need a seperate module which is a bit slower than the cache of the cpu
 */
 
 module slow_dmem

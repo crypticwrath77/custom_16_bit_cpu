@@ -1,0 +1,221 @@
+% Created 2026-12-26 Sat 15:02
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\author{dhipakkumar}
+\date{\today}
+\title{Custom 16 bit cpu}
+\hypersetup{
+ pdfauthor={dhipakkumar},
+ pdftitle={Custom 16 bit cpu},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={},
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\section{what is this project about and why the hell am i doing this?}
+\label{sec:org10b0271}
+after doing the comporg course i wanted to make a custom cpu with all of the readings that i've done throughout the course, and thus this is the compilation of all of that
+i'm doing side channel analysis using this custom 16 bit cpu
+
+you can assume this to be the topic of the project:
+\textbf{a small risc core used as a testbed to measure how much a simple cache leaks through timing and power, and to evaluate a defense against those leaks and what it costs}
+
+(it's my own 16 bit isa right now, a risc-v port is on the list)
+\section{tl;dr: it already leaks}
+\label{sec:org996ca25}
+i gave the cpu a slow main memory and a small cache, then wrote a prime+probe attack on it. the attacker recovers a 4 bit secret just by timing its own loads. works for all 16 possible secrets
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{docs/probe_secret11.png}
+\end{center}
+cache line 11 is slow because the victim kicked the attacker out of that cache line. that's the whole leak
+\section{wait, why do caches leak at all?}
+\label{sec:org2399697}
+caches are fast because stuff you used recently comes back in a few cycles instead of hundreds. but that speed difference is visible: if a load is slow, someone else probably used that cache line
+"just make every load take the same time" fixes it, but that means basically no cache, which is 10 to 100x slower. pov: everyone :( 
+
+so the actual question i'm chasing:
+\begin{quote}
+how much does a simple cache leak on a small in-order core, and how much of that leak can a defense remove, at what performance cost?
+\end{quote}
+\section{who's attacking who (threat model)}
+\label{sec:org868f41a}
+\begin{itemize}
+\item the \textbf{attacker} runs normal unprivileged code on the same core as the victim, so they share the data cache
+\item the attacker can read a cycle counter (a memory-mapped one at \texttt{0xFFF0}, basically \texttt{rdtsc}) and pick which addresses it loads
+\item the attacker \textbf{can't} read the victim's memory or registers
+\item the \textbf{victim} does one load whose address depends on a secret, like \texttt{table[secret]}
+\item goal: figure out \texttt{secret} only from how long the attacker's own loads take
+\end{itemize}
+\section{what's inside}
+\label{sec:orgad9fe0d}
+
+\begin{verbatim}
+cpu_pipeline (IF  ID  EX  MEM  WB)
+       |  req / we / addr / wdata          ^ rdata / ready
+       v                                   |
+dcache    16 lines x { valid, tag, data }, direct-mapped
+       |  on a miss, a store, or the counter address
+       v
+slow_dmem 256 words, 10 cycles per access, cycle counter at 0xFFF0
+\end{verbatim}
+\subsection{the pipeline (\texttt{rtl/cpu\_pipeline.v})}
+\label{sec:org5be69f8}
+
+\begin{itemize}
+\item 5 stages, harvard architecture, custom 16 bit isa
+\item forwarding from EX/MEM and MEM/WB, register file bypass in ID
+\item load-use hazard detection (one cycle stall)
+\item branches and jumps resolved in EX, IF/ID and ID/EX get flushed
+\item \textbf{memory stall:} while a load or store is waiting in MEM, PC, IF/ID, ID/EX and EX/MEM are frozen and a bubble goes into MEM/WB. the operands in EX get refreshed during the stall, otherwise a value being forwarded from WB disappears when that instruction finishes (found this the fun way: an ADD gave 0 instead of 64)
+\end{itemize}
+\subsection{the cache (\texttt{rtl/dcache.v})}
+\label{sec:orgbe216d1}
+
+\begin{center}
+\begin{tabular}{ll}
+thing & value\\
+\hline
+lines & 16, one 16 bit word each\\
+mapping & direct-mapped: index = \texttt{addr[3:0]}, tag = \texttt{addr[15:4]}\\
+hit when & \texttt{valid[index] \&\& tags[index] =} tag=\\
+stores & write-through, write-no-allocate\\
+never & cached: the cycle counter at \texttt{0xFFF0}\\
+\end{tabular}
+\end{center}
+
+the cache has the exact same req/ready ports as the memory behind it, so the pipeline doesn't even know it's there. it just waits less on hits
+\subsection{the slow memory (\texttt{rtl/slow\_dmem.v})}
+\label{sec:org8e5a562}
+
+\begin{itemize}
+\item every access takes \texttt{LATENCY} = 10 cycles (req/ready handshake)
+\item loading from \texttt{0xFFF0} gives the low 16 bits of a cycle counter in 1 cycle
+\end{itemize}
+\subsection{memory map}
+\label{sec:org0497707}
+
+\begin{center}
+\begin{tabular}{ll}
+address & what\\
+\hline
+\texttt{0x0000}-\texttt{0x00FF} & data memory (256 words)\\
+\texttt{0xFFF0} & cycle counter, read-only\\
+\end{tabular}
+\end{center}
+
+LDI only loads 8 bits, so getting the counter address into a register looks like this:
+
+\begin{verbatim}
+LDI r1, 0x0F
+NOR r1, r1, r1     ; r1 = 0xFFF0
+\end{verbatim}
+\subsection{how slow is slow}
+\label{sec:orga2d09cc}
+
+time between two counter reads around one load:
+
+\begin{center}
+\begin{tabular}{lr}
+case & cycles\\
+\hline
+cache hit & 6\\
+cache miss & 17\\
+\end{tabular}
+\end{center}
+
+that 11 cycle gap is the side channel. the rest is just the cost of reading the counter and is the same either way
+\section{the attack: prime+probe}
+\label{sec:orgf491613}
+
+the attack program is generated by \texttt{scripts/prime\_probe.py} (run it with \texttt{-{}-{}list} to see every instruction with comments)
+
+\begin{center}
+\begin{tabular}{lll}
+addresses & whose & cache lines\\
+\hline
+\texttt{0x40}-\texttt{0x4F} & attacker's buffer & one address per line, 0 to 15\\
+\texttt{0x80}-\texttt{0x8F} & victim's table & \texttt{table[secret]} lands in line \texttt{secret}\\
+\texttt{0xC0}-\texttt{0xCF} & results & probe time for line \emph{i}\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item \textbf{prime:} attacker loads \texttt{0x40}-\texttt{0x4F}, now it owns all 16 lines
+\item \textbf{victim:} loads \texttt{0x80 + secret}, which kicks the attacker out of line \texttt{secret}
+\item \textbf{probe:} for each line \emph{i}, attacker reads the counter, loads \texttt{0x40 + i}, reads the counter again and saves the difference
+\item \textbf{guess:} the slowest line is the secret. the attacker never touched the victim's data, only timed its own loads
+\end{enumerate}
+
+\textbf{result:} secret recovered for all 16 values (0 to 15). every line probes at 6 cycles except line \texttt{secret} at 17. the cache counts 18 misses (16 from priming, 1 victim, 1 probe) and 15 hits, which is exactly what should happen
+\section{run it yourself}
+\label{sec:orgf1e6a6e}
+
+you need icarus verilog, python 3 and matplotlib
+
+\begin{verbatim}
+# make sure the pipeline still works with the cache and slow memory
+bash tests/run_pipeline_regression.sh
+
+# attack one secret, plot ends up in build/probe.png (out.hex gets restored after)
+bash scripts/run_attack.sh 11
+
+# all 16 secrets
+for s in $(seq 0 15); do bash scripts/run_attack.sh $s | grep guess; done
+\end{verbatim}
+\section{other stuff i built along the way}
+\label{sec:org450a3f5}
+
+\begin{itemize}
+\item \texttt{assembler.py}: assembler for the custom isa
+\item verification suite: regression tests plus random instruction streams checked against a reference model
+\item \texttt{debugger/}: a C debugger talking to icarus verilog over posix pipes. breakpoints, stepping, register and memory inspection, pipeline state view, disassembly
+\end{itemize}
+\section{where it's at}
+\label{sec:org6e03375}
+
+\begin{itemize}
+\item[{$\boxtimes$}] 5 stage pipeline, forwarding, hazards
+\item[{$\boxtimes$}] assembler, verification suite, debugger
+\item[{$\boxtimes$}] 10 cycle main memory + pipeline memory stall
+\item[{$\boxtimes$}] cycle counter at \texttt{0xFFF0}
+\item[{$\boxtimes$}] 16 line direct-mapped data cache
+\item[{$\boxtimes$}] prime+probe attack (16/16 secrets)
+\item[{$\square$}] defense: randomized cache index mapping
+\item[{$\square$}] measure the defense: how much leak it removes vs how many cycles it costs
+\item[{$\square$}] power side channel: simulated power traces + CPA on AES
+\item[{$\square$}] random memory latency (noise) and how many measurements the attack needs then
+\item[{$\square$}] risc-v (RV32I) port
+\end{itemize}
+\section{stuff i simplified (on purpose)}
+\label{sec:orgc724cd0}
+
+real cpus have 64 byte cache lines, caches where each address can go in several places, write-back stores, many misses in flight at once, and memory latency that jumps around. mine has one word per line, direct-mapped, write-through, one request at a time, and a fixed 10 cycle memory
+
+that keeps the leak easy to see. a few of these (line size, associativity, latency noise) are planned experiments, because they change how easy the attack is
+\section{stuff i read}
+\label{sec:orgb1316d8}
+
+\begin{itemize}
+\item D. A. Osvik, A. Shamir, E. Tromer. \emph{Cache Attacks and Countermeasures: the Case of AES.} CT-RSA 2006 (where prime+probe comes from)
+\item Y. Yarom, K. Falkner. \emph{FLUSH+RELOAD: a High Resolution, Low Noise, L3 Cache Side-Channel Attack.} USENIX Security 2014
+\item J. Ravichandran, W. T. Na, J. Lang, M. Yan. \emph{PACMAN: Attacking ARM Pointer Authentication with Speculative Execution.} ISCA 2022
+\item M. K. Qureshi. \emph{CEASER: Mitigating Conflict-Based Cache Attacks via Encrypted-Address and Remapping.} MICRO 2018 (the idea behind my planned defense)
+\end{itemize}
+\end{document}
