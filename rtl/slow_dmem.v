@@ -64,3 +64,8 @@ module slow_dmem
       end // else: !if(rst)
    end // always @ (posedge clk)
 endmodule // slow_dmem
+
+/*
+ notes:
+ so what is the use of a cycle counter? basically as the name says its something that counts the number of cycles taken for a set of instructions to be completed. its a way to benchmark something. now whatever we are using is a memory mapped i/o and the address at which the value of this counter is being placed is at the position 0xFFF0 
+ */
