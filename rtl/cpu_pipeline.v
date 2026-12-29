@@ -33,10 +33,16 @@
     JMP    : op[15:12] addr12[11:0]
 */
 module cpu_pipeline(
-    input wire clk,
-    input wire reset
+    input  wire        clk,
+    input  wire        reset,
+    // Debug outputs: what is being written back each cycle, and the PC.
+    // Needed so synthesis keeps the CPU (logic that drives no output is
+    // removed), and useful as chip pins for watching the CPU run.
+    output wire [15:0] wb_value,     // value written to a register this cycle
+    output wire [2:0]  wb_reg,       // which register
+    output wire        wb_valid,     // 1 when a register is written
+    output wire [15:0] pc_out        // current program counter
 );
-
     reg [15:0] pc;
 
     // ---------------- pipeline registers ----------------
@@ -333,5 +339,9 @@ module cpu_pipeline(
             MEM_WB_mem_read   <= EX_MEM_mem_read;
         end
     end
-
+    // ---------------- debug outputs ----------------
+    assign wb_value = wb_data;
+    assign wb_reg   = MEM_WB_rd;
+    assign wb_valid = MEM_WB_reg_write;
+    assign pc_out   = pc;
 endmodule

@@ -1,4 +1,6 @@
 #+title: Custom 16 bit cpu
+[[file:./kl.png]]
+
 * what is this project about and why the hell am i doing this?
 
 after doing the comporg course i wanted to make a custom cpu with all of the readings that i've done throughout the course, and thus this is the compilation of all of that
